@@ -1,0 +1,1600 @@
+{
+ "V": {
+  "niches fiscales": {
+   "q": "[lemma=\"niche\"] [lemma=\"fiscal\"]",
+   "total": 830,
+   "years": {
+    "2017": 92,
+    "2018": 186,
+    "2019": 379,
+    "2020": 102,
+    "2021": 65,
+    "2022": 6
+   },
+   "blocs": {
+    "Sans groupe (-)": 200,
+    "Gauche": 293,
+    "Majorité": 180,
+    "Droite": 116,
+    "LT": 41
+   },
+   "party": {
+    "-": 200,
+    "FI": 179,
+    "LAREM": 133,
+    "LR": 82,
+    "GDR": 61,
+    "MODEM": 44,
+    "LT": 41,
+    "SOC": 40,
+    "UDI-AGIR": 11,
+    "UDI-A-I": 11,
+    "EDS": 8,
+    "UDI-I": 7,
+    "NG": 5,
+    "LC": 5,
+    "AGIR-E": 3
+   }
+  },
+  "évasion fiscale": {
+   "q": "[lemma=\"évasion\"] [lemma=\"fiscal\"]",
+   "total": 940,
+   "years": {
+    "2017": 206,
+    "2018": 334,
+    "2019": 268,
+    "2020": 54,
+    "2021": 66,
+    "2022": 12
+   },
+   "blocs": {
+    "Gauche": 611,
+    "Sans groupe (-)": 132,
+    "Majorité": 145,
+    "Droite": 33,
+    "LT": 19
+   },
+   "party": {
+    "FI": 301,
+    "GDR": 266,
+    "-": 132,
+    "LAREM": 119,
+    "SOC": 37,
+    "LR": 24,
+    "MODEM": 21,
+    "LT": 19,
+    "UDI-AGIR": 7,
+    "NG": 6,
+    "DEM": 5,
+    "UDI-I": 2,
+    "EDS": 1
+   }
+  },
+  "fraude fiscale": {
+   "q": "[lemma=\"fraude\"] [lemma=\"fiscal\"]",
+   "total": 1112,
+   "years": {
+    "2017": 188,
+    "2018": 579,
+    "2019": 222,
+    "2020": 64,
+    "2021": 56,
+    "2022": 3
+   },
+   "blocs": {
+    "Gauche": 465,
+    "Majorité": 284,
+    "Sans groupe (-)": 204,
+    "Droite": 142,
+    "LT": 17
+   },
+   "party": {
+    "FI": 253,
+    "LAREM": 246,
+    "-": 204,
+    "GDR": 120,
+    "LR": 76,
+    "SOC": 75,
+    "UDI-AGIR": 54,
+    "MODEM": 37,
+    "LT": 17,
+    "NG": 16,
+    "UDI_I": 6,
+    "UDI-I": 4,
+    "LC": 2,
+    "EDS": 1,
+    "DEM": 1
+   }
+  },
+  "optimisation fiscale": {
+   "q": "[lemma=\"optimisation\"] [lemma=\"fiscal\"]",
+   "total": 477,
+   "years": {
+    "2017": 147,
+    "2018": 143,
+    "2019": 128,
+    "2020": 27,
+    "2021": 32,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 232,
+    "Majorité": 113,
+    "Sans groupe (-)": 85,
+    "LT": 19,
+    "Droite": 28
+   },
+   "party": {
+    "FI": 100,
+    "LAREM": 98,
+    "GDR": 85,
+    "-": 85,
+    "SOC": 32,
+    "LT": 19,
+    "LR": 18,
+    "MODEM": 14,
+    "NG": 10,
+    "UDI-AGIR": 7,
+    "EDS": 5,
+    "UDI-I": 2,
+    "AGIR-E": 1,
+    "LC": 1
+   }
+  },
+  "paradis fiscaux": {
+   "q": "[lemma=\"paradis\"] [lemma=\"fiscal\"]",
+   "total": 816,
+   "years": {
+    "2017": 158,
+    "2018": 353,
+    "2019": 150,
+    "2020": 88,
+    "2021": 61,
+    "2022": 6
+   },
+   "blocs": {
+    "Gauche": 600,
+    "Majorité": 110,
+    "Sans groupe (-)": 58,
+    "LT": 18,
+    "Droite": 30
+   },
+   "party": {
+    "GDR": 265,
+    "FI": 236,
+    "LAREM": 76,
+    "SOC": 76,
+    "-": 58,
+    "MODEM": 33,
+    "NG": 20,
+    "LT": 18,
+    "LR": 17,
+    "UDI-AGIR": 9,
+    "EDS": 3,
+    "UDI_I": 2,
+    "LC": 2,
+    "AGIR-E": 1
+   }
+  },
+  "dumping / concurrence fiscale": {
+   "q": "[lemma=\"dumping|concurrence\"] [lemma=\"fiscal\"]",
+   "total": 155,
+   "years": {
+    "2017": 39,
+    "2018": 45,
+    "2019": 52,
+    "2020": 9,
+    "2021": 9,
+    "2022": 1
+   },
+   "blocs": {
+    "Sans groupe (-)": 48,
+    "Gauche": 82,
+    "Majorité": 17,
+    "Droite": 6,
+    "LT": 2
+   },
+   "party": {
+    "-": 48,
+    "FI": 48,
+    "GDR": 27,
+    "LAREM": 13,
+    "LR": 5,
+    "NG": 5,
+    "MODEM": 4,
+    "SOC": 2,
+    "LT": 2,
+    "UDI-AGIR": 1
+   }
+  },
+  "exil / exilés fiscaux": {
+   "q": "[lemma=\"exil|exilé|expatriation\"] [lemma=\"fiscal\"]",
+   "total": 53,
+   "years": {
+    "2017": 18,
+    "2018": 8,
+    "2019": 21,
+    "2020": 4,
+    "2021": 2,
+    "2022": 0
+   },
+   "blocs": {
+    "Sans groupe (-)": 11,
+    "Gauche": 23,
+    "Majorité": 6,
+    "Droite": 11,
+    "LT": 2
+   },
+   "party": {
+    "-": 11,
+    "GDR": 11,
+    "FI": 7,
+    "LAREM": 5,
+    "UDI-AGIR": 5,
+    "LC": 5,
+    "SOC": 4,
+    "LT": 2,
+    "NG": 1,
+    "MODEM": 1,
+    "LR": 1
+   }
+  },
+  "verrou de Bercy": {
+   "q": "[lemma=\"verrou\"] [word=\"de\"] [word=\"Bercy\"]",
+   "total": 381,
+   "years": {
+    "2017": 160,
+    "2018": 182,
+    "2019": 28,
+    "2020": 8,
+    "2021": 3,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 178,
+    "Majorité": 88,
+    "Sans groupe (-)": 48,
+    "Droite": 66,
+    "LT": 1
+   },
+   "party": {
+    "FI": 75,
+    "LAREM": 70,
+    "GDR": 70,
+    "-": 48,
+    "LR": 33,
+    "SOC": 23,
+    "MODEM": 18,
+    "UDI-AGIR": 18,
+    "LC": 15,
+    "NG": 8,
+    "EDS": 2,
+    "LT": 1
+   }
+  },
+  "fraude sociale": {
+   "q": "[lemma=\"fraude\"] [lemma=\"social\"]",
+   "total": 138,
+   "years": {
+    "2017": 11,
+    "2018": 19,
+    "2019": 16,
+    "2020": 75,
+    "2021": 17,
+    "2022": 0
+   },
+   "blocs": {
+    "Sans groupe (-)": 45,
+    "Droite": 45,
+    "Gauche": 35,
+    "Majorité": 11,
+    "LT": 2
+   },
+   "party": {
+    "-": 45,
+    "UDI_I": 28,
+    "FI": 17,
+    "LR": 16,
+    "GDR": 8,
+    "SOC": 7,
+    "LAREM": 5,
+    "DEM": 4,
+    "NG": 3,
+    "LT": 2,
+    "MODEM": 2,
+    "UDI-AGIR": 1
+   }
+  },
+  "suppression de l'ISF": {
+   "q": "[lemma=\"suppression|supprimer\"] []{0,2} [word=\"ISF\"]",
+   "total": 542,
+   "years": {
+    "2017": 176,
+    "2018": 123,
+    "2019": 133,
+    "2020": 67,
+    "2021": 41,
+    "2022": 2
+   },
+   "blocs": {
+    "Gauche": 368,
+    "Droite": 77,
+    "Sans groupe (-)": 55,
+    "Majorité": 36,
+    "LT": 6
+   },
+   "party": {
+    "FI": 135,
+    "GDR": 116,
+    "SOC": 84,
+    "LR": 61,
+    "-": 55,
+    "NG": 33,
+    "LAREM": 23,
+    "MODEM": 12,
+    "UDI-AGIR": 9,
+    "LT": 6,
+    "LC": 6,
+    "UDI_I": 1,
+    "DEM": 1
+   }
+  },
+  "flat tax / PFU": {
+   "q": "[lemma=\"flat\"] [lemma=\"tax\"] | [word=\"PFU\"] | [lemma=\"prélèvement\"] [lemma=\"forfaitaire\"] [lemma=\"unique\"]",
+   "total": 1153,
+   "years": {
+    "2017": 429,
+    "2018": 180,
+    "2019": 176,
+    "2020": 222,
+    "2021": 144,
+    "2022": 2
+   },
+   "blocs": {
+    "Gauche": 654,
+    "Majorité": 242,
+    "Sans groupe (-)": 110,
+    "Droite": 126,
+    "LT": 21
+   },
+   "party": {
+    "FI": 232,
+    "GDR": 181,
+    "LAREM": 163,
+    "SOC": 155,
+    "-": 110,
+    "LR": 86,
+    "NG": 74,
+    "MODEM": 58,
+    "LC": 22,
+    "LT": 21,
+    "DEM": 20,
+    "UDI-AGIR": 15,
+    "EDS": 12,
+    "UDI_I": 3,
+    "AGIR-E": 1
+   }
+  },
+  "CICE": {
+   "q": "[word=\"CICE\"]",
+   "total": 1717,
+   "years": {
+    "2017": 657,
+    "2018": 579,
+    "2019": 264,
+    "2020": 166,
+    "2021": 51,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 784,
+    "Majorité": 311,
+    "Sans groupe (-)": 266,
+    "Droite": 333,
+    "LT": 23
+   },
+   "party": {
+    "FI": 377,
+    "GDR": 291,
+    "LAREM": 270,
+    "-": 266,
+    "LR": 250,
+    "SOC": 74,
+    "UDI-AGIR": 44,
+    "NG": 41,
+    "LC": 34,
+    "MODEM": 33,
+    "LT": 23,
+    "AGIR-E": 6,
+    "UDI_I": 4,
+    "DEM": 2,
+    "UDI-I": 1,
+    "EDS": 1
+   }
+  },
+  "bouclier fiscal": {
+   "q": "[lemma=\"bouclier\"] [lemma=\"fiscal\"]",
+   "total": 42,
+   "years": {
+    "2017": 22,
+    "2018": 6,
+    "2019": 5,
+    "2020": 6,
+    "2021": 3,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 31,
+    "Droite": 5,
+    "Sans groupe (-)": 3,
+    "Majorité": 3
+   },
+   "party": {
+    "GDR": 12,
+    "NG": 8,
+    "FI": 5,
+    "SOC": 5,
+    "LR": 4,
+    "-": 3,
+    "DEM": 2,
+    "EDS": 1,
+    "UDI-AGIR": 1,
+    "LAREM": 1
+   }
+  }
+ },
+ "W": {
+  "niches fiscales + bénéficiaire": {
+   "q": "[lemma=\"niche\"] [lemma=\"fiscal\"] [word=\"des|du|de|pour|aux|en\"] [word=\"faveur\"]? [word=\"des|du\"]? [pos=\"DET\"]? [lemma=\"plus\"]? [pos=\"NOUN|PROPN|ADJ\"]",
+   "top": [
+    49,
+    [
+     [
+      "journaliste",
+      11
+     ],
+     [
+      "entreprise",
+      5
+     ],
+     [
+      "faveur",
+      3
+     ],
+     [
+      "is",
+      2
+     ],
+     [
+      "transport",
+      2
+     ],
+     [
+      "consommation",
+      2
+     ],
+     [
+      "grand",
+      2
+     ],
+     [
+      "mécénat",
+      2
+     ],
+     [
+      "serre",
+      2
+     ],
+     [
+      "groupe",
+      1
+     ],
+     [
+      "matière",
+      1
+     ],
+     [
+      "personne",
+      1
+     ],
+     [
+      "particulier",
+      1
+     ],
+     [
+      "coût",
+      1
+     ],
+     [
+      "milliard",
+      1
+     ],
+     [
+      "dispositif",
+      1
+     ],
+     [
+      "industriel",
+      1
+     ],
+     [
+      "ir-pme",
+      1
+     ],
+     [
+      "activité",
+      1
+     ],
+     [
+      "genre",
+      1
+     ],
+     [
+      "sorte",
+      1
+     ],
+     [
+      "objectif",
+      1
+     ],
+     [
+      "seul",
+      1
+     ],
+     [
+      "ami",
+      1
+     ],
+     [
+      "total",
+      1
+     ],
+     [
+      "montant",
+      1
+     ],
+     [
+      "niche",
+      1
+     ]
+    ]
+   ]
+  },
+  "niches fiscales + adjectif": {
+   "q": "[lemma=\"niche\"] [lemma=\"fiscal\"] [word=\"et\"]? [lemma=\"social\"]? [pos=\"ADJ\" & lemma!=\"fiscal|social\"]",
+   "top": [
+    82,
+    [
+     [
+      "défavorable",
+      12
+     ],
+     [
+      "relatif",
+      8
+     ],
+     [
+      "existant",
+      6
+     ],
+     [
+      "inutile",
+      6
+     ],
+     [
+      "polluant",
+      5
+     ],
+     [
+      "anti-écologique",
+      5
+     ],
+     [
+      "coûteux",
+      4
+     ],
+     [
+      "inefficient",
+      4
+     ],
+     [
+      "favorable",
+      4
+     ],
+     [
+      "inefficace",
+      3
+     ],
+     [
+      "néfaste",
+      3
+     ],
+     [
+      "supplémentaire",
+      2
+     ],
+     [
+      "correspondant",
+      2
+     ],
+     [
+      "antisocial",
+      2
+     ],
+     [
+      "autre",
+      2
+     ],
+     [
+      "important",
+      2
+     ],
+     [
+      "vert",
+      1
+     ],
+     [
+      "opaque",
+      1
+     ],
+     [
+      "injuste",
+      1
+     ],
+     [
+      "environnemental",
+      1
+     ],
+     [
+      "inopérant",
+      1
+     ],
+     [
+      "tel",
+      1
+     ],
+     [
+      "exceptionnel",
+      1
+     ],
+     [
+      "dommageable",
+      1
+     ],
+     [
+      "applicable",
+      1
+     ],
+     [
+      "spéculatif",
+      1
+     ],
+     [
+      "possible",
+      1
+     ],
+     [
+      "français",
+      1
+     ]
+    ]
+   ]
+  },
+  "évasion/fraude/optimisation fiscale + auteur": {
+   "q": "[lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] [word=\"des|du|de|par\"] [pos=\"DET\"]? [lemma=\"plus\"]? [pos=\"NOUN|PROPN|ADJ\"]",
+   "top": [
+    75,
+    [
+     [
+      "grand",
+      15
+     ],
+     [
+      "entreprise",
+      14
+     ],
+     [
+      "multinationale",
+      9
+     ],
+     [
+      "biais",
+      3
+     ],
+     [
+      "géant",
+      3
+     ],
+     [
+      "gafa",
+      2
+     ],
+     [
+      "client",
+      2
+     ],
+     [
+      "part",
+      2
+     ],
+     [
+      "procédure",
+      2
+     ],
+     [
+      "particulier",
+      2
+     ],
+     [
+      "union",
+      1
+     ],
+     [
+      "christian",
+      1
+     ],
+     [
+      "éminent",
+      1
+     ],
+     [
+      "prévision",
+      1
+     ],
+     [
+      "amélioration",
+      1
+     ],
+     [
+      "optimisation",
+      1
+     ],
+     [
+      "masse",
+      1
+     ],
+     [
+      "état",
+      1
+     ],
+     [
+      "capital",
+      1
+     ],
+     [
+      "manière",
+      1
+     ],
+     [
+      "europe",
+      1
+     ],
+     [
+      "diminution",
+      1
+     ],
+     [
+      "investisseur",
+      1
+     ],
+     [
+      "haut",
+      1
+     ],
+     [
+      "aisé",
+      1
+     ],
+     [
+      "type",
+      1
+     ],
+     [
+      "gafam",
+      1
+     ],
+     [
+      "pays",
+      1
+     ],
+     [
+      "revenu",
+      1
+     ],
+     [
+      "moyen",
+      1
+     ],
+     [
+      "assemblée",
+      1
+     ]
+    ]
+   ]
+  },
+  "cadeau … aux/pour + bénéficiaire (fenêtre élargie)": {
+   "q": "[lemma=\"cadeau\"] []{0,5} [word=\"aux|pour\"] [pos=\"DET\"]? [lemma=\"plus\"]? [pos=\"ADJ|NOUN\"] within <s/>",
+   "top": [
+    433,
+    [
+     [
+      "riche",
+      157
+     ],
+     [
+      "entreprise",
+      72
+     ],
+     [
+      "grand",
+      32
+     ],
+     [
+      "actionnaire",
+      10
+     ],
+     [
+      "fortuné",
+      10
+     ],
+     [
+      "aisé",
+      8
+     ],
+     [
+      "gros",
+      8
+     ],
+     [
+      "salarié",
+      7
+     ],
+     [
+      "personne",
+      7
+     ],
+     [
+      "opérateur",
+      6
+     ],
+     [
+      "multinationale",
+      6
+     ],
+     [
+      "société",
+      6
+     ],
+     [
+      "nanti",
+      4
+     ],
+     [
+      "français",
+      3
+     ],
+     [
+      "tout",
+      3
+     ],
+     [
+      "enfant",
+      3
+     ],
+     [
+      "frais",
+      3
+     ],
+     [
+      "ami",
+      3
+     ],
+     [
+      "ménage",
+      2
+     ],
+     [
+      "gens",
+      2
+     ],
+     [
+      "rentier",
+      2
+     ],
+     [
+      "haut",
+      2
+     ],
+     [
+      "laboratoire",
+      2
+     ],
+     [
+      "agriculteur",
+      2
+     ],
+     [
+      "collectivité",
+      2
+     ],
+     [
+      "agent",
+      2
+     ],
+     [
+      "retraité",
+      2
+     ],
+     [
+      "chasseur",
+      2
+     ],
+     [
+      "spéculateur",
+      2
+     ],
+     [
+      "revenu",
+      2
+     ],
+     [
+      "dumping",
+      1
+     ],
+     [
+      "mécène",
+      1
+     ],
+     [
+      "outre-mer",
+      1
+     ],
+     [
+      "fraudeur",
+      1
+     ],
+     [
+      "puissance",
+      1
+     ],
+     [
+      "capital",
+      1
+     ],
+     [
+      "consommateur",
+      1
+     ],
+     [
+      "ultra-riche",
+      1
+     ],
+     [
+      "géant",
+      1
+     ],
+     [
+      "travailleur",
+      1
+     ]
+    ]
+   ]
+  },
+  "noms pluriels dans les phrases « fraude sociale »": {
+   "q": "[pos=\"NOUN\" & feats=\".*Number=Plur.*\"] within (<s/> containing ([lemma=\"fraude\"] [lemma=\"social\"]))",
+   "top": [
+    279,
+    [
+     [
+      "euro",
+      21
+     ],
+     [
+      "milliard",
+      21
+     ],
+     [
+      "fraude",
+      11
+     ],
+     [
+      "droit",
+      8
+     ],
+     [
+      "amendement",
+      6
+     ],
+     [
+      "compte",
+      5
+     ],
+     [
+      "empreinte",
+      5
+     ],
+     [
+      "prestation",
+      5
+     ],
+     [
+      "million",
+      4
+     ],
+     [
+      "sanction",
+      4
+     ],
+     [
+      "chiffre",
+      4
+     ],
+     [
+      "carte",
+      4
+     ],
+     [
+      "dispositif",
+      4
+     ],
+     [
+      "collègue",
+      4
+     ],
+     [
+      "montant",
+      4
+     ],
+     [
+      "fois",
+      4
+     ],
+     [
+      "dépense",
+      3
+     ],
+     [
+      "mot",
+      3
+     ],
+     [
+      "allocation",
+      3
+     ],
+     [
+      "année",
+      3
+     ],
+     [
+      "coût",
+      3
+     ],
+     [
+      "disposition",
+      3
+     ],
+     [
+      "organisme",
+      3
+     ],
+     [
+      "donnée",
+      3
+     ],
+     [
+      "résultat",
+      3
+     ],
+     [
+      "économie",
+      3
+     ],
+     [
+      "banc",
+      3
+     ],
+     [
+      "finance",
+      2
+     ],
+     [
+      "chose",
+      2
+     ],
+     [
+      "proposition",
+      2
+     ],
+     [
+      "conclusion",
+      2
+     ],
+     [
+      "pauvre",
+      2
+     ],
+     [
+      "forme",
+      2
+     ],
+     [
+      "assisté",
+      2
+     ],
+     [
+      "agence",
+      2
+     ],
+     [
+      "concitoyen",
+      2
+     ],
+     [
+      "information",
+      2
+     ],
+     [
+      "médicament",
+      2
+     ],
+     [
+      "moyen",
+      2
+     ],
+     [
+      "rapport",
+      2
+     ]
+    ]
+   ]
+  },
+  "noms pluriels dans les phrases « évasion/fraude fiscale »": {
+   "q": "[pos=\"NOUN\" & feats=\".*Number=Plur.*\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation\"] [lemma=\"fiscal\"]))",
+   "top": [
+    4650,
+    [
+     [
+      "milliard",
+      234
+     ],
+     [
+      "euro",
+      212
+     ],
+     [
+      "entreprise",
+      160
+     ],
+     [
+      "finance",
+      102
+     ],
+     [
+      "moyen",
+      81
+     ],
+     [
+      "paradis",
+      72
+     ],
+     [
+      "multinationale",
+      56
+     ],
+     [
+      "état",
+      56
+     ],
+     [
+      "impôt",
+      56
+     ],
+     [
+      "pratique",
+      54
+     ],
+     [
+      "mesure",
+      52
+     ],
+     [
+      "pays",
+      50
+     ],
+     [
+      "collègue",
+      48
+     ],
+     [
+      "groupe",
+      46
+     ],
+     [
+      "société",
+      44
+     ],
+     [
+      "compte",
+      43
+     ],
+     [
+      "année",
+      43
+     ],
+     [
+      "affaire",
+      42
+     ],
+     [
+      "disposition",
+      37
+     ],
+     [
+      "sanction",
+      37
+     ],
+     [
+      "service",
+      37
+     ],
+     [
+      "an",
+      36
+     ],
+     [
+      "poursuite",
+      35
+     ],
+     [
+      "fraude",
+      33
+     ],
+     [
+      "dispositif",
+      32
+     ],
+     [
+      "outil",
+      32
+     ],
+     [
+      "amendement",
+      31
+     ],
+     [
+      "délit",
+      31
+     ],
+     [
+      "schéma",
+      31
+     ],
+     [
+      "recette",
+      31
+     ],
+     [
+      "bénéfice",
+      30
+     ],
+     [
+      "million",
+      29
+     ],
+     [
+      "français",
+      29
+     ],
+     [
+      "convention",
+      28
+     ],
+     [
+      "règle",
+      28
+     ],
+     [
+      "montage",
+      27
+     ],
+     [
+      "infraction",
+      26
+     ],
+     [
+      "personne",
+      26
+     ],
+     [
+      "cas",
+      25
+     ],
+     [
+      "information",
+      25
+     ]
+    ]
+   ]
+  }
+ },
+ "G": {
+  "Riches / hauts revenus": {
+   "q": "([lemma=\"riche|aisé|fortuné|nanti|privilégié|milliardaire|millionnaire|ultra-riche|ultrariche|superriche|possédant\"] | [lemma=\"grand|gros|haut\"] [lemma=\"fortune|patrimoine|revenu|salaire\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 47,
+   "years": {
+    "2017": 15,
+    "2018": 16,
+    "2019": 8,
+    "2020": 5,
+    "2021": 3,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 33,
+    "Sans groupe (-)": 4,
+    "Majorité": 4,
+    "Droite": 5,
+    "LT": 1
+   },
+   "party": {
+    "FI": 17,
+    "GDR": 14,
+    "-": 4,
+    "LAREM": 3,
+    "UDI_I": 2,
+    "UDI-AGIR": 2,
+    "LT": 1,
+    "LR": 1,
+    "EDS": 1,
+    "MODEM": 1,
+    "SOC": 1
+   }
+  },
+  "Actionnaires / rentiers / héritiers": {
+   "q": "[lemma=\"actionnaire|rentier|héritier|spéculateur|investisseur\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 12,
+   "years": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 2,
+    "2020": 2,
+    "2021": 1,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 9,
+    "Sans groupe (-)": 2,
+    "Majorité": 1
+   },
+   "party": {
+    "FI": 7,
+    "-": 2,
+    "GDR": 1,
+    "MODEM": 1,
+    "SOC": 1
+   }
+  },
+  "Grandes entreprises / multinationales / GAFA": {
+   "q": "([lemma=\"multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur\"] | [lemma=\"grand|gros\"] [lemma=\"entreprise|groupe|société|compagnie|firme\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 293,
+   "years": {
+    "2017": 69,
+    "2018": 84,
+    "2019": 105,
+    "2020": 20,
+    "2021": 15,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 218,
+    "Sans groupe (-)": 32,
+    "Majorité": 23,
+    "LT": 9,
+    "Droite": 11
+   },
+   "party": {
+    "GDR": 111,
+    "FI": 82,
+    "-": 32,
+    "SOC": 18,
+    "LAREM": 17,
+    "LT": 9,
+    "UDI-AGIR": 7,
+    "MODEM": 6,
+    "EDS": 4,
+    "LR": 4,
+    "NG": 3
+   }
+  },
+  "PME / TPE / artisans / indépendants": {
+   "q": "([lemma=\"PME|TPE|pme|tpe|artisan|commerçant|auto-entrepreneur|micro-entrepreneur|entrepreneur|restaurateur\"] | [lemma=\"indépendant\" & pos=\"NOUN\"] | [lemma=\"petit|moyen\"] [lemma=\"entreprise|commerce\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 24,
+   "years": {
+    "2017": 9,
+    "2018": 6,
+    "2019": 6,
+    "2020": 3,
+    "2021": 0,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 16,
+    "Majorité": 5,
+    "Sans groupe (-)": 3
+   },
+   "party": {
+    "GDR": 7,
+    "FI": 7,
+    "LAREM": 5,
+    "-": 3,
+    "SOC": 2
+   }
+  },
+  "Agriculteurs": {
+   "q": "[lemma=\"agriculteur|exploitant|paysan|éleveur|viticulteur|pêcheur\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 2,
+   "years": {
+    "2017": 0,
+    "2018": 1,
+    "2019": 0,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 2
+   },
+   "party": {
+    "SOC": 1,
+    "FI": 1
+   }
+  },
+  "Classes moyennes": {
+   "q": "[lemma=\"classe\"] [lemma=\"moyen\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 1,
+   "years": {
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0
+   },
+   "blocs": {
+    "LT": 1
+   },
+   "party": {
+    "LT": 1
+   }
+  },
+  "Modestes / pauvres / classes populaires": {
+   "q": "([lemma=\"modeste|pauvre|précaire|défavorisé|démuni|smicard\"] | [lemma=\"classe|milieu\"] [lemma=\"populaire\"] | [lemma=\"petit|bas|faible\"] [lemma=\"revenu|salaire\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 15,
+   "years": {
+    "2017": 2,
+    "2018": 5,
+    "2019": 3,
+    "2020": 3,
+    "2021": 2,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 11,
+    "Majorité": 3,
+    "Droite": 1
+   },
+   "party": {
+    "FI": 7,
+    "GDR": 4,
+    "LAREM": 2,
+    "LR": 1,
+    "MODEM": 1
+   }
+  },
+  "Salariés / travailleurs": {
+   "q": "[lemma=\"salarié|travailleur|ouvrier|employé|fonctionnaire\" & pos=\"NOUN\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 29,
+   "years": {
+    "2017": 7,
+    "2018": 12,
+    "2019": 6,
+    "2020": 3,
+    "2021": 1,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 25,
+    "Sans groupe (-)": 2,
+    "Majorité": 2
+   },
+   "party": {
+    "FI": 15,
+    "GDR": 9,
+    "-": 2,
+    "LAREM": 2,
+    "NG": 1
+   }
+  },
+  "Retraités": {
+   "q": "([lemma=\"retraité|pensionné\"] | [lemma=\"petit\"] [lemma=\"retraite|pension\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 1,
+   "years": {
+    "2017": 0,
+    "2018": 1,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 1
+   },
+   "party": {
+    "FI": 1
+   }
+  },
+  "Familles / jeunes / étudiants": {
+   "q": "([lemma=\"famille|étudiant|parent|veuve\"] | [lemma=\"jeune\" & pos=\"NOUN\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 9,
+   "years": {
+    "2017": 1,
+    "2018": 6,
+    "2019": 0,
+    "2020": 0,
+    "2021": 1,
+    "2022": 1
+   },
+   "blocs": {
+    "Gauche": 5,
+    "Sans groupe (-)": 2,
+    "Majorité": 2
+   },
+   "party": {
+    "GDR": 3,
+    "-": 2,
+    "FI": 2,
+    "MODEM": 1,
+    "LAREM": 1
+   }
+  },
+  "Automobilistes / ruraux": {
+   "q": "([lemma=\"automobiliste|conducteur\"] | [lemma=\"rural|routier\" & pos=\"NOUN\"] | [lemma=\"gilet\"] [lemma=\"jaune\"]) within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "Ménages / contribuables / Français": {
+   "q": "[lemma=\"ménage|foyer|contribuable|concitoyen|citoyen|consommateur|français\" & pos!=\"ADJ\"] within (<s/> containing ([lemma=\"évasion|fraude|optimisation|évitement\"] [lemma=\"fiscal\"] | [lemma=\"paradis\"] [lemma=\"fiscal\"]))",
+   "total": 140,
+   "years": {
+    "2017": 35,
+    "2018": 60,
+    "2019": 32,
+    "2020": 1,
+    "2021": 12,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 88,
+    "Majorité": 26,
+    "Sans groupe (-)": 14,
+    "LT": 5,
+    "Droite": 7
+   },
+   "party": {
+    "FI": 44,
+    "GDR": 28,
+    "LAREM": 23,
+    "-": 14,
+    "SOC": 10,
+    "NG": 5,
+    "LT": 5,
+    "LR": 5,
+    "MODEM": 3,
+    "UDI-AGIR": 2,
+    "EDS": 1
+   }
+  }
+ }
+}

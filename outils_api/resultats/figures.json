@@ -1,0 +1,407 @@
+{
+ "q2": {
+  "q": "[dep=\"obj|nsubj:pass\" & dep_head_lemma=\"taxer|surtaxer|ponctionner|matraquer|fiscaliser\" & pos=\"NOUN|PROPN|ADJ\"]",
+  "total": 1468,
+  "categories": {
+   "Groupe social": 388,
+   "Divers": 196,
+   "Consommation, énergie, pollution": 241,
+   "Capital et profits": 289,
+   "Budgets et collectivités publiques": 207,
+   "Revenus, travail, logement des ménages": 130,
+   "Bruit": 17
+  },
+  "groupes": {
+   "Grandes entreprises / multinationales / GAFA": {
+    "total": 125,
+    "pejoratif": 0,
+    "blocs": {
+     "Gauche": 61,
+     "Autres": 38,
+     "Majorité": 15,
+     "Droite": 9,
+     "Extrême-droite": 2
+    },
+    "years": {
+     "2022": 3,
+     "2021": 22,
+     "2020": 27,
+     "2019": 31,
+     "2018": 32,
+     "2017": 10
+    }
+   },
+   "Riches / hauts revenus": {
+    "total": 28,
+    "pejoratif": 2,
+    "blocs": {
+     "Gauche": 25,
+     "Majorité": 2,
+     "Autres": 1
+    },
+    "years": {
+     "2022": 1,
+     "2021": 6,
+     "2020": 5,
+     "2019": 6,
+     "2018": 3,
+     "2017": 7
+    }
+   },
+   "Actionnaires / rentiers / héritiers": {
+    "total": 0,
+    "pejoratif": 0,
+    "blocs": {},
+    "years": {}
+   },
+   "Retraités": {
+    "total": 26,
+    "pejoratif": 14,
+    "blocs": {
+     "Extrême-droite": 8,
+     "Droite": 14,
+     "Gauche": 4
+    },
+    "years": {
+     "2020": 1,
+     "2019": 4,
+     "2018": 16,
+     "2017": 5
+    }
+   },
+   "Ménages / contribuables / Français": {
+    "total": 57,
+    "pejoratif": 22,
+    "blocs": {
+     "Droite": 26,
+     "Gauche": 9,
+     "Extrême-droite": 8,
+     "Autres": 13,
+     "Majorité": 1
+    },
+    "years": {
+     "2021": 4,
+     "2020": 6,
+     "2019": 13,
+     "2018": 25,
+     "2017": 9
+    }
+   },
+   "Modestes / pauvres / classes populaires": {
+    "total": 3,
+    "pejoratif": 1,
+    "blocs": {
+     "Majorité": 1,
+     "Gauche": 1,
+     "Droite": 1
+    },
+    "years": {
+     "2020": 1,
+     "2019": 1,
+     "2018": 1
+    }
+   },
+   "Salariés / travailleurs": {
+    "total": 3,
+    "pejoratif": 0,
+    "blocs": {
+     "Gauche": 1,
+     "Autres": 1,
+     "Droite": 1
+    },
+    "years": {
+     "2020": 1,
+     "2019": 1,
+     "2018": 1
+    }
+   },
+   "PME / TPE / artisans / indépendants": {
+    "total": 9,
+    "pejoratif": 0,
+    "blocs": {
+     "Gauche": 6,
+     "Autres": 2,
+     "Majorité": 1
+    },
+    "years": {
+     "2021": 1,
+     "2020": 2,
+     "2019": 6
+    }
+   },
+   "Agriculteurs": {
+    "total": 3,
+    "pejoratif": 1,
+    "blocs": {
+     "Droite": 3
+    },
+    "years": {
+     "2021": 1,
+     "2018": 2
+    }
+   },
+   "Automobilistes / ruraux": {
+    "total": 7,
+    "pejoratif": 1,
+    "blocs": {
+     "Droite": 4,
+     "Gauche": 3
+    },
+    "years": {
+     "2021": 1,
+     "2020": 1,
+     "2019": 3,
+     "2018": 1,
+     "2017": 1
+    }
+   },
+   "Familles / jeunes / étudiants": {
+    "total": 2,
+    "pejoratif": 1,
+    "blocs": {
+     "Droite": 1,
+     "Extrême-droite": 1
+    },
+    "years": {
+     "2019": 2
+    }
+   },
+   "Entreprises (sans précision)": {
+    "total": 62,
+    "pejoratif": 8,
+    "blocs": {
+     "Majorité": 19,
+     "Gauche": 19,
+     "Autres": 10,
+     "Droite": 14
+    },
+    "years": {
+     "2021": 9,
+     "2020": 13,
+     "2019": 24,
+     "2018": 6,
+     "2017": 10
+    }
+   },
+   "Propriétaires": {
+    "total": 11,
+    "pejoratif": 1,
+    "blocs": {
+     "Gauche": 3,
+     "Droite": 6,
+     "Autres": 2
+    },
+    "years": {
+     "2021": 3,
+     "2020": 1,
+     "2019": 3,
+     "2017": 4
+    }
+   },
+   "Autres acteurs": {
+    "total": 46,
+    "pejoratif": 11,
+    "blocs": {
+     "Majorité": 12,
+     "Droite": 11,
+     "Autres": 11,
+     "Gauche": 12
+    },
+    "years": {
+     "2022": 1,
+     "2021": 8,
+     "2020": 13,
+     "2019": 12,
+     "2018": 9,
+     "2017": 3
+    }
+   },
+   "Classes moyennes": {
+    "total": 6,
+    "pejoratif": 2,
+    "blocs": {
+     "Droite": 4,
+     "Autres": 2
+    },
+    "years": {
+     "2019": 2,
+     "2018": 2,
+     "2017": 2
+    }
+   }
+  }
+ },
+ "q3_favorise": {
+  "Riches / hauts revenus": {
+   "total": 176,
+   "polemique": 128,
+   "blocs": {
+    "Majorité": 8,
+    "Gauche": 152,
+    "Droite": 11,
+    "Autres": 5
+   }
+  },
+  "Actionnaires / rentiers / héritiers": {
+   "total": 10,
+   "polemique": 8,
+   "blocs": {
+    "Gauche": 10
+   }
+  },
+  "Grandes entreprises / multinationales / GAFA": {
+   "total": 33,
+   "polemique": 19,
+   "blocs": {
+    "Gauche": 28,
+    "Majorité": 4,
+    "Autres": 1
+   }
+  },
+  "PME / TPE / artisans / indépendants": {
+   "total": 16,
+   "polemique": 0,
+   "blocs": {
+    "Majorité": 3,
+    "Droite": 4,
+    "Autres": 3,
+    "Gauche": 6
+   }
+  },
+  "Agriculteurs": {
+   "total": 8,
+   "polemique": 1,
+   "blocs": {
+    "Gauche": 2,
+    "Majorité": 3,
+    "Autres": 1,
+    "Droite": 2
+   }
+  },
+  "Classes moyennes": {
+   "total": 6,
+   "polemique": 0,
+   "blocs": {
+    "Majorité": 1,
+    "Gauche": 3,
+    "Droite": 1,
+    "Autres": 1
+   }
+  },
+  "Modestes / pauvres / classes populaires": {
+   "total": 7,
+   "polemique": 1,
+   "blocs": {
+    "Gauche": 7
+   }
+  },
+  "Salariés / travailleurs": {
+   "total": 18,
+   "polemique": 5,
+   "blocs": {
+    "Autres": 3,
+    "Droite": 6,
+    "Gauche": 3,
+    "Majorité": 5,
+    "Extrême-droite": 1
+   }
+  },
+  "Retraités": {
+   "total": 12,
+   "polemique": 1,
+   "blocs": {
+    "Droite": 6,
+    "Gauche": 3,
+    "Autres": 1,
+    "Extrême-droite": 1,
+    "Majorité": 1
+   }
+  },
+  "Familles / jeunes / étudiants": {
+   "total": 29,
+   "polemique": 0,
+   "blocs": {
+    "Gauche": 3,
+    "Droite": 13,
+    "Autres": 7,
+    "Majorité": 6
+   }
+  },
+  "Automobilistes / ruraux": {
+   "total": 1,
+   "polemique": 0,
+   "blocs": {
+    "Majorité": 1
+   }
+  },
+  "Ménages / contribuables / Français": {
+   "total": 67,
+   "polemique": 3,
+   "blocs": {
+    "Autres": 16,
+    "Majorité": 22,
+    "Droite": 14,
+    "Gauche": 14,
+    "Extrême-droite": 1
+   }
+  }
+ },
+ "q4_cadeaux": {
+  "q": "[lemma=\"cadeau\"] []{0,5} [word=\"aux|pour\"] [pos=\"DET\"]? [lemma=\"plus\"]? [pos=\"ADJ|NOUN\"] within <s/>",
+  "total": 433,
+  "beneficiaires": {
+   "Autres bénéficiaires": 108,
+   "Grandes entreprises et multinationales": 39,
+   "Actionnaires et rentiers": 15,
+   "Entreprises (sans précision)": 82,
+   "Riches et fortunés": 189
+  },
+  "blocs": {
+   "Autres": 29,
+   "Gauche": 328,
+   "Majorité": 40,
+   "Droite": 29,
+   "Extrême-droite": 7
+  }
+ },
+ "q5_marqueurs": {
+  "« ruissellement »": {
+   "q": "[lemma=\"ruissellement\"] within (<s/> !containing [lemma=\"eau|pluvial|inondation|érosion|sol|crue|boue|gemapi|GEMAPI|imperméabilisation|torrentiel\"])",
+   "total": 209,
+   "blocs": {
+    "Gauche": 133,
+    "Autres": 21,
+    "Majorité": 24,
+    "Extrême-droite": 4,
+    "Droite": 27
+   },
+   "years": {
+    "2022": 3,
+    "2021": 58,
+    "2020": 23,
+    "2019": 36,
+    "2018": 55,
+    "2017": 34
+   }
+  },
+  "« premiers de cordée »": {
+   "q": "[lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]",
+   "total": 122,
+   "blocs": {
+    "Droite": 19,
+    "Gauche": 90,
+    "Majorité": 4,
+    "Autres": 8,
+    "Extrême-droite": 1
+   },
+   "years": {
+    "2022": 3,
+    "2021": 17,
+    "2020": 11,
+    "2019": 19,
+    "2018": 42,
+    "2017": 30
+   }
+  }
+ }
+}

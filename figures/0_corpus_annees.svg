@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="294.411869pt" height="211.896746pt" viewBox="0 0 294.411869 211.896746" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.896746 
+L 294.411869 211.896746 
+L 294.411869 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="info-0" class="info marque" data-info="2017 (du 27 juin à décembre)&#10;5,65 millions de tokens&#10;10,2 % du corpus">
+    <path d="M 200.624448 43.513982 
+C 194.579795 39.023036 187.855002 35.528562 180.705706 33.163401 
+C 173.55641 30.79824 166.074366 29.592746 158.544 29.592746 
+L 158.544 100.152746 
+z
+" style="fill: #84b9f3; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="info-1" class="info marque" data-info="2018&#10;13,42 millions de tokens&#10;24,2 % du corpus">
+    <path d="M 217.33673 139.167212 
+C 227.322142 124.119726 231.159258 105.798381 228.051083 88.00865 
+C 224.942907 70.218919 215.120645 54.284106 200.624448 43.513982 
+L 158.544 100.152746 
+z
+" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="info-2" class="info marque" data-info="2019&#10;11,93 millions de tokens&#10;21,5 % du corpus">
+    <path d="M 133.403791 166.082129 
+C 148.368466 171.788462 164.839114 172.233179 180.08991 167.342681 
+C 195.340705 162.452183 208.481212 152.512007 217.33673 139.167212 
+L 158.544 100.152746 
+z
+" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="info-3" class="info marque" data-info="2020&#10;10,93 millions de tokens&#10;19,7 % du corpus">
+    <path d="M 88.015841 98.033223 
+C 87.575581 112.6831 91.710608 127.11242 99.843297 139.305537 
+C 107.975986 151.498655 119.709156 160.860087 133.403791 166.082129 
+L 158.544 100.152746 
+z
+" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="info-4" class="info marque" data-info="2021&#10;11,43 millions de tokens&#10;20,6 % du corpus">
+    <path d="M 141.262375 31.741789 
+C 126.388995 35.499026 113.139041 44.006174 103.532382 55.966373 
+C 93.925724 67.926573 88.476651 82.699537 88.015841 98.033223 
+L 158.544 100.152746 
+z
+" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="info-5" class="info marque" data-info="2022 (de janvier au 29 juin)&#10;2,19 millions de tokens&#10;3,9 % du corpus">
+    <path d="M 158.544 29.592746 
+C 155.633199 29.592746 152.725185 29.772864 149.836633 30.132068 
+C 146.948081 30.491271 144.084522 31.028873 141.262375 31.741789 
+L 158.544 100.152746 
+z
+" style="fill: #84b9f3; stroke: #ffffff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(182.921877 13.496497)">2017 (juin-déc.)</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(182.921877 23.749232)">5,65 M · 10 %</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(235.001791 84.461624)">2018</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(235.001791 94.204006)">13,42 M · 24 %</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(182.244501 181.854057)">2019</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(182.244501 191.59644)">11,93 M · 21 %</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(74.885727 140.888199)">2020</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(37.443148 150.630582)">10,93 M · 20 %</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(78.943721 39.090119)">2021</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(41.501142 48.832502)">11,43 M · 21 %</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(87.590115 10.012031)">2022 (janv.-juin)</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; fill: #191919" transform="translate(101.979568 20.414766)">2,19 M · 4 %</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="2.88" y="206.39034" transform="rotate(-0 2.88 206.39034)">En millions de tokens et en part du corpus ; bleu clair : année incomplète.</text>
+  </g>
+ </g>
+</svg>

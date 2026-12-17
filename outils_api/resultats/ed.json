@@ -1,0 +1,541 @@
+{
+ "names": [
+  "Le Pen, Marine",
+  "Aliot, Louis",
+  "Chenu, Sébastien",
+  "Bilde, Bruno",
+  "Collard, Gilbert",
+  "Pajot, Ludovic",
+  "Pujol, Catherine",
+  "Meizonnet, Nicolas",
+  "Ménard, Emmanuelle",
+  "Lorho, Marie-France",
+  "Evrard, José"
+ ],
+ "size": 1053143,
+ "size_names": {
+  "Le Pen, Marine": 72133,
+  "Aliot, Louis": 15943,
+  "Chenu, Sébastien": 95575,
+  "Bilde, Bruno": 34965,
+  "Collard, Gilbert": 14444,
+  "Pajot, Ludovic": 62693,
+  "Pujol, Catherine": 12775,
+  "Meizonnet, Nicolas": 29868,
+  "Ménard, Emmanuelle": 659275,
+  "Lorho, Marie-France": 47599,
+  "Evrard, José": 7873
+ },
+ "fisc": [
+  1469,
+  {
+   "Ménard, Emmanuelle": 916,
+   "Pajot, Ludovic": 197,
+   "Chenu, Sébastien": 135,
+   "Bilde, Bruno": 68,
+   "Le Pen, Marine": 61,
+   "Meizonnet, Nicolas": 32,
+   "Lorho, Marie-France": 25,
+   "Aliot, Louis": 13,
+   "Pujol, Catherine": 8,
+   "Collard, Gilbert": 8,
+   "Evrard, José": 6
+  }
+ ],
+ "counts": {
+  "r3": {
+   "n": 3,
+   "detail": {
+    "Pajot, Ludovic": 1,
+    "Ménard, Emmanuelle": 1,
+    "Evrard, José": 1
+   }
+  },
+  "r5||Riches / hauts revenus": {
+   "n": 22,
+   "detail": {
+    "Ménard, Emmanuelle": 17,
+    "Pajot, Ludovic": 3,
+    "Chenu, Sébastien": 2
+   }
+  },
+  "r5||Actionnaires / rentiers / héritiers": {
+   "n": 3,
+   "detail": {
+    "Ménard, Emmanuelle": 2,
+    "Bilde, Bruno": 1
+   }
+  },
+  "r5||Grandes entreprises / multinationales / GAFA": {
+   "n": 14,
+   "detail": {
+    "Pajot, Ludovic": 4,
+    "Ménard, Emmanuelle": 3,
+    "Chenu, Sébastien": 2,
+    "Bilde, Bruno": 2,
+    "Le Pen, Marine": 2,
+    "Meizonnet, Nicolas": 1
+   }
+  },
+  "r5||PME / TPE / artisans / indépendants": {
+   "n": 22,
+   "detail": {
+    "Ménard, Emmanuelle": 12,
+    "Chenu, Sébastien": 3,
+    "Pajot, Ludovic": 3,
+    "Le Pen, Marine": 2,
+    "Aliot, Louis": 2
+   }
+  },
+  "r5||Agriculteurs": {
+   "n": 22,
+   "detail": {
+    "Ménard, Emmanuelle": 19,
+    "Lorho, Marie-France": 1,
+    "Pajot, Ludovic": 1,
+    "Le Pen, Marine": 1
+   }
+  },
+  "r5||Classes moyennes": {
+   "n": 4,
+   "detail": {
+    "Chenu, Sébastien": 3,
+    "Pajot, Ludovic": 1
+   }
+  },
+  "r5||Modestes / pauvres / classes populaires": {
+   "n": 19,
+   "detail": {
+    "Pajot, Ludovic": 8,
+    "Ménard, Emmanuelle": 4,
+    "Collard, Gilbert": 2,
+    "Chenu, Sébastien": 2,
+    "Bilde, Bruno": 2,
+    "Aliot, Louis": 1
+   }
+  },
+  "r5||Salariés / travailleurs": {
+   "n": 42,
+   "detail": {
+    "Ménard, Emmanuelle": 24,
+    "Pajot, Ludovic": 6,
+    "Chenu, Sébastien": 5,
+    "Pujol, Catherine": 2,
+    "Bilde, Bruno": 1,
+    "Meizonnet, Nicolas": 1,
+    "Lorho, Marie-France": 1,
+    "Le Pen, Marine": 1,
+    "Evrard, José": 1
+   }
+  },
+  "r5||Retraités": {
+   "n": 72,
+   "detail": {
+    "Ménard, Emmanuelle": 50,
+    "Pajot, Ludovic": 10,
+    "Chenu, Sébastien": 5,
+    "Bilde, Bruno": 5,
+    "Collard, Gilbert": 1,
+    "Aliot, Louis": 1
+   }
+  },
+  "r5||Familles / jeunes / étudiants": {
+   "n": 20,
+   "detail": {
+    "Chenu, Sébastien": 6,
+    "Pujol, Catherine": 5,
+    "Ménard, Emmanuelle": 5,
+    "Lorho, Marie-France": 2,
+    "Bilde, Bruno": 1,
+    "Pajot, Ludovic": 1
+   }
+  },
+  "r5||Automobilistes / ruraux": {
+   "n": 12,
+   "detail": {
+    "Ménard, Emmanuelle": 6,
+    "Chenu, Sébastien": 3,
+    "Bilde, Bruno": 1,
+    "Pajot, Ludovic": 1,
+    "Le Pen, Marine": 1
+   }
+  },
+  "r5||Ménages / contribuables / Français": {
+   "n": 197,
+   "detail": {
+    "Ménard, Emmanuelle": 109,
+    "Pajot, Ludovic": 34,
+    "Chenu, Sébastien": 19,
+    "Le Pen, Marine": 13,
+    "Bilde, Bruno": 10,
+    "Meizonnet, Nicolas": 9,
+    "Lorho, Marie-France": 2,
+    "Evrard, José": 1
+   }
+  },
+  "r6||« président des riches »": {
+   "n": 1,
+   "detail": {
+    "Le Pen, Marine": 1
+   }
+  },
+  "r6||« ruissellement » / « premiers de cordée »": {
+   "n": 6,
+   "detail": {
+    "Ménard, Emmanuelle": 2,
+    "Evrard, José": 1,
+    "Chenu, Sébastien": 1,
+    "Bilde, Bruno": 1,
+    "Collard, Gilbert": 1
+   }
+  },
+  "r6||rétablir l'ISF": {
+   "n": 1,
+   "detail": {
+    "Le Pen, Marine": 1
+   }
+  },
+  "r6||« justice fiscale »": {
+   "n": 7,
+   "detail": {
+    "Pajot, Ludovic": 2,
+    "Chenu, Sébastien": 2,
+    "Ménard, Emmanuelle": 1,
+    "Le Pen, Marine": 1,
+    "Meizonnet, Nicolas": 1
+   }
+  },
+  "r6||« matraquage fiscal »": {
+   "n": 8,
+   "detail": {
+    "Ménard, Emmanuelle": 2,
+    "Pajot, Ludovic": 2,
+    "Bilde, Bruno": 1,
+    "Meizonnet, Nicolas": 1,
+    "Chenu, Sébastien": 1,
+    "Lorho, Marie-France": 1
+   }
+  },
+  "r6||taxe GAFA": {
+   "n": 2,
+   "detail": {
+    "Pajot, Ludovic": 1,
+    "Ménard, Emmanuelle": 1
+   }
+  },
+  "r6||« superprofits » / « profiteurs de crise »": {
+   "n": 0,
+   "detail": {}
+  },
+  "V||niches fiscales": {
+   "n": 31,
+   "detail": {
+    "Ménard, Emmanuelle": 29,
+    "Pajot, Ludovic": 1,
+    "Chenu, Sébastien": 1
+   }
+  },
+  "V||évasion fiscale": {
+   "n": 13,
+   "detail": {
+    "Bilde, Bruno": 5,
+    "Pajot, Ludovic": 5,
+    "Ménard, Emmanuelle": 2,
+    "Chenu, Sébastien": 1
+   }
+  },
+  "V||fraude fiscale": {
+   "n": 19,
+   "detail": {
+    "Ménard, Emmanuelle": 11,
+    "Pajot, Ludovic": 5,
+    "Chenu, Sébastien": 2,
+    "Meizonnet, Nicolas": 1
+   }
+  },
+  "V||optimisation fiscale": {
+   "n": 7,
+   "detail": {
+    "Bilde, Bruno": 2,
+    "Meizonnet, Nicolas": 1,
+    "Pajot, Ludovic": 1,
+    "Le Pen, Marine": 1,
+    "Ménard, Emmanuelle": 1,
+    "Chenu, Sébastien": 1
+   }
+  },
+  "V||paradis fiscaux": {
+   "n": 4,
+   "detail": {
+    "Bilde, Bruno": 3,
+    "Ménard, Emmanuelle": 1
+   }
+  },
+  "V||dumping / concurrence fiscale": {
+   "n": 13,
+   "detail": {
+    "Ménard, Emmanuelle": 9,
+    "Pajot, Ludovic": 4
+   }
+  },
+  "V||exil / exilés fiscaux": {
+   "n": 3,
+   "detail": {
+    "Collard, Gilbert": 2,
+    "Pajot, Ludovic": 1
+   }
+  },
+  "V||verrou de Bercy": {
+   "n": 3,
+   "detail": {
+    "Ménard, Emmanuelle": 3
+   }
+  },
+  "V||fraude sociale": {
+   "n": 28,
+   "detail": {
+    "Ménard, Emmanuelle": 20,
+    "Chenu, Sébastien": 6,
+    "Pajot, Ludovic": 1,
+    "Le Pen, Marine": 1
+   }
+  },
+  "V||suppression de l'ISF": {
+   "n": 11,
+   "detail": {
+    "Ménard, Emmanuelle": 5,
+    "Chenu, Sébastien": 4,
+    "Pajot, Ludovic": 1,
+    "Collard, Gilbert": 1
+   }
+  },
+  "V||flat tax / PFU": {
+   "n": 1,
+   "detail": {
+    "Bilde, Bruno": 1
+   }
+  },
+  "V||CICE": {
+   "n": 23,
+   "detail": {
+    "Ménard, Emmanuelle": 9,
+    "Pajot, Ludovic": 4,
+    "Chenu, Sébastien": 4,
+    "Le Pen, Marine": 3,
+    "Lorho, Marie-France": 2,
+    "Bilde, Bruno": 1
+   }
+  },
+  "V||bouclier fiscal": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Riches / hauts revenus": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Actionnaires / rentiers / héritiers": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Grandes entreprises / multinationales / GAFA": {
+   "n": 3,
+   "detail": {
+    "Bilde, Bruno": 1,
+    "Meizonnet, Nicolas": 1,
+    "Le Pen, Marine": 1
+   }
+  },
+  "G||PME / TPE / artisans / indépendants": {
+   "n": 2,
+   "detail": {
+    "Le Pen, Marine": 2
+   }
+  },
+  "G||Agriculteurs": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Classes moyennes": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Modestes / pauvres / classes populaires": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Salariés / travailleurs": {
+   "n": 1,
+   "detail": {
+    "Bilde, Bruno": 1
+   }
+  },
+  "G||Retraités": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Familles / jeunes / étudiants": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Automobilistes / ruraux": {
+   "n": 0,
+   "detail": {}
+  },
+  "G||Ménages / contribuables / Français": {
+   "n": 5,
+   "detail": {
+    "Pajot, Ludovic": 2,
+    "Ménard, Emmanuelle": 1,
+    "Meizonnet, Nicolas": 1,
+    "Chenu, Sébastien": 1
+   }
+  }
+ },
+ "r4": {
+  "ciblé||Riches / hauts revenus": {
+   "n": 0,
+   "total_dedup": 63
+  },
+  "ciblé||Actionnaires / rentiers / héritiers": {
+   "n": 0,
+   "total_dedup": 0
+  },
+  "ciblé||Grandes entreprises / multinationales / GAFA": {
+   "n": 0,
+   "total_dedup": 104
+  },
+  "ciblé||PME / TPE / artisans / indépendants": {
+   "n": 0,
+   "total_dedup": 11
+  },
+  "ciblé||Agriculteurs": {
+   "n": 0,
+   "total_dedup": 6
+  },
+  "ciblé||Classes moyennes": {
+   "n": 0,
+   "total_dedup": 10
+  },
+  "ciblé||Modestes / pauvres / classes populaires": {
+   "n": 0,
+   "total_dedup": 3
+  },
+  "ciblé||Salariés / travailleurs": {
+   "n": 0,
+   "total_dedup": 21
+  },
+  "ciblé||Retraités": {
+   "n": 10,
+   "total_dedup": 104
+  },
+  "ciblé||Familles / jeunes / étudiants": {
+   "n": 0,
+   "total_dedup": 2
+  },
+  "ciblé||Automobilistes / ruraux": {
+   "n": 0,
+   "total_dedup": 4
+  },
+  "ciblé||Ménages / contribuables / Français": {
+   "n": 6,
+   "total_dedup": 127
+  },
+  "surtaxé||Riches / hauts revenus": {
+   "n": 0,
+   "total_dedup": 3
+  },
+  "surtaxé||Actionnaires / rentiers / héritiers": {
+   "n": 0,
+   "total_dedup": 0
+  },
+  "surtaxé||Grandes entreprises / multinationales / GAFA": {
+   "n": 0,
+   "total_dedup": 0
+  },
+  "surtaxé||PME / TPE / artisans / indépendants": {
+   "n": 0,
+   "total_dedup": 0
+  },
+  "surtaxé||Agriculteurs": {
+   "n": 0,
+   "total_dedup": 1
+  },
+  "surtaxé||Classes moyennes": {
+   "n": 0,
+   "total_dedup": 11
+  },
+  "surtaxé||Modestes / pauvres / classes populaires": {
+   "n": 0,
+   "total_dedup": 4
+  },
+  "surtaxé||Salariés / travailleurs": {
+   "n": 0,
+   "total_dedup": 0
+  },
+  "surtaxé||Retraités": {
+   "n": 0,
+   "total_dedup": 8
+  },
+  "surtaxé||Familles / jeunes / étudiants": {
+   "n": 0,
+   "total_dedup": 2
+  },
+  "surtaxé||Automobilistes / ruraux": {
+   "n": 1,
+   "total_dedup": 1
+  },
+  "surtaxé||Ménages / contribuables / Français": {
+   "n": 0,
+   "total_dedup": 30
+  },
+  "favorisé||Riches / hauts revenus": {
+   "n": 0,
+   "total_dedup": 176
+  },
+  "favorisé||Actionnaires / rentiers / héritiers": {
+   "n": 0,
+   "total_dedup": 10
+  },
+  "favorisé||Grandes entreprises / multinationales / GAFA": {
+   "n": 0,
+   "total_dedup": 33
+  },
+  "favorisé||PME / TPE / artisans / indépendants": {
+   "n": 0,
+   "total_dedup": 16
+  },
+  "favorisé||Agriculteurs": {
+   "n": 0,
+   "total_dedup": 8
+  },
+  "favorisé||Classes moyennes": {
+   "n": 0,
+   "total_dedup": 6
+  },
+  "favorisé||Modestes / pauvres / classes populaires": {
+   "n": 0,
+   "total_dedup": 7
+  },
+  "favorisé||Salariés / travailleurs": {
+   "n": 1,
+   "total_dedup": 18
+  },
+  "favorisé||Retraités": {
+   "n": 1,
+   "total_dedup": 12
+  },
+  "favorisé||Familles / jeunes / étudiants": {
+   "n": 0,
+   "total_dedup": 29
+  },
+  "favorisé||Automobilistes / ruraux": {
+   "n": 0,
+   "total_dedup": 1
+  },
+  "favorisé||Ménages / contribuables / Français": {
+   "n": 1,
+   "total_dedup": 67
+  }
+ }
+}

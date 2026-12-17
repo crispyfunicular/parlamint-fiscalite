@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="401.240625pt" height="257.2416pt" viewBox="0 0 401.240625 257.2416" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 257.2416 
+L 401.240625 257.2416 
+L 401.240625 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 132.48 226.9224 
+L 391.68 226.9224 
+L 391.68 40.4424 
+L 132.48 40.4424 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 132.48 226.9224 
+L 132.48 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="132.48" y="235.240759" transform="rotate(-0 132.48 235.240759)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 169.508571 226.9224 
+L 169.508571 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="169.508571" y="235.240759" transform="rotate(-0 169.508571 235.240759)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 206.537143 226.9224 
+L 206.537143 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="206.537143" y="235.240759" transform="rotate(-0 206.537143 235.240759)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 243.565714 226.9224 
+L 243.565714 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="243.565714" y="235.240759" transform="rotate(-0 243.565714 235.240759)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 280.594286 226.9224 
+L 280.594286 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="280.594286" y="235.240759" transform="rotate(-0 280.594286 235.240759)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 317.622857 226.9224 
+L 317.622857 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="317.622857" y="235.240759" transform="rotate(-0 317.622857 235.240759)">100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 354.651429 226.9224 
+L 354.651429 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="354.651429" y="235.240759" transform="rotate(-0 354.651429 235.240759)">120</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 391.68 226.9224 
+L 391.68 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="391.68" y="235.240759" transform="rotate(-0 391.68 235.240759)">140</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17"/>
+     <g id="text_9">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="52.462962" transform="rotate(-0 129.48 52.462962)">Grandes entreprises, GAFA</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18"/>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="67.898208" transform="rotate(-0 129.48 67.898208)">Ménages, Français</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19"/>
+     <g id="text_11">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="83.033453" transform="rotate(-0 129.48 83.033453)">Riches, hauts revenus</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20"/>
+     <g id="text_12">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="98.468699" transform="rotate(-0 129.48 98.468699)">Retraités</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21"/>
+     <g id="text_13">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="113.753945" transform="rotate(-0 129.48 113.753945)">PME, artisans, indépendants</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22"/>
+     <g id="text_14">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="128.889191" transform="rotate(-0 129.48 128.889191)">Automobilistes, ruraux</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23"/>
+     <g id="text_15">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="144.174437" transform="rotate(-0 129.48 144.174437)">Classes moyennes</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24"/>
+     <g id="text_16">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="159.609683" transform="rotate(-0 129.48 159.609683)">Salariés</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25"/>
+     <g id="text_17">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="174.744929" transform="rotate(-0 129.48 174.744929)">Agriculteurs</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26"/>
+     <g id="text_18">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="190.030175" transform="rotate(-0 129.48 190.030175)">Modestes, classes populaires</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27"/>
+     <g id="text_19">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="205.465421" transform="rotate(-0 129.48 205.465421)">Familles, jeunes, étudiants</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28"/>
+     <g id="text_20">
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="220.600667" transform="rotate(-0 129.48 220.600667)">Actionnaires, rentiers</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 132.48 45.333679 
+L 361.028571 45.333679 
+C 362.619195 45.333679 363.908571 46.623055 363.908571 48.213679 
+L 363.908571 51.013416 
+C 363.908571 52.60404 362.619195 53.893416 361.028571 53.893416 
+L 132.48 53.893416 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 132.48 60.618925 
+L 197.28 60.618925 
+L 197.28 69.178662 
+L 132.48 69.178662 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 198.72 60.618925 
+L 235.131429 60.618925 
+C 236.722053 60.618925 238.011429 61.908301 238.011429 63.498925 
+L 238.011429 66.298662 
+C 238.011429 67.889286 236.722053 69.178662 235.131429 69.178662 
+L 198.72 69.178662 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 132.48 75.90417 
+L 180.617143 75.90417 
+L 180.617143 84.463908 
+L 132.48 84.463908 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 182.057143 75.90417 
+L 182.057143 75.90417 
+C 183.306919 75.90417 184.32 77.193546 184.32 78.78417 
+L 184.32 81.583908 
+C 184.32 83.174532 183.306919 84.463908 182.057143 84.463908 
+L 182.057143 84.463908 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 132.48 91.189416 
+L 154.697143 91.189416 
+L 154.697143 99.749154 
+L 132.48 99.749154 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 156.137143 91.189416 
+L 177.737143 91.189416 
+C 179.327767 91.189416 180.617143 92.478792 180.617143 94.069416 
+L 180.617143 96.869154 
+C 180.617143 98.459778 179.327767 99.749154 177.737143 99.749154 
+L 156.137143 99.749154 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 132.48 106.474662 
+L 146.262857 106.474662 
+C 147.853481 106.474662 149.142857 107.764038 149.142857 109.354662 
+L 149.142857 112.1544 
+C 149.142857 113.745024 147.853481 115.0344 146.262857 115.0344 
+L 132.48 115.0344 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 132.48 121.759908 
+L 143.588571 121.759908 
+L 143.588571 130.319646 
+L 132.48 130.319646 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 145.028571 121.759908 
+L 145.028571 121.759908 
+C 145.255803 121.759908 145.44 123.049284 145.44 124.639908 
+L 145.44 127.439646 
+C 145.44 129.03027 145.255803 130.319646 145.028571 130.319646 
+L 145.028571 130.319646 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 132.48 137.045154 
+L 139.885714 137.045154 
+L 139.885714 145.604892 
+L 132.48 145.604892 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 141.325714 137.045154 
+L 141.325714 137.045154 
+C 142.57549 137.045154 143.588571 138.33453 143.588571 139.925154 
+L 143.588571 142.724892 
+C 143.588571 144.315516 142.57549 145.604892 141.325714 145.604892 
+L 141.325714 145.604892 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 132.48 152.3304 
+L 135.154286 152.3304 
+C 136.74491 152.3304 138.034286 153.619776 138.034286 155.2104 
+L 138.034286 158.010138 
+C 138.034286 159.600762 136.74491 160.890138 135.154286 160.890138 
+L 132.48 160.890138 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 132.48 167.615646 
+L 136.182857 167.615646 
+L 136.182857 176.175384 
+L 132.48 176.175384 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 137.622857 167.615646 
+L 137.622857 167.615646 
+C 137.850089 167.615646 138.034286 168.905022 138.034286 170.495646 
+L 138.034286 173.295384 
+C 138.034286 174.886008 137.850089 176.175384 137.622857 176.175384 
+L 137.622857 176.175384 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 132.48 182.900892 
+L 136.182857 182.900892 
+L 136.182857 191.46063 
+L 132.48 191.46063 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 137.622857 182.900892 
+L 137.622857 182.900892 
+C 137.850089 182.900892 138.034286 184.190268 138.034286 185.780892 
+L 138.034286 188.58063 
+C 138.034286 190.171254 137.850089 191.46063 137.622857 191.46063 
+L 137.622857 191.46063 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 132.48 198.186138 
+L 134.331429 198.186138 
+L 134.331429 206.745875 
+L 132.48 206.745875 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 135.771429 198.186138 
+L 135.771429 198.186138 
+C 135.998661 198.186138 136.182857 199.475514 136.182857 201.066138 
+L 136.182857 203.865875 
+C 136.182857 205.456499 135.998661 206.745875 135.771429 206.745875 
+L 135.771429 206.745875 
+z
+" clip-path="url(#p1bb216d6d4)" style="fill: #f47230"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 132.48 226.9224 
+L 132.48 40.4424 
+" clip-path="url(#p1bb216d6d4)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="367.908571" y="51.431907" transform="rotate(-0 367.908571 51.431907)">125</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="242.011429" y="66.717153" transform="rotate(-0 242.011429 66.717153)">57</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="188.32" y="82.002399" transform="rotate(-0 188.32 82.002399)">28</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="184.617143" y="97.287645" transform="rotate(-0 184.617143 97.287645)">26</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="153.142857" y="112.572891" transform="rotate(-0 153.142857 112.572891)">9</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="149.44" y="127.858136" transform="rotate(-0 149.44 127.858136)">7</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="147.588571" y="143.143382" transform="rotate(-0 147.588571 143.143382)">6</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="158.428628" transform="rotate(-0 142.034286 158.428628)">3</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="173.713874" transform="rotate(-0 142.034286 173.713874)">3</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="188.99912" transform="rotate(-0 142.034286 188.99912)">3</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="140.182857" y="204.284366" transform="rotate(-0 140.182857 204.284366)">2</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="136.48" y="219.569612" transform="rotate(-0 136.48 219.569612)">0</text>
+   </g>
+   <g id="info-0" class="info zone" data-info="Grandes entreprises, GAFA&#10;#257de0|Verbe neutre : 125&#10;#f47230|Verbe polémique : 0&#10;Total : 125 occurrences">
+    <path d="M -1 41.970925 
+L 391.68 41.970925 
+L 391.68 57.25617 
+L -1 57.25617 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-1" class="info zone" data-info="Ménages, Français&#10;#257de0|Verbe neutre : 35&#10;#f47230|Verbe polémique : 22&#10;Total : 57 occurrences">
+    <path d="M -1 57.25617 
+L 391.68 57.25617 
+L 391.68 72.541416 
+L -1 72.541416 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-2" class="info zone" data-info="Riches, hauts revenus&#10;#257de0|Verbe neutre : 26&#10;#f47230|Verbe polémique : 2&#10;Total : 28 occurrences">
+    <path d="M -1 72.541416 
+L 391.68 72.541416 
+L 391.68 87.826662 
+L -1 87.826662 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-3" class="info zone" data-info="Retraités&#10;#257de0|Verbe neutre : 12&#10;#f47230|Verbe polémique : 14&#10;Total : 26 occurrences">
+    <path d="M -1 87.826662 
+L 391.68 87.826662 
+L 391.68 103.111908 
+L -1 103.111908 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-4" class="info zone" data-info="PME, artisans, indépendants&#10;#257de0|Verbe neutre : 9&#10;#f47230|Verbe polémique : 0&#10;Total : 9 occurrences">
+    <path d="M -1 103.111908 
+L 391.68 103.111908 
+L 391.68 118.397154 
+L -1 118.397154 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-5" class="info zone" data-info="Automobilistes, ruraux&#10;#257de0|Verbe neutre : 6&#10;#f47230|Verbe polémique : 1&#10;Total : 7 occurrences">
+    <path d="M -1 118.397154 
+L 391.68 118.397154 
+L 391.68 133.6824 
+L -1 133.6824 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-6" class="info zone" data-info="Classes moyennes&#10;#257de0|Verbe neutre : 4&#10;#f47230|Verbe polémique : 2&#10;Total : 6 occurrences">
+    <path d="M -1 133.6824 
+L 391.68 133.6824 
+L 391.68 148.967646 
+L -1 148.967646 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-7" class="info zone" data-info="Salariés&#10;#257de0|Verbe neutre : 3&#10;#f47230|Verbe polémique : 0&#10;Total : 3 occurrences">
+    <path d="M -1 148.967646 
+L 391.68 148.967646 
+L 391.68 164.252892 
+L -1 164.252892 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-8" class="info zone" data-info="Agriculteurs&#10;#257de0|Verbe neutre : 2&#10;#f47230|Verbe polémique : 1&#10;Total : 3 occurrences">
+    <path d="M -1 164.252892 
+L 391.68 164.252892 
+L 391.68 179.538138 
+L -1 179.538138 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-9" class="info zone" data-info="Modestes, classes populaires&#10;#257de0|Verbe neutre : 2&#10;#f47230|Verbe polémique : 1&#10;Total : 3 occurrences">
+    <path d="M -1 179.538138 
+L 391.68 179.538138 
+L 391.68 194.823384 
+L -1 194.823384 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-10" class="info zone" data-info="Familles, jeunes, étudiants&#10;#257de0|Verbe neutre : 1&#10;#f47230|Verbe polémique : 1&#10;Total : 2 occurrences">
+    <path d="M -1 194.823384 
+L 391.68 194.823384 
+L 391.68 210.10863 
+L -1 210.10863 
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="info-11" class="info zone" data-info="Actionnaires, rentiers&#10;#257de0|Verbe neutre : 0&#10;#f47230|Verbe polémique : 0&#10;Total : 0 occurrence">
+    <path d="M -1 210.10863 
+L 391.68 210.10863 
+L 391.68 225.393875 
+L -1 225.393875 
+" style="fill: none; opacity: 0"/>
+   </g>
+  </g>
+  <g id="patch_22">
+   <path d="M 2.88 10.3392 
+L 9.792 10.3392 
+L 9.792 2.88 
+L 2.88 2.88 
+z
+" style="fill: #257de0"/>
+  </g>
+  <g id="patch_23">
+   <path d="M 2.88 23.6592 
+L 9.792 23.6592 
+L 9.792 16.2 
+L 2.88 16.2 
+z
+" style="fill: #f47230"/>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="13.248" y="8.428233" transform="rotate(-0 13.248 8.428233)">Verbe neutre (taxer, fiscaliser)</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="13.248" y="21.888233" transform="rotate(-0 13.248 21.888233)">Verbe polémique (ponctionner, matraquer, surtaxer)</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="2.88" y="251.735194" transform="rotate(-0 2.88 251.735194)">Occurrences par groupe social, 2017-2022. Hors 62 « entreprises » sans précision, 11 propriétaires et 46 autres acteurs.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1bb216d6d4">
+   <rect x="132.48" y="40.4424" width="259.2" height="186.48"/>
+  </clipPath>
+ </defs>
+</svg>

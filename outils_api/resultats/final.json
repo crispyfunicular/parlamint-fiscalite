@@ -1,0 +1,1957 @@
+{
+ "sizes": {
+  "years": {
+   "2020": 10930909,
+   "2021": 11432802,
+   "2018": 13416230,
+   "2019": 11927038,
+   "2017": 5648546,
+   "2022": 2187334
+  },
+  "blocs": {
+   "Sans groupe (-)": 12931360,
+   "Majorité": 15983507,
+   "Droite": 11801563,
+   "Gauche": 12754846,
+   "LT": 2071583
+  },
+  "fisc_years": {
+   "2017": 18538,
+   "2018": 23149,
+   "2019": 22344,
+   "2020": 15933,
+   "2021": 10567,
+   "2022": 1153
+  },
+  "fisc_blocs": {
+   "Sans groupe (-)": 19378,
+   "Majorité": 22441,
+   "Droite": 21262,
+   "Gauche": 24186,
+   "LT": 4417
+  },
+  "fisc_total": 91684
+ },
+ "r1": {
+  "[lemma=\"impôt|taxe|fiscalité|fiscal\"]": {
+   "total": 58770,
+   "years": {
+    "2017": 11251,
+    "2018": 15118,
+    "2019": 15176,
+    "2020": 9505,
+    "2021": 6995,
+    "2022": 725
+   },
+   "blocs": {
+    "Sans groupe (-)": 12711,
+    "Majorité": 14674,
+    "Droite": 13049,
+    "Gauche": 15398,
+    "LT": 2938
+   },
+   "party": {
+    "-": 12711,
+    "LAREM": 11507,
+    "LR": 10070,
+    "FI": 5877,
+    "GDR": 4796,
+    "SOC": 3310,
+    "LT": 2938,
+    "MODEM": 2055,
+    "UDI-AGIR": 1525,
+    "NG": 1118,
+    "DEM": 642,
+    "LC": 578,
+    "AGIR-E": 470,
+    "UDI_I": 396,
+    "UDI-A-I": 349,
+    "EDS": 297,
+    "UDI-I": 131
+   }
+  },
+  "[lemma=\"impôt\"]": {
+   "total": 19117,
+   "years": {
+    "2017": 3725,
+    "2018": 4231,
+    "2019": 4808,
+    "2020": 3888,
+    "2021": 2276,
+    "2022": 189
+   },
+   "blocs": {
+    "Sans groupe (-)": 4175,
+    "Droite": 4402,
+    "Majorité": 4324,
+    "Gauche": 5316,
+    "LT": 900
+   },
+   "party": {
+    "-": 4175,
+    "LR": 3544,
+    "LAREM": 3350,
+    "FI": 2154,
+    "GDR": 1632,
+    "SOC": 1132,
+    "LT": 900,
+    "MODEM": 605,
+    "UDI-AGIR": 443,
+    "NG": 282,
+    "DEM": 227,
+    "LC": 169,
+    "AGIR-E": 142,
+    "EDS": 116,
+    "UDI_I": 115,
+    "UDI-A-I": 98,
+    "UDI-I": 33
+   }
+  },
+  "[word=\"CSG\"]": {
+   "total": 2987,
+   "years": {
+    "2017": 1137,
+    "2018": 1036,
+    "2019": 389,
+    "2020": 327,
+    "2021": 90,
+    "2022": 8
+   },
+   "blocs": {
+    "Droite": 1111,
+    "Sans groupe (-)": 549,
+    "Majorité": 554,
+    "Gauche": 677,
+    "LT": 96
+   },
+   "party": {
+    "LR": 909,
+    "-": 549,
+    "LAREM": 454,
+    "GDR": 213,
+    "FI": 182,
+    "NG": 158,
+    "SOC": 120,
+    "LC": 102,
+    "LT": 96,
+    "MODEM": 93,
+    "UDI-AGIR": 73,
+    "UDI_I": 18,
+    "AGIR-E": 7,
+    "UDI-A-I": 7,
+    "EDS": 4,
+    "UDI-I": 2
+   }
+  },
+  "[word=\"ISF\"]": {
+   "total": 1851,
+   "years": {
+    "2017": 597,
+    "2018": 412,
+    "2019": 468,
+    "2020": 237,
+    "2021": 130,
+    "2022": 7
+   },
+   "blocs": {
+    "Gauche": 1012,
+    "Droite": 322,
+    "Sans groupe (-)": 233,
+    "Majorité": 236,
+    "LT": 48
+   },
+   "party": {
+    "FI": 387,
+    "GDR": 313,
+    "LR": 260,
+    "-": 233,
+    "SOC": 231,
+    "LAREM": 166,
+    "NG": 78,
+    "MODEM": 67,
+    "LT": 48,
+    "UDI-AGIR": 34,
+    "LC": 26,
+    "EDS": 3,
+    "DEM": 2,
+    "UDI_I": 2,
+    "AGIR-E": 1
+   }
+  },
+  "[word=\"IFI\"]": {
+   "total": 656,
+   "years": {
+    "2017": 308,
+    "2018": 102,
+    "2019": 110,
+    "2020": 69,
+    "2021": 63,
+    "2022": 4
+   },
+   "blocs": {
+    "Droite": 264,
+    "Majorité": 160,
+    "Sans groupe (-)": 117,
+    "LT": 32,
+    "Gauche": 83
+   },
+   "party": {
+    "LR": 236,
+    "LAREM": 121,
+    "-": 117,
+    "LT": 32,
+    "MODEM": 28,
+    "SOC": 26,
+    "NG": 25,
+    "GDR": 19,
+    "UDI-AGIR": 14,
+    "LC": 12,
+    "DEM": 11,
+    "FI": 9,
+    "EDS": 4,
+    "UDI_I": 2
+   }
+  },
+  "[lemma=\"taxe\"] [word=\"d'\"] [word=\"habitation\"]": {
+   "total": 2213,
+   "years": {
+    "2017": 698,
+    "2018": 513,
+    "2019": 606,
+    "2020": 180,
+    "2021": 179,
+    "2022": 37
+   },
+   "blocs": {
+    "Sans groupe (-)": 616,
+    "Droite": 588,
+    "Majorité": 455,
+    "Gauche": 431,
+    "LT": 123
+   },
+   "party": {
+    "-": 616,
+    "LR": 483,
+    "LAREM": 362,
+    "SOC": 144,
+    "LT": 123,
+    "FI": 111,
+    "GDR": 89,
+    "NG": 87,
+    "MODEM": 66,
+    "UDI-AGIR": 45,
+    "LC": 39,
+    "DEM": 17,
+    "UDI-A-I": 17,
+    "AGIR-E": 10,
+    "UDI-I": 2,
+    "UDI_I": 2
+   }
+  },
+  "[lemma=\"taxe\"] [word=\"carbone\"]": {
+   "total": 295,
+   "years": {
+    "2017": 32,
+    "2018": 92,
+    "2019": 87,
+    "2020": 43,
+    "2021": 36,
+    "2022": 5
+   },
+   "blocs": {
+    "Sans groupe (-)": 60,
+    "Gauche": 97,
+    "Droite": 76,
+    "Majorité": 44,
+    "LT": 18
+   },
+   "party": {
+    "-": 60,
+    "FI": 53,
+    "LR": 52,
+    "LAREM": 28,
+    "SOC": 26,
+    "LT": 18,
+    "GDR": 17,
+    "UDI-AGIR": 11,
+    "MODEM": 11,
+    "UDI_I": 9,
+    "DEM": 4,
+    "LC": 4,
+    "EDS": 1,
+    "AGIR-E": 1
+   }
+  }
+ },
+ "r2": {
+  "q": "[dep=\"obj|nsubj:pass\" & dep_head_lemma=\"taxer|surtaxer|ponctionner|matraquer|fiscaliser\" & pos=\"NOUN|PROPN|ADJ\"]",
+  "top": [
+   1468,
+   [
+    [
+     "revenu",
+     67
+    ],
+    [
+     "entreprise",
+     62
+    ],
+    [
+     "capital",
+     43
+    ],
+    [
+     "géant",
+     43
+    ],
+    [
+     "dividende",
+     37
+    ],
+    [
+     "bénéfice",
+     32
+    ],
+    [
+     "produit",
+     31
+    ],
+    [
+     "retraité",
+     24
+    ],
+    [
+     "gafa",
+     23
+    ],
+    [
+     "million",
+     23
+    ],
+    [
+     "riche",
+     23
+    ],
+    [
+     "français",
+     23
+    ],
+    [
+     "milliard",
+     22
+    ],
+    [
+     "chiffre",
+     21
+    ],
+    [
+     "plus-value",
+     20
+    ],
+    [
+     "pollution",
+     19
+    ],
+    [
+     "profiteur",
+     19
+    ],
+    [
+     "kérosène",
+     17
+    ],
+    [
+     "budget",
+     14
+    ],
+    [
+     "carburant",
+     13
+    ],
+    [
+     "patrimoine",
+     13
+    ],
+    [
+     "profit",
+     13
+    ],
+    [
+     "travail",
+     12
+    ],
+    [
+     "propriétaire",
+     11
+    ],
+    [
+     "transaction",
+     11
+    ],
+    [
+     "crédit",
+     11
+    ],
+    [
+     "partie",
+     10
+    ],
+    [
+     "entrepôt",
+     10
+    ],
+    [
+     "importation",
+     10
+    ],
+    [
+     "multinationale",
+     10
+    ]
+   ]
+  ]
+ },
+ "r3": {
+  "q": "[lemma=\"cadeau\"] [lemma=\"fiscal\"]? [word=\"aux|pour\"] [pos=\"DET\"]? [lemma=\"plus\"]? [pos=\"ADJ|NOUN\"]",
+  "top": [
+   254,
+   [
+    [
+     "riche",
+     105
+    ],
+    [
+     "entreprise",
+     43
+    ],
+    [
+     "grand",
+     19
+    ],
+    [
+     "fortuné",
+     7
+    ],
+    [
+     "actionnaire",
+     5
+    ],
+    [
+     "aisé",
+     5
+    ],
+    [
+     "personne",
+     5
+    ],
+    [
+     "opérateur",
+     5
+    ],
+    [
+     "gros",
+     5
+    ],
+    [
+     "salarié",
+     3
+    ],
+    [
+     "nanti",
+     3
+    ],
+    [
+     "agent",
+     2
+    ],
+    [
+     "collectivité",
+     2
+    ],
+    [
+     "rentier",
+     2
+    ],
+    [
+     "ami",
+     2
+    ]
+   ]
+  ],
+  "dist": {
+   "total": 254,
+   "years": {
+    "2017": 66,
+    "2018": 63,
+    "2019": 49,
+    "2020": 49,
+    "2021": 24,
+    "2022": 3
+   },
+   "blocs": {
+    "Gauche": 202,
+    "Majorité": 20,
+    "Sans groupe (-)": 14,
+    "Droite": 12,
+    "LT": 6
+   },
+   "party": {
+    "FI": 116,
+    "GDR": 61,
+    "SOC": 15,
+    "LAREM": 15,
+    "-": 14,
+    "LR": 11,
+    "NG": 10,
+    "LT": 6,
+    "AGIR-E": 2,
+    "MODEM": 2,
+    "DEM": 1,
+    "UDI-A-I": 1
+   }
+  }
+ },
+ "r4": {
+  "ciblé||Riches / hauts revenus": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"riche|aisé|fortuné|nanti|privilégié|milliardaire|millionnaire|ultra-riche|ultrariche|superriche|possédant\"] | [lemma=\"grand|gros|haut\"] [lemma=\"fortune|patrimoine|revenu|salaire\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 63,
+   "total": 63,
+   "years": {
+    "2021": 13,
+    "2020": 23,
+    "2019": 12,
+    "2018": 8,
+    "2017": 7
+   },
+   "blocs": {
+    "Sans groupe (-)": 5,
+    "Gauche": 50,
+    "LT": 2,
+    "Majorité": 4,
+    "Droite": 2
+   },
+   "party": {
+    "-": 5,
+    "GDR": 18,
+    "FI": 23,
+    "LT": 2,
+    "SOC": 8,
+    "EDS": 1,
+    "LAREM": 3,
+    "MODEM": 1,
+    "UDI-AGIR": 1,
+    "LR": 1
+   }
+  },
+  "ciblé||Actionnaires / rentiers / héritiers": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"actionnaire|rentier|héritier|spéculateur|investisseur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 0,
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "ciblé||Grandes entreprises / multinationales / GAFA": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur\"] | [lemma=\"grand|gros\"] [lemma=\"entreprise|groupe|société|compagnie|firme\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 104,
+   "total": 104,
+   "years": {
+    "2022": 2,
+    "2021": 21,
+    "2020": 17,
+    "2019": 24,
+    "2018": 31,
+    "2017": 9
+   },
+   "blocs": {
+    "Gauche": 59,
+    "Sans groupe (-)": 17,
+    "Majorité": 14,
+    "Droite": 11,
+    "LT": 3
+   },
+   "party": {
+    "FI": 36,
+    "-": 17,
+    "GDR": 18,
+    "DEM": 1,
+    "LR": 9,
+    "LT": 3,
+    "SOC": 5,
+    "LAREM": 12,
+    "UDI-I": 1,
+    "UDI-AGIR": 1,
+    "MODEM": 1
+   }
+  },
+  "ciblé||PME / TPE / artisans / indépendants": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"PME|TPE|pme|tpe|artisan|commerçant|auto-entrepreneur|micro-entrepreneur|entrepreneur|restaurateur\"] | [lemma=\"indépendant\" & pos=\"NOUN\"] | [lemma=\"petit|moyen\"] [lemma=\"entreprise|commerce\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 11,
+   "total": 11,
+   "years": {
+    "2021": 2,
+    "2020": 4,
+    "2019": 2,
+    "2018": 1,
+    "2017": 2
+   },
+   "blocs": {
+    "Gauche": 3,
+    "Droite": 4,
+    "Majorité": 3,
+    "Sans groupe (-)": 1
+   },
+   "party": {
+    "FI": 1,
+    "LR": 4,
+    "GDR": 1,
+    "LAREM": 1,
+    "MODEM": 2,
+    "-": 1,
+    "NG": 1
+   }
+  },
+  "ciblé||Agriculteurs": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"agriculteur|exploitant|paysan|éleveur|viticulteur|pêcheur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 6,
+   "total": 6,
+   "years": {
+    "2021": 2,
+    "2019": 1,
+    "2018": 1,
+    "2017": 2
+   },
+   "blocs": {
+    "Majorité": 1,
+    "Droite": 4,
+    "Gauche": 1
+   },
+   "party": {
+    "AGIR-E": 1,
+    "LR": 2,
+    "GDR": 1,
+    "UDI-AGIR": 1,
+    "LC": 1
+   }
+  },
+  "ciblé||Classes moyennes": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"classe\"] [lemma=\"moyen\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 10,
+   "total": 10,
+   "years": {
+    "2020": 1,
+    "2019": 8,
+    "2018": 1
+   },
+   "blocs": {
+    "Sans groupe (-)": 1,
+    "LT": 2,
+    "Gauche": 2,
+    "Droite": 4,
+    "Majorité": 1
+   },
+   "party": {
+    "-": 1,
+    "LT": 2,
+    "SOC": 1,
+    "UDI-AGIR": 1,
+    "LR": 3,
+    "MODEM": 1,
+    "GDR": 1
+   }
+  },
+  "ciblé||Modestes / pauvres / classes populaires": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"modeste|pauvre|précaire|défavorisé|démuni|smicard\"] | [lemma=\"classe|milieu\"] [lemma=\"populaire\"] | [lemma=\"petit|bas|faible\"] [lemma=\"revenu|salaire\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 3,
+   "total": 3,
+   "years": {
+    "2020": 1,
+    "2019": 2
+   },
+   "blocs": {
+    "Gauche": 3
+   },
+   "party": {
+    "EDS": 1,
+    "SOC": 1,
+    "GDR": 1
+   }
+  },
+  "ciblé||Salariés / travailleurs": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"salarié|travailleur|ouvrier|employé|fonctionnaire\" & pos=\"NOUN\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 21,
+   "total": 21,
+   "years": {
+    "2020": 1,
+    "2019": 5,
+    "2018": 7,
+    "2017": 8
+   },
+   "blocs": {
+    "Gauche": 7,
+    "Sans groupe (-)": 3,
+    "Majorité": 3,
+    "Droite": 8
+   },
+   "party": {
+    "FI": 1,
+    "-": 3,
+    "LAREM": 3,
+    "LR": 8,
+    "GDR": 2,
+    "SOC": 1,
+    "NG": 3
+   }
+  },
+  "ciblé||Retraités": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"retraité|pensionné\"] | [lemma=\"petit\"] [lemma=\"retraite|pension\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 105,
+   "total": 104,
+   "years": {
+    "2022": 1,
+    "2020": 4,
+    "2019": 23,
+    "2018": 54,
+    "2017": 22
+   },
+   "blocs": {
+    "Gauche": 39,
+    "Sans groupe (-)": 17,
+    "Droite": 34,
+    "Majorité": 9,
+    "LT": 5
+   },
+   "party": {
+    "SOC": 14,
+    "-": 17,
+    "LR": 28,
+    "LAREM": 6,
+    "GDR": 13,
+    "LT": 5,
+    "FI": 7,
+    "UDI-AGIR": 5,
+    "MODEM": 3,
+    "NG": 5,
+    "LC": 1
+   }
+  },
+  "ciblé||Familles / jeunes / étudiants": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"famille|étudiant|parent|veuve\"] | [lemma=\"jeune\" & pos=\"NOUN\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 2,
+   "total": 2,
+   "years": {
+    "2020": 1,
+    "2019": 1
+   },
+   "blocs": {
+    "Droite": 1,
+    "LT": 1
+   },
+   "party": {
+    "LR": 1,
+    "LT": 1
+   }
+  },
+  "ciblé||Automobilistes / ruraux": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"automobiliste|conducteur\"] | [lemma=\"rural|routier\" & pos=\"NOUN\"] | [lemma=\"gilet\"] [lemma=\"jaune\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 4,
+   "total": 4,
+   "years": {
+    "2021": 1,
+    "2020": 1,
+    "2019": 1,
+    "2018": 1
+   },
+   "blocs": {
+    "Droite": 2,
+    "Gauche": 2
+   },
+   "party": {
+    "LR": 2,
+    "FI": 2
+   }
+  },
+  "ciblé||Ménages / contribuables / Français": {
+   "q": "([lemma=\"taxer|imposer|fiscaliser\"] | [lemma=\"faire\"] [lemma=\"payer|contribuer|cotiser|participer\"] | [lemma=\"mettre\"] [word=\"à\"] [word=\"contribution\"] | [lemma=\"demander|exiger|réclamer|solliciter\"] []{0,3} [lemma=\"effort|contribution|participation\"] []{0,3} [word=\"aux|à|des\"] | [lemma=\"contribution|participation|effort\"] [lemma=\"exceptionnel|supplémentaire|fiscal\"]? [word=\"des|du|de\"] | [lemma=\"hausse|augmentation|alourdissement|relèvement|surtaxe|pression|poids|charge\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"sur|pour|des|aux|du|à|de|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"ménage|foyer|contribuable|concitoyen|citoyen|consommateur|français\" & pos!=\"ADJ\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 131,
+   "total": 127,
+   "years": {
+    "2022": 1,
+    "2021": 11,
+    "2020": 16,
+    "2019": 32,
+    "2018": 47,
+    "2017": 20
+   },
+   "blocs": {
+    "Droite": 39,
+    "Gauche": 24,
+    "Majorité": 28,
+    "Sans groupe (-)": 34,
+    "LT": 2
+   },
+   "party": {
+    "LR": 35,
+    "FI": 9,
+    "AGIR-E": 1,
+    "-": 34,
+    "GDR": 9,
+    "LAREM": 18,
+    "SOC": 6,
+    "MODEM": 9,
+    "UDI-A-I": 2,
+    "LT": 2,
+    "UDI-AGIR": 2
+   }
+  },
+  "surtaxé||Riches / hauts revenus": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"riche|aisé|fortuné|nanti|privilégié|milliardaire|millionnaire|ultra-riche|ultrariche|superriche|possédant\"] | [lemma=\"grand|gros|haut\"] [lemma=\"fortune|patrimoine|revenu|salaire\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 3,
+   "total": 3,
+   "years": {
+    "2017": 3
+   },
+   "blocs": {
+    "Gauche": 3
+   },
+   "party": {
+    "NG": 1,
+    "GDR": 2
+   }
+  },
+  "surtaxé||Actionnaires / rentiers / héritiers": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"actionnaire|rentier|héritier|spéculateur|investisseur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 0,
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "surtaxé||Grandes entreprises / multinationales / GAFA": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur\"] | [lemma=\"grand|gros\"] [lemma=\"entreprise|groupe|société|compagnie|firme\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 0,
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "surtaxé||PME / TPE / artisans / indépendants": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"PME|TPE|pme|tpe|artisan|commerçant|auto-entrepreneur|micro-entrepreneur|entrepreneur|restaurateur\"] | [lemma=\"indépendant\" & pos=\"NOUN\"] | [lemma=\"petit|moyen\"] [lemma=\"entreprise|commerce\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 0,
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "surtaxé||Agriculteurs": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"agriculteur|exploitant|paysan|éleveur|viticulteur|pêcheur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 1,
+   "total": 1,
+   "years": {
+    "2018": 1
+   },
+   "blocs": {
+    "Droite": 1
+   },
+   "party": {
+    "UDI-AGIR": 1
+   }
+  },
+  "surtaxé||Classes moyennes": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"classe\"] [lemma=\"moyen\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 11,
+   "total": 11,
+   "years": {
+    "2019": 9,
+    "2018": 2
+   },
+   "blocs": {
+    "Droite": 9,
+    "Majorité": 1,
+    "Gauche": 1
+   },
+   "party": {
+    "LR": 8,
+    "LAREM": 1,
+    "UDI-AGIR": 1,
+    "GDR": 1
+   }
+  },
+  "surtaxé||Modestes / pauvres / classes populaires": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"modeste|pauvre|précaire|défavorisé|démuni|smicard\"] | [lemma=\"classe|milieu\"] [lemma=\"populaire\"] | [lemma=\"petit|bas|faible\"] [lemma=\"revenu|salaire\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 4,
+   "total": 4,
+   "years": {
+    "2019": 1,
+    "2018": 1,
+    "2017": 2
+   },
+   "blocs": {
+    "Droite": 3,
+    "Gauche": 1
+   },
+   "party": {
+    "LR": 2,
+    "FI": 1,
+    "UDI-AGIR": 1
+   }
+  },
+  "surtaxé||Salariés / travailleurs": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"salarié|travailleur|ouvrier|employé|fonctionnaire\" & pos=\"NOUN\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 0,
+   "total": 0,
+   "years": {},
+   "blocs": {},
+   "party": {}
+  },
+  "surtaxé||Retraités": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"retraité|pensionné\"] | [lemma=\"petit\"] [lemma=\"retraite|pension\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 9,
+   "total": 8,
+   "years": {
+    "2022": 1,
+    "2019": 1,
+    "2018": 6
+   },
+   "blocs": {
+    "Droite": 5,
+    "Gauche": 3
+   },
+   "party": {
+    "LR": 5,
+    "SOC": 1,
+    "GDR": 1,
+    "FI": 1
+   }
+  },
+  "surtaxé||Familles / jeunes / étudiants": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"famille|étudiant|parent|veuve\"] | [lemma=\"jeune\" & pos=\"NOUN\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 2,
+   "total": 2,
+   "years": {
+    "2018": 1,
+    "2017": 1
+   },
+   "blocs": {
+    "Droite": 2
+   },
+   "party": {
+    "LR": 2
+   }
+  },
+  "surtaxé||Automobilistes / ruraux": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"automobiliste|conducteur\"] | [lemma=\"rural|routier\" & pos=\"NOUN\"] | [lemma=\"gilet\"] [lemma=\"jaune\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 1,
+   "total": 1,
+   "years": {
+    "2018": 1
+   },
+   "blocs": {
+    "Sans groupe (-)": 1
+   },
+   "party": {
+    "-": 1
+   }
+  },
+  "surtaxé||Ménages / contribuables / Français": {
+   "q": "([lemma=\"matraquer|surtaxer|surimposer|ponctionner|racketter|assommer|pressurer|étrangler|asphyxier|saigner|tondre|accabler\"] | [lemma=\"matraquage|ponction|racket|acharnement|ras-le-bol|overdose|fardeau|enfer|rage\"] [lemma=\"fiscal\"]? []{0,4} [word=\"sur|pour|des|aux|du|à|contre|de|subi|frappant|pesant|qui\"] [word=\"la|le|l'|les\"]? | [lemma=\"trop\"] [word=\"d'|de\"] [lemma=\"impôt|taxe|prélèvement\"] [] {0,3} [word=\"pour|sur|aux|des\"] [word=\"la|le|l'|les\"]?) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"ménage|foyer|contribuable|concitoyen|citoyen|consommateur|français\" & pos!=\"ADJ\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 30,
+   "total": 30,
+   "years": {
+    "2021": 1,
+    "2020": 2,
+    "2019": 7,
+    "2018": 17,
+    "2017": 3
+   },
+   "blocs": {
+    "Gauche": 3,
+    "Droite": 22,
+    "Majorité": 3,
+    "Sans groupe (-)": 1,
+    "LT": 1
+   },
+   "party": {
+    "SOC": 1,
+    "GDR": 1,
+    "LR": 20,
+    "LAREM": 3,
+    "-": 1,
+    "LT": 1,
+    "UDI-AGIR": 2,
+    "FI": 1
+   }
+  },
+  "favorisé||Riches / hauts revenus": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"riche|aisé|fortuné|nanti|privilégié|milliardaire|millionnaire|ultra-riche|ultrariche|superriche|possédant\"] | [lemma=\"grand|gros|haut\"] [lemma=\"fortune|patrimoine|revenu|salaire\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 176,
+   "total": 176,
+   "years": {
+    "2022": 1,
+    "2021": 19,
+    "2020": 28,
+    "2019": 38,
+    "2018": 41,
+    "2017": 49
+   },
+   "blocs": {
+    "Majorité": 8,
+    "Gauche": 152,
+    "Droite": 11,
+    "LT": 1,
+    "Sans groupe (-)": 4
+   },
+   "party": {
+    "DEM": 1,
+    "FI": 78,
+    "LR": 11,
+    "LAREM": 5,
+    "GDR": 51,
+    "SOC": 14,
+    "MODEM": 2,
+    "LT": 1,
+    "-": 4,
+    "NG": 9
+   }
+  },
+  "favorisé||Actionnaires / rentiers / héritiers": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"actionnaire|rentier|héritier|spéculateur|investisseur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 10,
+   "total": 10,
+   "years": {
+    "2020": 1,
+    "2019": 1,
+    "2018": 5,
+    "2017": 3
+   },
+   "blocs": {
+    "Gauche": 10
+   },
+   "party": {
+    "GDR": 3,
+    "SOC": 2,
+    "FI": 5
+   }
+  },
+  "favorisé||Grandes entreprises / multinationales / GAFA": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur\"] | [lemma=\"grand|gros\"] [lemma=\"entreprise|groupe|société|compagnie|firme\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 33,
+   "total": 33,
+   "years": {
+    "2021": 4,
+    "2020": 10,
+    "2019": 10,
+    "2018": 3,
+    "2017": 6
+   },
+   "blocs": {
+    "Gauche": 28,
+    "Majorité": 4,
+    "Sans groupe (-)": 1
+   },
+   "party": {
+    "FI": 19,
+    "GDR": 9,
+    "LAREM": 3,
+    "MODEM": 1,
+    "-": 1
+   }
+  },
+  "favorisé||PME / TPE / artisans / indépendants": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"PME|TPE|pme|tpe|artisan|commerçant|auto-entrepreneur|micro-entrepreneur|entrepreneur|restaurateur\"] | [lemma=\"indépendant\" & pos=\"NOUN\"] | [lemma=\"petit|moyen\"] [lemma=\"entreprise|commerce\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 16,
+   "total": 16,
+   "years": {
+    "2021": 3,
+    "2020": 8,
+    "2019": 1,
+    "2018": 2,
+    "2017": 2
+   },
+   "blocs": {
+    "Majorité": 3,
+    "Droite": 4,
+    "Sans groupe (-)": 3,
+    "Gauche": 6
+   },
+   "party": {
+    "LAREM": 3,
+    "LR": 4,
+    "-": 3,
+    "FI": 3,
+    "GDR": 2,
+    "SOC": 1
+   }
+  },
+  "favorisé||Agriculteurs": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"agriculteur|exploitant|paysan|éleveur|viticulteur|pêcheur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 8,
+   "total": 8,
+   "years": {
+    "2022": 1,
+    "2020": 1,
+    "2019": 2,
+    "2018": 3,
+    "2017": 1
+   },
+   "blocs": {
+    "Gauche": 2,
+    "Majorité": 3,
+    "Sans groupe (-)": 1,
+    "Droite": 2
+   },
+   "party": {
+    "SOC": 2,
+    "LAREM": 3,
+    "-": 1,
+    "LR": 2
+   }
+  },
+  "favorisé||Classes moyennes": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"classe\"] [lemma=\"moyen\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 6,
+   "total": 6,
+   "years": {
+    "2019": 3,
+    "2018": 1,
+    "2017": 2
+   },
+   "blocs": {
+    "Majorité": 1,
+    "Gauche": 3,
+    "Droite": 1,
+    "Sans groupe (-)": 1
+   },
+   "party": {
+    "MODEM": 1,
+    "GDR": 2,
+    "LR": 1,
+    "FI": 1,
+    "-": 1
+   }
+  },
+  "favorisé||Modestes / pauvres / classes populaires": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"modeste|pauvre|précaire|défavorisé|démuni|smicard\"] | [lemma=\"classe|milieu\"] [lemma=\"populaire\"] | [lemma=\"petit|bas|faible\"] [lemma=\"revenu|salaire\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 7,
+   "total": 7,
+   "years": {
+    "2021": 1,
+    "2020": 1,
+    "2019": 1,
+    "2017": 4
+   },
+   "blocs": {
+    "Gauche": 7
+   },
+   "party": {
+    "GDR": 4,
+    "FI": 1,
+    "NG": 2
+   }
+  },
+  "favorisé||Salariés / travailleurs": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"salarié|travailleur|ouvrier|employé|fonctionnaire\" & pos=\"NOUN\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 18,
+   "total": 18,
+   "years": {
+    "2021": 2,
+    "2020": 1,
+    "2019": 2,
+    "2018": 8,
+    "2017": 5
+   },
+   "blocs": {
+    "Sans groupe (-)": 3,
+    "Droite": 6,
+    "Gauche": 3,
+    "Majorité": 5,
+    "LT": 1
+   },
+   "party": {
+    "-": 3,
+    "LR": 6,
+    "FI": 1,
+    "GDR": 1,
+    "LAREM": 4,
+    "LT": 1,
+    "MODEM": 1,
+    "NG": 1
+   }
+  },
+  "favorisé||Retraités": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"retraité|pensionné\"] | [lemma=\"petit\"] [lemma=\"retraite|pension\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 12,
+   "total": 12,
+   "years": {
+    "2019": 3,
+    "2018": 4,
+    "2017": 5
+   },
+   "blocs": {
+    "Droite": 6,
+    "Gauche": 3,
+    "LT": 1,
+    "Sans groupe (-)": 1,
+    "Majorité": 1
+   },
+   "party": {
+    "LR": 3,
+    "SOC": 1,
+    "LT": 1,
+    "-": 1,
+    "UDI-AGIR": 1,
+    "LC": 2,
+    "NG": 2,
+    "LAREM": 1
+   }
+  },
+  "favorisé||Familles / jeunes / étudiants": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"famille|étudiant|parent|veuve\"] | [lemma=\"jeune\" & pos=\"NOUN\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 29,
+   "total": 29,
+   "years": {
+    "2022": 1,
+    "2021": 5,
+    "2020": 6,
+    "2019": 8,
+    "2018": 7,
+    "2017": 2
+   },
+   "blocs": {
+    "Gauche": 3,
+    "Droite": 13,
+    "Sans groupe (-)": 7,
+    "Majorité": 6
+   },
+   "party": {
+    "GDR": 1,
+    "UDI_I": 2,
+    "-": 7,
+    "LR": 9,
+    "LAREM": 6,
+    "SOC": 2,
+    "UDI-A-I": 1,
+    "UDI-AGIR": 1
+   }
+  },
+  "favorisé||Automobilistes / ruraux": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? ([lemma=\"automobiliste|conducteur\"] | [lemma=\"rural|routier\" & pos=\"NOUN\"] | [lemma=\"gilet\"] [lemma=\"jaune\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 1,
+   "total": 1,
+   "years": {
+    "2019": 1
+   },
+   "blocs": {
+    "Majorité": 1
+   },
+   "party": {
+    "LAREM": 1
+   }
+  },
+  "favorisé||Ménages / contribuables / Français": {
+   "q": "([lemma=\"cadeau|exonération|exemption|niche|dégrèvement|ristourne|largesse|privilège\"] [lemma=\"fiscal|social\"]? [word=\"aux|pour|des|du|à|en\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"baisse|réduction|allègement|allégement|suppression|diminution|avantage|bouclier|geste\"] []{0,3} [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|contribution\"] []{0,2} [word=\"pour|aux|des|du|en|à\"] [word=\"faveur\"]? [word=\"des|du|de\"]? | [lemma=\"exonérer|épargner|avantager|favoriser|dispenser|choyer|chouchouter|soulager|alléger\"]) [pos=\"DET\"]? [lemma=\"plus|très|trop|moins|si\"]? [pos=\"ADJ\" & lemma!=\"grand|gros|petit|haut|bas|modeste|pauvre|riche|moyen|faible|aisé|fortuné\"]? [lemma=\"ménage|foyer|contribuable|concitoyen|citoyen|consommateur|français\" & pos!=\"ADJ\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "raw": 67,
+   "total": 67,
+   "years": {
+    "2022": 1,
+    "2021": 12,
+    "2020": 4,
+    "2019": 25,
+    "2018": 14,
+    "2017": 11
+   },
+   "blocs": {
+    "Sans groupe (-)": 17,
+    "Majorité": 22,
+    "Droite": 14,
+    "Gauche": 14
+   },
+   "party": {
+    "-": 17,
+    "LAREM": 18,
+    "DEM": 1,
+    "AGIR-E": 2,
+    "UDI_I": 1,
+    "FI": 7,
+    "GDR": 2,
+    "LR": 9,
+    "UDI-A-I": 1,
+    "UDI-AGIR": 2,
+    "SOC": 2,
+    "MODEM": 1,
+    "LC": 1,
+    "NG": 3
+   }
+  }
+ },
+ "r5": {
+  "Riches / hauts revenus": {
+   "q": "([lemma=\"riche|aisé|fortuné|nanti|privilégié|milliardaire|millionnaire|ultra-riche|ultrariche|superriche|possédant\"] | [lemma=\"grand|gros|haut\"] [lemma=\"fortune|patrimoine|revenu|salaire\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 1657,
+   "years": {
+    "2017": 383,
+    "2018": 328,
+    "2019": 418,
+    "2020": 294,
+    "2021": 226,
+    "2022": 8
+   },
+   "blocs": {
+    "Gauche": 1191,
+    "Sans groupe (-)": 160,
+    "Majorité": 139,
+    "Droite": 129,
+    "LT": 38
+   },
+   "party": {
+    "FI": 534,
+    "GDR": 387,
+    "SOC": 188,
+    "-": 160,
+    "LAREM": 112,
+    "LR": 99,
+    "NG": 76,
+    "LT": 38,
+    "MODEM": 21,
+    "UDI-AGIR": 13,
+    "LC": 10,
+    "EDS": 6,
+    "DEM": 5,
+    "UDI_I": 4,
+    "UDI-A-I": 2,
+    "AGIR-E": 1,
+    "UDI-I": 1
+   }
+  },
+  "Actionnaires / rentiers / héritiers": {
+   "q": "[lemma=\"actionnaire|rentier|héritier|spéculateur|investisseur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 303,
+   "years": {
+    "2017": 82,
+    "2018": 83,
+    "2019": 44,
+    "2020": 52,
+    "2021": 35,
+    "2022": 7
+   },
+   "blocs": {
+    "Gauche": 144,
+    "Majorité": 64,
+    "Sans groupe (-)": 45,
+    "Droite": 42,
+    "LT": 8
+   },
+   "party": {
+    "FI": 81,
+    "LAREM": 46,
+    "-": 45,
+    "GDR": 42,
+    "LR": 27,
+    "SOC": 16,
+    "LC": 9,
+    "MODEM": 8,
+    "DEM": 8,
+    "LT": 8,
+    "UDI-AGIR": 5,
+    "NG": 5,
+    "AGIR-E": 2,
+    "UDI-A-I": 1
+   }
+  },
+  "Grandes entreprises / multinationales / GAFA": {
+   "q": "([lemma=\"multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur\"] | [lemma=\"grand|gros\"] [lemma=\"entreprise|groupe|société|compagnie|firme\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 1774,
+   "years": {
+    "2017": 281,
+    "2018": 380,
+    "2019": 554,
+    "2020": 339,
+    "2021": 206,
+    "2022": 14
+   },
+   "blocs": {
+    "Gauche": 1013,
+    "Sans groupe (-)": 259,
+    "Majorité": 272,
+    "Droite": 156,
+    "LT": 74
+   },
+   "party": {
+    "FI": 452,
+    "GDR": 428,
+    "-": 259,
+    "LAREM": 212,
+    "LR": 115,
+    "SOC": 98,
+    "LT": 74,
+    "MODEM": 44,
+    "UDI-AGIR": 26,
+    "EDS": 20,
+    "NG": 15,
+    "DEM": 13,
+    "UDI-A-I": 5,
+    "UDI-I": 4,
+    "UDI_I": 3,
+    "AGIR-E": 3,
+    "LC": 3
+   }
+  },
+  "PME / TPE / artisans / indépendants": {
+   "q": "([lemma=\"PME|TPE|pme|tpe|artisan|commerçant|auto-entrepreneur|micro-entrepreneur|entrepreneur|restaurateur\"] | [lemma=\"indépendant\" & pos=\"NOUN\"] | [lemma=\"petit|moyen\"] [lemma=\"entreprise|commerce\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 1418,
+   "years": {
+    "2017": 281,
+    "2018": 250,
+    "2019": 252,
+    "2020": 424,
+    "2021": 183,
+    "2022": 28
+   },
+   "blocs": {
+    "Sans groupe (-)": 309,
+    "Majorité": 383,
+    "Droite": 296,
+    "Gauche": 371,
+    "LT": 59
+   },
+   "party": {
+    "-": 309,
+    "LAREM": 287,
+    "LR": 240,
+    "GDR": 136,
+    "FI": 111,
+    "SOC": 78,
+    "LT": 59,
+    "MODEM": 53,
+    "NG": 33,
+    "DEM": 25,
+    "UDI-AGIR": 21,
+    "AGIR-E": 18,
+    "UDI_I": 15,
+    "EDS": 13,
+    "UDI-A-I": 13,
+    "LC": 7
+   }
+  },
+  "Agriculteurs": {
+   "q": "[lemma=\"agriculteur|exploitant|paysan|éleveur|viticulteur|pêcheur\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 548,
+   "years": {
+    "2017": 115,
+    "2018": 156,
+    "2019": 67,
+    "2020": 116,
+    "2021": 86,
+    "2022": 8
+   },
+   "blocs": {
+    "Droite": 207,
+    "Majorité": 151,
+    "Sans groupe (-)": 97,
+    "LT": 32,
+    "Gauche": 61
+   },
+   "party": {
+    "LR": 169,
+    "LAREM": 123,
+    "-": 97,
+    "LT": 32,
+    "SOC": 25,
+    "FI": 21,
+    "LC": 17,
+    "UDI-AGIR": 14,
+    "MODEM": 14,
+    "GDR": 14,
+    "AGIR-E": 11,
+    "UDI-A-I": 4,
+    "DEM": 3,
+    "UDI_I": 3,
+    "NG": 1
+   }
+  },
+  "Classes moyennes": {
+   "q": "[lemma=\"classe\"] [lemma=\"moyen\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 328,
+   "years": {
+    "2017": 68,
+    "2018": 53,
+    "2019": 149,
+    "2020": 26,
+    "2021": 28,
+    "2022": 4
+   },
+   "blocs": {
+    "Droite": 117,
+    "Sans groupe (-)": 51,
+    "Majorité": 66,
+    "Gauche": 75,
+    "LT": 19
+   },
+   "party": {
+    "LR": 108,
+    "-": 51,
+    "LAREM": 44,
+    "GDR": 33,
+    "FI": 25,
+    "LT": 19,
+    "MODEM": 18,
+    "SOC": 11,
+    "NG": 6,
+    "UDI-AGIR": 6,
+    "DEM": 4,
+    "LC": 2,
+    "UDI-A-I": 1
+   }
+  },
+  "Modestes / pauvres / classes populaires": {
+   "q": "([lemma=\"modeste|pauvre|précaire|défavorisé|démuni|smicard\"] | [lemma=\"classe|milieu\"] [lemma=\"populaire\"] | [lemma=\"petit|bas|faible\"] [lemma=\"revenu|salaire\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 838,
+   "years": {
+    "2017": 175,
+    "2018": 229,
+    "2019": 226,
+    "2020": 108,
+    "2021": 85,
+    "2022": 15
+   },
+   "blocs": {
+    "Gauche": 363,
+    "Sans groupe (-)": 139,
+    "Droite": 143,
+    "Majorité": 136,
+    "LT": 57
+   },
+   "party": {
+    "FI": 142,
+    "-": 139,
+    "LR": 124,
+    "GDR": 113,
+    "LAREM": 104,
+    "SOC": 68,
+    "LT": 57,
+    "NG": 36,
+    "MODEM": 28,
+    "UDI-AGIR": 13,
+    "EDS": 4,
+    "DEM": 3,
+    "LC": 3,
+    "UDI-A-I": 2,
+    "AGIR-E": 1,
+    "UDI_I": 1
+   }
+  },
+  "Salariés / travailleurs": {
+   "q": "[lemma=\"salarié|travailleur|ouvrier|employé|fonctionnaire\" & pos=\"NOUN\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 1605,
+   "years": {
+    "2017": 329,
+    "2018": 533,
+    "2019": 255,
+    "2020": 315,
+    "2021": 164,
+    "2022": 9
+   },
+   "blocs": {
+    "Sans groupe (-)": 391,
+    "Droite": 437,
+    "Majorité": 365,
+    "Gauche": 369,
+    "LT": 43
+   },
+   "party": {
+    "-": 391,
+    "LR": 353,
+    "LAREM": 296,
+    "FI": 152,
+    "GDR": 116,
+    "SOC": 65,
+    "MODEM": 46,
+    "LT": 43,
+    "NG": 34,
+    "UDI-AGIR": 33,
+    "UDI_I": 20,
+    "AGIR-E": 18,
+    "LC": 18,
+    "UDI-A-I": 11,
+    "DEM": 5,
+    "EDS": 2,
+    "UDI-I": 2
+   }
+  },
+  "Retraités": {
+   "q": "([lemma=\"retraité|pensionné\"] | [lemma=\"petit\"] [lemma=\"retraite|pension\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 1153,
+   "years": {
+    "2017": 299,
+    "2018": 541,
+    "2019": 224,
+    "2020": 57,
+    "2021": 25,
+    "2022": 7
+   },
+   "blocs": {
+    "Droite": 451,
+    "Sans groupe (-)": 211,
+    "Majorité": 162,
+    "Gauche": 295,
+    "LT": 34
+   },
+   "party": {
+    "LR": 389,
+    "-": 211,
+    "LAREM": 126,
+    "GDR": 108,
+    "NG": 66,
+    "SOC": 64,
+    "FI": 57,
+    "MODEM": 36,
+    "LT": 34,
+    "UDI-AGIR": 33,
+    "LC": 18,
+    "UDI_I": 5,
+    "UDI-I": 4,
+    "UDI-A-I": 2
+   }
+  },
+  "Familles / jeunes / étudiants": {
+   "q": "([lemma=\"famille|étudiant|parent|veuve\"] | [lemma=\"jeune\" & pos=\"NOUN\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 925,
+   "years": {
+    "2017": 240,
+    "2018": 199,
+    "2019": 169,
+    "2020": 155,
+    "2021": 143,
+    "2022": 19
+   },
+   "blocs": {
+    "Droite": 309,
+    "Sans groupe (-)": 207,
+    "Majorité": 192,
+    "Gauche": 189,
+    "LT": 28
+   },
+   "party": {
+    "LR": 263,
+    "-": 207,
+    "LAREM": 143,
+    "FI": 68,
+    "GDR": 54,
+    "SOC": 35,
+    "MODEM": 33,
+    "LT": 28,
+    "NG": 28,
+    "UDI_I": 17,
+    "UDI-AGIR": 14,
+    "UDI-A-I": 9,
+    "DEM": 8,
+    "AGIR-E": 8,
+    "LC": 5,
+    "EDS": 4,
+    "UDI-I": 1
+   }
+  },
+  "Automobilistes / ruraux": {
+   "q": "([lemma=\"automobiliste|conducteur\"] | [lemma=\"rural|routier\" & pos=\"NOUN\"] | [lemma=\"gilet\"] [lemma=\"jaune\"]) within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 295,
+   "years": {
+    "2017": 5,
+    "2018": 112,
+    "2019": 128,
+    "2020": 28,
+    "2021": 20,
+    "2022": 2
+   },
+   "blocs": {
+    "Droite": 101,
+    "Gauche": 112,
+    "Sans groupe (-)": 44,
+    "LT": 19,
+    "Majorité": 19
+   },
+   "party": {
+    "LR": 87,
+    "FI": 49,
+    "-": 44,
+    "GDR": 37,
+    "SOC": 26,
+    "LT": 19,
+    "LAREM": 14,
+    "UDI_I": 5,
+    "UDI-A-I": 4,
+    "MODEM": 4,
+    "UDI-AGIR": 4,
+    "DEM": 1,
+    "UDI-I": 1
+   }
+  },
+  "Ménages / contribuables / Français": {
+   "q": "[lemma=\"ménage|foyer|contribuable|concitoyen|citoyen|consommateur|français\" & pos!=\"ADJ\"] within (<s/> containing [lemma=\"impôt|taxe|fiscal|fiscalité|CSG|ISF|IFI|imposition|prélèvement|TVA|TICPE|taxer|surtaxer|fiscaliser|imposable|contribuable|exonérer|exonération|niche|fisc|cadeau|dégrèvement|matraquage\"])",
+   "total": 7437,
+   "years": {
+    "2017": 1554,
+    "2018": 2228,
+    "2019": 1891,
+    "2020": 926,
+    "2021": 766,
+    "2022": 72
+   },
+   "blocs": {
+    "Sans groupe (-)": 1670,
+    "Droite": 2052,
+    "Majorité": 1599,
+    "Gauche": 1857,
+    "LT": 259
+   },
+   "party": {
+    "-": 1670,
+    "LR": 1668,
+    "LAREM": 1245,
+    "FI": 653,
+    "GDR": 564,
+    "SOC": 456,
+    "MODEM": 260,
+    "LT": 259,
+    "UDI-AGIR": 192,
+    "NG": 163,
+    "LC": 62,
+    "UDI_I": 57,
+    "UDI-A-I": 54,
+    "AGIR-E": 49,
+    "DEM": 45,
+    "EDS": 21,
+    "UDI-I": 19
+   }
+  }
+ },
+ "r6": {
+  "« président des riches »": {
+   "q": "[lemma=\"président\"] [word=\"des\"] [lemma=\"riche\"]",
+   "total": 88,
+   "years": {
+    "2017": 13,
+    "2018": 21,
+    "2019": 12,
+    "2020": 13,
+    "2021": 25,
+    "2022": 4
+   },
+   "blocs": {
+    "Gauche": 75,
+    "Majorité": 7,
+    "Droite": 3,
+    "Sans groupe (-)": 2,
+    "LT": 1
+   },
+   "party": {
+    "FI": 32,
+    "GDR": 29,
+    "SOC": 9,
+    "NG": 5,
+    "LAREM": 4,
+    "MODEM": 3,
+    "LR": 3,
+    "-": 2,
+    "LT": 1
+   }
+  },
+  "« ruissellement » / « premiers de cordée »": {
+   "q": "[lemma=\"ruissellement\"] | [lemma=\"premier\"] [word=\"de\"] [word=\"cordée\"]",
+   "total": 386,
+   "years": {
+    "2017": 81,
+    "2018": 110,
+    "2019": 57,
+    "2020": 37,
+    "2021": 94,
+    "2022": 7
+   },
+   "blocs": {
+    "Gauche": 227,
+    "Droite": 58,
+    "Majorité": 54,
+    "Sans groupe (-)": 35,
+    "LT": 12
+   },
+   "party": {
+    "GDR": 86,
+    "FI": 85,
+    "LR": 49,
+    "LAREM": 43,
+    "-": 35,
+    "SOC": 35,
+    "NG": 21,
+    "LT": 12,
+    "UDI-AGIR": 6,
+    "MODEM": 6,
+    "DEM": 3,
+    "UDI_I": 2,
+    "AGIR-E": 2,
+    "UDI-A-I": 1
+   }
+  },
+  "rétablir l'ISF": {
+   "q": "[lemma=\"rétablir|rétablissement|restaurer|restauration|retour\"] []{0,3} [word=\"ISF\"]",
+   "total": 196,
+   "years": {
+    "2017": 1,
+    "2018": 64,
+    "2019": 77,
+    "2020": 40,
+    "2021": 14,
+    "2022": 0
+   },
+   "blocs": {
+    "Gauche": 153,
+    "Majorité": 15,
+    "LT": 9,
+    "Sans groupe (-)": 8,
+    "Droite": 11
+   },
+   "party": {
+    "FI": 57,
+    "GDR": 52,
+    "SOC": 43,
+    "LAREM": 13,
+    "LT": 9,
+    "-": 8,
+    "LR": 7,
+    "UDI-AGIR": 3,
+    "MODEM": 2,
+    "EDS": 1,
+    "LC": 1
+   }
+  },
+  "« justice fiscale »": {
+   "q": "[lemma=\"justice|injustice\"] [lemma=\"fiscal\"]",
+   "total": 659,
+   "years": {
+    "2017": 72,
+    "2018": 193,
+    "2019": 281,
+    "2020": 75,
+    "2021": 37,
+    "2022": 1
+   },
+   "blocs": {
+    "Gauche": 336,
+    "Sans groupe (-)": 76,
+    "Majorité": 142,
+    "Droite": 81,
+    "LT": 24
+   },
+   "party": {
+    "GDR": 164,
+    "FI": 109,
+    "-": 76,
+    "LAREM": 71,
+    "MODEM": 65,
+    "LR": 54,
+    "SOC": 48,
+    "LT": 24,
+    "UDI-AGIR": 19,
+    "EDS": 8,
+    "NG": 7,
+    "DEM": 4,
+    "UDI-A-I": 3,
+    "UDI-I": 3,
+    "AGIR-E": 2,
+    "UDI_I": 2
+   }
+  },
+  "« matraquage fiscal »": {
+   "q": "[lemma=\"matraquage\"] [lemma=\"fiscal\"]",
+   "total": 93,
+   "years": {
+    "2017": 14,
+    "2018": 33,
+    "2019": 39,
+    "2020": 3,
+    "2021": 4,
+    "2022": 0
+   },
+   "blocs": {
+    "Droite": 60,
+    "Sans groupe (-)": 16,
+    "Gauche": 8,
+    "Majorité": 9
+   },
+   "party": {
+    "LR": 58,
+    "-": 16,
+    "SOC": 5,
+    "LAREM": 5,
+    "GDR": 3,
+    "MODEM": 3,
+    "AGIR-E": 1,
+    "UDI_I": 1,
+    "UDI-AGIR": 1
+   }
+  },
+  "taxe GAFA": {
+   "q": "[lemma=\"taxe|taxation\"] []{0,3} [lemma=\"gafa|GAFA|gafam|numérique\"]",
+   "total": 418,
+   "years": {
+    "2017": 24,
+    "2018": 58,
+    "2019": 223,
+    "2020": 77,
+    "2021": 36,
+    "2022": 0
+   },
+   "blocs": {
+    "Sans groupe (-)": 122,
+    "Majorité": 96,
+    "Droite": 83,
+    "Gauche": 89,
+    "LT": 28
+   },
+   "party": {
+    "-": 122,
+    "LAREM": 74,
+    "LR": 59,
+    "GDR": 34,
+    "LT": 28,
+    "FI": 27,
+    "SOC": 25,
+    "UDI-AGIR": 19,
+    "MODEM": 17,
+    "DEM": 4,
+    "EDS": 3,
+    "UDI_I": 2,
+    "UDI-A-I": 2,
+    "AGIR-E": 1,
+    "UDI-I": 1
+   }
+  },
+  "« superprofits » / « profiteurs de crise »": {
+   "q": "[lemma=\"superprofit|surprofit\"] | [lemma=\"profiteur\"] [word=\"de\"] [lemma=\"le\"]? [lemma=\"crise\"]",
+   "total": 97,
+   "years": {
+    "2017": 2,
+    "2018": 3,
+    "2019": 1,
+    "2020": 22,
+    "2021": 58,
+    "2022": 11
+   },
+   "blocs": {
+    "Gauche": 76,
+    "Majorité": 12,
+    "Sans groupe (-)": 7,
+    "Droite": 2
+   },
+   "party": {
+    "FI": 69,
+    "DEM": 8,
+    "-": 7,
+    "GDR": 6,
+    "LAREM": 3,
+    "NG": 1,
+    "UDI_I": 1,
+    "AGIR-E": 1,
+    "LR": 1
+   }
+  }
+ }
+}
