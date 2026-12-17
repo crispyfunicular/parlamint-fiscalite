@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fiscalité et groupes sociaux à l’Assemblée nationale</title>
+<script>document.documentElement.classList.add('js')   // sans script, tout reste visible à la suite</script>
 <style>
   body { max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem; color: #1a1a1a; background: #fff;
          font: 17px/1.6 Georgia, "Times New Roman", serif; }
@@ -32,10 +33,26 @@
   .bulle .titre { font-weight: 600; margin-bottom: 0.1rem; }
   .bulle .pastille { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px;
                      margin-right: 0.4rem; vertical-align: -0.05rem; }
-  nav ul { list-style: none; padding-left: 0; }
-  nav li { margin: 0.15rem 0; }
   p.requete { margin: 0.3rem 0; }
-  nav { font-size: 0.95rem; }
+  /* page de garde : un bloc par partie ; la partie cliquée s'affiche seule */
+  .js .vue, .js #accueil:not(.active) { display: none; }
+  .js .vue.active { display: block; }
+  .blocs { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0.9rem;
+           margin: 1.8rem 0 2rem; }
+  a.bloc { display: block; padding: 0.85rem 1.1rem 0.95rem; border: 1px solid #ddd; border-radius: 8px;
+           color: #1a1a1a; background: #fff; transition: border-color 0.15s, box-shadow 0.15s; }
+  a.bloc:hover, a.bloc:focus-visible { color: #1a1a1a; border-color: #1d4ed8;
+                                       box-shadow: 0 2px 10px rgba(29, 78, 216, 0.12); outline: none; }
+  a.bloc.large { grid-column: 1 / -1; }
+  .bloc .num { display: block; margin-bottom: 0.2rem; color: #1d4ed8; font-size: 0.78rem; font-weight: bold;
+               letter-spacing: 0.05em; text-transform: uppercase; }
+  .bloc .question { display: block; font-size: 1.02rem; font-weight: bold; line-height: 1.35; }
+  .bloc .resume { display: block; margin-top: 0.45rem; color: #555; font-size: 0.9rem; line-height: 1.5; }
+  .retour { margin: 0 0 0.6rem; font-size: 0.92rem; }
+  .vue > h2 { margin-top: 0.4rem; padding-top: 0; border-top: none; }
+  .navparties { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; margin-top: 2.5rem; padding-top: 0.8rem;
+                border-top: 1px solid #ddd; font-size: 0.92rem; }
+  .navparties .suivante { margin-left: auto; text-align: right; }
   details { margin: 0.5rem 0 0.9rem; }
   summary { cursor: pointer; color: #1d4ed8; font-size: 0.92rem; width: fit-content; }
   summary:hover { color: #1e3a8a; }
@@ -52,16 +69,30 @@
   .auteurs { color: #555; font-size: 0.95rem; }
   @media print { body { margin: 0; font-size: 11pt; } summary { color: #1a1a1a; }
                  figure.graphique { break-inside: avoid; } .bulle { display: none; }
+                 #accueil, .vue { display: block !important; } .blocs, .retour, .navparties { display: none; }
+                 .vue > h2 { margin-top: 2.8rem; padding-top: 0.8rem; border-top: 1px solid #ddd; }
                  details { border-left: none !important; padding-left: 0 !important; } }
 </style>
 </head>
 <body>
+<div id="accueil">
 <p class="auteurs">Morgane Bona-Pellissier, Marianne Chamboux-Leroux et Achille Lacroix (master 2 pluriTAL)</p>
 <h1 id="fiscalite-et-groupes-sociaux-a-lassemblee-nationale">Fiscalité et groupes sociaux à l’Assemblée nationale</h1>
-<nav><ul><li><a href="#introduction">Introduction</a></li><li><a href="#1-comment-le-vocabulaire-fiscal-evolue-t-il">1. Comment le vocabulaire fiscal évolue-t-il ?</a></li><li><a href="#2-quels-groupes-sociaux-sont-taxes">2. Quels groupes sociaux sont taxés ?</a></li><li><a href="#3-quels-groupes-sociaux-sont-favorises">3. Quels groupes sociaux sont favorisés ?</a></li><li><a href="#4-ou-se-situent-les-groupes-parlementaires-dans-le-debat-fiscal">4. Où se situent les groupes parlementaires dans le débat fiscal ?</a></li><li><a href="#5-evasion-fiscale-qui-est-designe-comme-fraudeur-et-comment-sont-qualifiees-les-niches-fiscales">5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?</a></li><li><a href="#conclusion">Conclusion</a></li></ul></nav>
-<h2 id="introduction">Introduction</h2>
 <h3 id="problematique">Problématique</h3>
 <p><em>Quels groupes sociaux sont présentés comme les plus et les moins taxés dans les débats de l'Assemblée nationale, qui tient ces discours, et comment évoluent-ils pendant le premier mandat d'Emmanuel Macron (2017-2022) ?</em></p>
+<div class="blocs">
+<a class="bloc large" href="#corpus"><span class="num">Introduction</span><span class="question">Corpus et méthode</span><span class="resume">ParlaMint-FR 5.0 : les débats de la XV<sup>e</sup> législature (55,5 M de tokens) et la définition des quatre blocs politiques.</span></a>
+<a class="bloc" href="#partie-1"><span class="num">Partie 1</span><span class="question">Comment le vocabulaire fiscal évolue-t-il ?</span><span class="resume">Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA).</span></a>
+<a class="bloc" href="#partie-2"><span class="num">Partie 2</span><span class="question">Quels groupes sociaux sont taxés ?</span><span class="resume">On veut taxer les grandes entreprises, les GAFA et les riches, avec le verbe neutre <em>taxer</em>, surtout à gauche.</span></a>
+<a class="bloc" href="#partie-3"><span class="num">Partie 3</span><span class="question">Quels groupes sociaux sont favorisés ?</span><span class="resume">Les trois quarts des « cadeaux » vont aux riches, aux actionnaires ou aux entreprises.</span></a>
+<a class="bloc" href="#partie-4"><span class="num">Partie 4</span><span class="question">Où se situent les groupes parlementaires dans le débat fiscal ?</span><span class="resume">La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement.</span></a>
+<a class="bloc" href="#partie-5"><span class="num">Partie 5</span><span class="question">Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?</span><span class="resume">L'évasion fiscale et les paradis fiscaux sont des thèmes de gauche, et les fraudeurs désignés sont les grandes entreprises.</span></a>
+</div>
+
+</div>
+<section class="vue" id="corpus" data-titre="Corpus et méthode">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
+<h2 id="corpus-et-methode">Corpus et méthode</h2>
 <h3 id="presentation-du-corpus">Présentation du corpus</h3>
 <p><a target="_blank" rel="noopener" href="https://www.clarin.eu/parlamint"><strong>ParlaMint-FR 5.0</strong></a> (corpus <code>parlamint50_fr</code> sur NoSketchEngine). Il contient les débats de l'Assemblée nationale pendant la XV<sup>e</sup> législature, du 27 juin 2017 au 29 juin 2022.</p>
 <p><strong>Taille du corpus</strong> : 55,5 M tokens. Comme les années et les blocs n'ont pas la même taille, les fréquences sont normalisées en occurrences par million de mots (pmw). Taille par année :</p>
@@ -171,6 +202,10 @@ z
 <li>Extrême droite (sans groupe) : <code>within &lt;speech speaker_name="Le Pen, Marine|Aliot, Louis|Chenu, Sébastien|Bilde, Bruno|Collard, Gilbert|Pajot, Ludovic|Pujol, Catherine|Meizonnet, Nicolas|Ménard, Emmanuelle|Lorho, Marie-France|Evrard, José"/&gt;</code> (Nicolas Dupont-Aignan, de Debout la France, n'est pas compté ; Joachim Son-Forget et Guillaume Peltier non plus, car ils n'ont rejoint Reconquête qu'en janvier 2022.)</li>
 </ul>
 <p>Plus d’informations sur les groupes parlementaires sous la XV<sup>e</sup> législature <a target="_blank" rel="noopener" href="https://www2.assemblee-nationale.fr/instances/resume/OMC_PO717460?force">ici</a>.</p>
+<nav class="navparties"><a class="suivante" href="#partie-1">1. Comment le vocabulaire fiscal évolue-t-il ? →</a></nav>
+</section>
+<section class="vue" id="partie-1" data-titre="1. Comment le vocabulaire fiscal évolue-t-il ?">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="1-comment-le-vocabulaire-fiscal-evolue-t-il">1. Comment le vocabulaire fiscal évolue-t-il ?</h2>
 <h3 id="requetes-cql">Requêtes CQL</h3>
 <p class="requete"><code>[lemma="impôt|taxe|fiscalité|fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22imp%C3%B4t%7Ctaxe%7Cfiscalit%C3%A9%7Cfiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
@@ -713,6 +748,10 @@ z
 <li><strong>Biais</strong> : le vocabulaire fiscal se concentre à l'automne (session budgétaire), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.</li>
 </ul>
 <p><strong>Sur le fond.</strong> Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA). L'ISF, pourtant supprimé, reste plus cité que l'IFI.</p>
+<nav class="navparties"><a href="#corpus">← Corpus et méthode</a><a class="suivante" href="#partie-2">2. Quels groupes sociaux sont taxés ? →</a></nav>
+</section>
+<section class="vue" id="partie-2" data-titre="2. Quels groupes sociaux sont taxés ?">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="2-quels-groupes-sociaux-sont-taxes">2. Quels groupes sociaux sont taxés ?</h2>
 <h3 id="requete-cql">Requête CQL</h3>
 <p class="requete"><code>[dep="obj|nsubj:pass" &amp; dep_head_lemma="taxer|surtaxer|ponctionner|matraquer|fiscaliser" &amp; pos="NOUN|PROPN|ADJ"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bdep%3D%22obj%7Cnsubj%3Apass%22%20%26%20dep_head_lemma%3D%22taxer%7Csurtaxer%7Cponctionner%7Cmatraquer%7Cfiscaliser%22%20%26%20pos%3D%22NOUN%7CPROPN%7CADJ%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
@@ -1668,6 +1707,10 @@ z
 </table></div>
 </details>
 <p><strong>Sur le fond.</strong> On veut taxer les grandes entreprises, les GAFA et les riches, avec le verbe neutre <em>taxer</em>, surtout à gauche. On plaint les retraités et les Français d'être « ponctionnés » ou « matraqués », surtout à droite et à l'extrême droite.</p>
+<nav class="navparties"><a href="#partie-1">← 1. Comment le vocabulaire fiscal évolue-t-il ?</a><a class="suivante" href="#partie-3">3. Quels groupes sociaux sont favorisés ? →</a></nav>
+</section>
+<section class="vue" id="partie-3" data-titre="3. Quels groupes sociaux sont favorisés ?">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="3-quels-groupes-sociaux-sont-favorises">3. Quels groupes sociaux sont favorisés ?</h2>
 <h3 id="requetes-cql-et-traduction-en-langage-naturel">Requêtes CQL et traduction en langage naturel</h3>
 <p class="requete"><code>[lemma="cadeau"] [lemma="fiscal"]? [word="aux|pour"] [pos="DET"]? [lemma="plus"]? [pos="ADJ|NOUN"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22cadeau%22%5D%20%5Blemma%3D%22fiscal%22%5D%3F%20%5Bword%3D%22aux%7Cpour%22%5D%20%5Bpos%3D%22DET%22%5D%3F%20%5Blemma%3D%22plus%22%5D%3F%20%5Bpos%3D%22ADJ%7CNOUN%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
@@ -3033,6 +3076,10 @@ z
 </table></div>
 </details>
 <p><strong>Sur le fond.</strong> Les trois quarts des « cadeaux » vont aux riches, aux actionnaires ou aux entreprises. La gauche emploie le mot trois fois sur quatre, la majorité surtout pour le nier. Les mesures visées sont surtout débattues en 2017, puis reculent de 83 à 96 % jusqu'en 2021.</p>
+<nav class="navparties"><a href="#partie-2">← 2. Quels groupes sociaux sont taxés ?</a><a class="suivante" href="#partie-4">4. Où se situent les groupes parlementaires dans le débat fiscal ? →</a></nav>
+</section>
+<section class="vue" id="partie-4" data-titre="4. Où se situent les groupes parlementaires dans le débat fiscal ?">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="4-ou-se-situent-les-groupes-parlementaires-dans-le-debat-fiscal">4. Où se situent les groupes parlementaires dans le débat fiscal ?</h2>
 <h3 id="requetes-cql_1">Requêtes CQL</h3>
 <h4 id="ruissellement">Ruissellement</h4>
@@ -5859,6 +5906,10 @@ z
 </table></div>
 </details>
 <p><strong>Sur le fond.</strong> La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.</p>
+<nav class="navparties"><a href="#partie-3">← 3. Quels groupes sociaux sont favorisés ?</a><a class="suivante" href="#partie-5">5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ? →</a></nav>
+</section>
+<section class="vue" id="partie-5" data-titre="5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="5-evasion-fiscale-qui-est-designe-comme-fraudeur-et-comment-sont-qualifiees-les-niches-fiscales">5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?</h2>
 <h3 id="requetes-cql_2">Requêtes CQL</h3>
 <h4 id="la-fraude-et-levasion-fiscales">La fraude et l’évasion fiscales</h4>
@@ -8244,8 +8295,23 @@ L -1 339.108843
 <li><strong>Auteurs et niches</strong> : la requête sur les auteurs a un rappel très faible (75 lignes pour plus de 2 500 mentions), et deux tiers seulement désignent un auteur. Un tiers des adjectifs des niches ne portent pas de jugement (« existantes »).</li>
 </ul>
 <p><strong>Sur le fond.</strong> L'évasion fiscale et les paradis fiscaux sont des thèmes de gauche, et les fraudeurs désignés sont les grandes entreprises. L'extrême droite est le seul bloc à parler davantage de fraude sociale que de fraude fiscale.</p>
-<h2 id="conclusion">Conclusion</h2>
+<nav class="navparties"><a href="#partie-4">← 4. Où se situent les groupes parlementaires dans le débat fiscal ?</a></nav>
+</section>
 <script>
+  // page de garde ou partie seule, selon l'adresse (…#partie-2) : le bouton Retour du navigateur fonctionne
+  const accueil = document.getElementById('accueil'), vues = [accueil, ...document.querySelectorAll('.vue')];
+  const titreDoc = document.title;
+  function montre() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const cible = id ? document.getElementById(id) : null;
+    const vue = cible ? (cible.closest('.vue') || accueil) : accueil;
+    vues.forEach(v => v.classList.toggle('active', v === vue));
+    document.title = vue === accueil ? titreDoc : vue.dataset.titre + ' — ' + titreDoc;
+    if (cible && cible !== vue) cible.scrollIntoView(); else scrollTo(0, 0);
+  }
+  addEventListener('hashchange', montre);
+  montre();
+
   // à l'impression, tout est déplié ; puis on revient à l'état précédent
   let ouverts = [];
   addEventListener('beforeprint', () => {

@@ -1,6 +1,8 @@
 """Version HTML sobre du rapport, générée à partir de « Fouille de textes.md » (qui n'est pas modifié).
 
-Visible : questions, requêtes CQL, figures, évaluation, fond.
+Page de garde : titre, auteurs, problématique et un bloc par partie (question et première phrase de
+« Sur le fond ») ; un clic sur un bloc affiche la partie seule (adresse …#partie-2).
+Dans chaque partie, visible : requêtes CQL, figures, évaluation, fond.
 Repliés (un clic pour les ouvrir) : traductions en langage naturel, échantillons relus
 (resultats/echantillons_precision.md). À l'impression, tout s'ouvre.
 Chaque requête CQL renvoie à son résultat dans NoSketchEngine ; les captures du .md ne sont plus reprises.
@@ -162,9 +164,56 @@ contenu = re.sub(r'<p>(<code>[^<]*</code>(?: <a href="https://www\.clarin\.si/sk
                  r'<p class="requete">\1</p>', contenu)   # requête seule : compacte
 contenu = contenu.replace('<a href="https://www.clarin.si/ske/#concordance', '<a class="noske" href="https://www.clarin.si/ske/#concordance')
 contenu = re.sub(r'<a ((?:class="[^"]*" )?href="https?://)', r'<a target="_blank" rel="noopener" \1', contenu)
-sommaire = ''.join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>'
-                   for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', contenu))
 titre = re.search(r'<h1[^>]*>(.*?)</h1>', contenu).group(1)
+contenu = re.sub(r'^<p>(.*?pluriTAL.*?)</p>', r'<p class="auteurs">\1</p>', contenu, count=1)   # ligne d'auteurs
+RESUME_CORPUS = ('ParlaMint-FR 5.0 : les débats de la XV<sup>e</sup> législature (55,5 M de tokens) '
+                 'et la définition des quatre blocs politiques.')
+
+
+def texte_seul(h):
+    return html.unescape(re.sub('<[^>]+>', '', h)).strip()
+
+
+def pages(contenu):
+    """Page de garde (titre, auteurs, problématique, un bloc par partie) et une vue par partie, que le script
+    de la page affiche seule quand on clique sur son bloc (adresse …#partie-2). Sans script, et à l'impression,
+    tout se lit à la suite."""
+    tete, *secs = re.split(r'(?=<h2 )', contenu)
+    problematique, conclusion, vues = '', '', []   # vue : (id, étiquette, titre, résumé, html)
+    for s in secs:
+        m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', s)
+        t, corps = texte_seul(m.group(2)), s[m.end():]
+        num = re.match(r'(\d+)\.\s*(.*)', t)
+        if m.group(1) == 'introduction':   # problématique sur la page de garde, le reste dans « Corpus et méthode »
+            h3 = re.split(r'(?=<h3 )', corps)
+            problematique = ''.join(h3[:2])
+            vues.append(('corpus', 'Introduction', 'Corpus et méthode', RESUME_CORPUS,
+                         '<h2 id="corpus-et-methode">Corpus et méthode</h2>\n' + ''.join(h3[2:])))
+        elif num:                           # résumé du bloc : première phrase de « Sur le fond »
+            fond = re.search(r'<strong>Sur le fond\.</strong>\s*(.+?[.!?])(?=\s|</p>)', corps, re.S)
+            vues.append((f'partie-{num.group(1)}', f'Partie {num.group(1)}', num.group(2),
+                         fond.group(1) if fond else '', s))
+        elif texte_seul(corps):             # conclusion, une fois rédigée : sous les blocs
+            conclusion += s
+    libelle = lambda v: v[2] if v[0] == 'corpus' else f'{v[1][7:]}. {v[2]}'
+    blocs = ''.join(f'<a class="bloc{" large" if v[0] == "corpus" else ""}" href="#{v[0]}">'
+                    f'<span class="num">{v[1]}</span><span class="question">{html.escape(v[2])}</span>'
+                    + (f'<span class="resume">{v[3]}</span>' if v[3] else '') + '</a>\n' for v in vues)
+    sections = []
+    for k, v in enumerate(vues):
+        prec, suiv = (vues[k - 1] if k else None), (vues[k + 1] if k + 1 < len(vues) else None)
+        nav = ('<nav class="navparties">'
+               + (f'<a href="#{prec[0]}">← {html.escape(libelle(prec))}</a>' if prec else '')
+               + (f'<a class="suivante" href="#{suiv[0]}">{html.escape(libelle(suiv))} →</a>' if suiv else '')
+               + '</nav>')
+        sections.append(f'<section class="vue" id="{v[0]}" data-titre="{html.escape(libelle(v))}">\n'
+                        f'<p class="retour"><a href="#">← Toutes les parties</a></p>\n{v[4].strip()}\n{nav}\n</section>')
+    return (f'<div id="accueil">\n{tete.strip()}\n{problematique.strip()}\n<div class="blocs">\n{blocs}</div>\n'
+            f'{conclusion.strip()}\n</div>\n' + '\n'.join(sections))
+
+
+contenu = pages(contenu)
+assert contenu.count('class="vue"') == 6, contenu.count('class="vue"')
 
 PAGE = """<!DOCTYPE html>
 <html lang="fr">
@@ -172,6 +221,7 @@ PAGE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{titre}</title>
+<script>document.documentElement.classList.add('js')   // sans script, tout reste visible à la suite</script>
 <style>
   body {{ max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem; color: #1a1a1a; background: #fff;
          font: 17px/1.6 Georgia, "Times New Roman", serif; }}
@@ -200,10 +250,26 @@ PAGE = """<!DOCTYPE html>
   .bulle .titre {{ font-weight: 600; margin-bottom: 0.1rem; }}
   .bulle .pastille {{ display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px;
                      margin-right: 0.4rem; vertical-align: -0.05rem; }}
-  nav ul {{ list-style: none; padding-left: 0; }}
-  nav li {{ margin: 0.15rem 0; }}
   p.requete {{ margin: 0.3rem 0; }}
-  nav {{ font-size: 0.95rem; }}
+  /* page de garde : un bloc par partie ; la partie cliquée s'affiche seule */
+  .js .vue, .js #accueil:not(.active) {{ display: none; }}
+  .js .vue.active {{ display: block; }}
+  .blocs {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0.9rem;
+           margin: 1.8rem 0 2rem; }}
+  a.bloc {{ display: block; padding: 0.85rem 1.1rem 0.95rem; border: 1px solid #ddd; border-radius: 8px;
+           color: #1a1a1a; background: #fff; transition: border-color 0.15s, box-shadow 0.15s; }}
+  a.bloc:hover, a.bloc:focus-visible {{ color: #1a1a1a; border-color: #1d4ed8;
+                                       box-shadow: 0 2px 10px rgba(29, 78, 216, 0.12); outline: none; }}
+  a.bloc.large {{ grid-column: 1 / -1; }}
+  .bloc .num {{ display: block; margin-bottom: 0.2rem; color: #1d4ed8; font-size: 0.78rem; font-weight: bold;
+               letter-spacing: 0.05em; text-transform: uppercase; }}
+  .bloc .question {{ display: block; font-size: 1.02rem; font-weight: bold; line-height: 1.35; }}
+  .bloc .resume {{ display: block; margin-top: 0.45rem; color: #555; font-size: 0.9rem; line-height: 1.5; }}
+  .retour {{ margin: 0 0 0.6rem; font-size: 0.92rem; }}
+  .vue > h2 {{ margin-top: 0.4rem; padding-top: 0; border-top: none; }}
+  .navparties {{ display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; margin-top: 2.5rem; padding-top: 0.8rem;
+                border-top: 1px solid #ddd; font-size: 0.92rem; }}
+  .navparties .suivante {{ margin-left: auto; text-align: right; }}
   details {{ margin: 0.5rem 0 0.9rem; }}
   summary {{ cursor: pointer; color: #1d4ed8; font-size: 0.92rem; width: fit-content; }}
   summary:hover {{ color: #1e3a8a; }}
@@ -220,12 +286,28 @@ PAGE = """<!DOCTYPE html>
   .auteurs {{ color: #555; font-size: 0.95rem; }}
   @media print {{ body {{ margin: 0; font-size: 11pt; }} summary {{ color: #1a1a1a; }}
                  figure.graphique {{ break-inside: avoid; }} .bulle {{ display: none; }}
+                 #accueil, .vue {{ display: block !important; }} .blocs, .retour, .navparties {{ display: none; }}
+                 .vue > h2 {{ margin-top: 2.8rem; padding-top: 0.8rem; border-top: 1px solid #ddd; }}
                  details {{ border-left: none !important; padding-left: 0 !important; }} }}
 </style>
 </head>
 <body>
 {contenu}
 <script>
+  // page de garde ou partie seule, selon l'adresse (…#partie-2) : le bouton Retour du navigateur fonctionne
+  const accueil = document.getElementById('accueil'), vues = [accueil, ...document.querySelectorAll('.vue')];
+  const titreDoc = document.title;
+  function montre() {{
+    const id = decodeURIComponent(location.hash.slice(1));
+    const cible = id ? document.getElementById(id) : null;
+    const vue = cible ? (cible.closest('.vue') || accueil) : accueil;
+    vues.forEach(v => v.classList.toggle('active', v === vue));
+    document.title = vue === accueil ? titreDoc : vue.dataset.titre + ' — ' + titreDoc;
+    if (cible && cible !== vue) cible.scrollIntoView(); else scrollTo(0, 0);
+  }}
+  addEventListener('hashchange', montre);
+  montre();
+
   // à l'impression, tout est déplié ; puis on revient à l'état précédent
   let ouverts = [];
   addEventListener('beforeprint', () => {{
@@ -269,9 +351,6 @@ PAGE = """<!DOCTYPE html>
 </body>
 </html>
 """
-# ligne d'auteurs en tête, sommaire juste après le titre
-contenu = re.sub(r'^<p>(.*?pluriTAL.*?)</p>', r'<p class="auteurs">\1</p>', contenu, count=1)
-contenu = contenu.replace('</h1>', '</h1>\n<nav><ul>' + sommaire + '</ul></nav>', 1)
 Path(sys.argv[1]).write_text(PAGE.format(titre=html.escape(re.sub('<[^>]+>', '', titre)), contenu=contenu),
                              encoding='utf-8')
 print('ok', sys.argv[1])
