@@ -184,23 +184,23 @@ L 426.145625 172.239404
    </g>
    <g id="line2d_27">
     <path d="M 52.345625 113.451429 
-L 176.945625 205.54298 
-L 301.545625 211.117002 
-L 426.145625 256.627255 
+L 176.945625 203.47604 
+L 301.545625 205.744616 
+L 426.145625 255.420815 
 " clip-path="url(#p3d17db830a)" style="fill: none; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_28">
     <path d="M 52.345625 113.451429 
-L 176.945625 69.169843 
-L 301.545625 160.318078 
-L 426.145625 213.847646 
+L 176.945625 76.846246 
+L 301.545625 144.937173 
+L 426.145625 207.361624 
 " clip-path="url(#p3d17db830a)" style="fill: none; stroke: #00b894; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_29">
     <path d="M 52.345625 113.451429 
-L 176.945625 79.47996 
-L 301.545625 140.510085 
-L 426.145625 157.32617 
+L 176.945625 71.283193 
+L 301.545625 137.930162 
+L 426.145625 181.271808 
 " clip-path="url(#p3d17db830a)" style="fill: none; stroke: #f2a600; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_30">
@@ -212,9 +212,9 @@ L 426.145625 207.600077
    </g>
    <g id="line2d_31">
     <path d="M 52.345625 113.451429 
-L 176.945625 103.291862 
-L 301.545625 181.422148 
-L 426.145625 199.671983 
+L 176.945625 136.099386 
+L 301.545625 201.573878 
+L 426.145625 211.04611 
 " clip-path="url(#p3d17db830a)" style="fill: none; stroke: #008a17; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="text_11">
@@ -252,9 +252,9 @@ z
     </defs>
     <g clip-path="url(#p3d17db830a)">
      <use xlink:href="#mb97475b079" x="52.345625" y="113.451429" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#mb97475b079" x="176.945625" y="205.54298" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#mb97475b079" x="301.545625" y="211.117002" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#mb97475b079" x="426.145625" y="256.627255" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#mb97475b079" x="176.945625" y="203.47604" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#mb97475b079" x="301.545625" y="205.744616" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#mb97475b079" x="426.145625" y="255.420815" style="fill: #f47230; stroke: #ffffff"/>
     </g>
    </g>
    <g id="PathCollection_4">
@@ -267,9 +267,9 @@ z
     </defs>
     <g clip-path="url(#p3d17db830a)">
      <use xlink:href="#m3d6b27ff7d" x="52.345625" y="113.451429" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#m3d6b27ff7d" x="176.945625" y="69.169843" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#m3d6b27ff7d" x="301.545625" y="160.318078" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#m3d6b27ff7d" x="426.145625" y="213.847646" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#m3d6b27ff7d" x="176.945625" y="76.846246" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#m3d6b27ff7d" x="301.545625" y="144.937173" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#m3d6b27ff7d" x="426.145625" y="207.361624" style="fill: #00b894; stroke: #ffffff"/>
     </g>
    </g>
    <g id="PathCollection_5">
@@ -283,9 +283,9 @@ z
     </defs>
     <g clip-path="url(#p3d17db830a)">
      <use xlink:href="#m076cd28c95" x="52.345625" y="113.451429" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#m076cd28c95" x="176.945625" y="79.47996" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#m076cd28c95" x="301.545625" y="140.510085" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#m076cd28c95" x="426.145625" y="157.32617" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#m076cd28c95" x="176.945625" y="71.283193" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#m076cd28c95" x="301.545625" y="137.930162" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#m076cd28c95" x="426.145625" y="181.271808" style="fill: #f2a600; stroke: #ffffff"/>
     </g>
    </g>
    <g id="PathCollection_6">
@@ -322,12 +322,12 @@ z
     </defs>
     <g clip-path="url(#p3d17db830a)">
      <use xlink:href="#mf745839659" x="52.345625" y="113.451429" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#mf745839659" x="176.945625" y="103.291862" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#mf745839659" x="301.545625" y="181.422148" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#mf745839659" x="426.145625" y="199.671983" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#mf745839659" x="176.945625" y="136.099386" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#mf745839659" x="301.545625" y="201.573878" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#mf745839659" x="426.145625" y="211.04611" style="fill: #008a17; stroke: #ffffff"/>
     </g>
    </g>
-   <g id="info-0" class="info zone" data-info="2018 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 100 (1 126,8 pmw)&#10;#257de0|impôt(s) : 100 (315,4 pmw)&#10;#f47230|CSG : 100 (77,2 pmw)&#10;#00b894|ISF : 100 (30,7 pmw)&#10;#f2a600|IFI : 100 (7,6 pmw)&#10;#ee7fac|taxe(s) d’habitation : 100 (38,2 pmw)&#10;#008a17|taxe(s) carbone : 100 (6,9 pmw)">
+   <g id="info-0" class="info zone" data-info="2018 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 100 (1 126,8 pmw)&#10;#257de0|impôt(s) : 100 (315,4 pmw)&#10;#f47230|CSG : 100 (81,5 pmw)&#10;#00b894|ISF : 100 (36,8 pmw)&#10;#f2a600|IFI : 100 (10,8 pmw)&#10;#ee7fac|taxe(s) d’habitation : 100 (38,2 pmw)&#10;#008a17|taxe(s) carbone : 100 (8,8 pmw)">
     <path d="M 21.195625 272.88 
 L 114.645625 272.88 
 L 114.645625 49.68 
@@ -336,7 +336,7 @@ L 21.195625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="info-1" class="info zone" data-info="2019 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 113 (1 272,4 pmw)&#10;#257de0|impôt(s) : 128 (403,1 pmw)&#10;#f47230|CSG : 42 (32,6 pmw)&#10;#00b894|ISF : 128 (39,2 pmw)&#10;#f2a600|IFI : 121 (9,2 pmw)&#10;#ee7fac|taxe(s) d’habitation : 133 (50,8 pmw)&#10;#008a17|taxe(s) carbone : 106 (7,3 pmw)">
+   <g id="info-1" class="info zone" data-info="2019 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 113 (1 272,4 pmw)&#10;#257de0|impôt(s) : 128 (403,1 pmw)&#10;#f47230|CSG : 44 (35,5 pmw)&#10;#00b894|ISF : 123 (45,3 pmw)&#10;#f2a600|IFI : 126 (13,7 pmw)&#10;#ee7fac|taxe(s) d’habitation : 133 (50,8 pmw)&#10;#008a17|taxe(s) carbone : 86 (7,5 pmw)">
     <path d="M 114.645625 272.88 
 L 239.245625 272.88 
 L 239.245625 49.68 
@@ -345,7 +345,7 @@ L 114.645625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="info-2" class="info zone" data-info="2020 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 77 (869,6 pmw)&#10;#257de0|impôt(s) : 113 (355,7 pmw)&#10;#f47230|CSG : 39 (29,9 pmw)&#10;#00b894|ISF : 71 (21,7 pmw)&#10;#f2a600|IFI : 83 (6,3 pmw)&#10;#ee7fac|taxe(s) d’habitation : 43 (16,5 pmw)&#10;#008a17|taxe(s) carbone : 57 (3,9 pmw)">
+   <g id="info-2" class="info zone" data-info="2020 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 77 (869,6 pmw)&#10;#257de0|impôt(s) : 113 (355,7 pmw)&#10;#f47230|CSG : 42 (34,3 pmw)&#10;#00b894|ISF : 80 (29,5 pmw)&#10;#f2a600|IFI : 85 (9,1 pmw)&#10;#ee7fac|taxe(s) d’habitation : 43 (16,5 pmw)&#10;#008a17|taxe(s) carbone : 45 (3,9 pmw)">
     <path d="M 239.245625 272.88 
 L 363.845625 272.88 
 L 363.845625 49.68 
@@ -354,7 +354,7 @@ L 239.245625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="info-3" class="info zone" data-info="2021 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 54 (611,8 pmw)&#10;#257de0|impôt(s) : 63 (199,1 pmw)&#10;#f47230|CSG : 10 (7,9 pmw)&#10;#00b894|ISF : 37 (11,4 pmw)&#10;#f2a600|IFI : 72 (5,5 pmw)&#10;#ee7fac|taxe(s) d’habitation : 41 (15,7 pmw)&#10;#008a17|taxe(s) carbone : 46 (3,1 pmw)">
+   <g id="info-3" class="info zone" data-info="2021 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 54 (611,8 pmw)&#10;#257de0|impôt(s) : 63 (199,1 pmw)&#10;#f47230|CSG : 11 (8,9 pmw)&#10;#00b894|ISF : 41 (15,1 pmw)&#10;#f2a600|IFI : 57 (6,2 pmw)&#10;#ee7fac|taxe(s) d’habitation : 41 (15,7 pmw)&#10;#008a17|taxe(s) carbone : 39 (3,4 pmw)">
     <path d="M 363.845625 272.88 
 L 469.755625 272.88 
 L 469.755625 49.68 
@@ -436,7 +436,7 @@ z
     </g>
    </g>
    <g id="text_15">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="32.56" transform="rotate(-0 39.955625 32.56)">CSG  (77,2 → 7,9 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="32.56" transform="rotate(-0 39.955625 32.56)">CSG  (81,5 → 8,9 pmw)</text>
    </g>
    <g id="line2d_35">
     <path d="M 18.955625 40.610547 
@@ -455,7 +455,7 @@ z
     </g>
    </g>
    <g id="text_16">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="43.060547" transform="rotate(-0 39.955625 43.060547)">ISF  (30,7 → 11,4 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="43.060547" transform="rotate(-0 39.955625 43.060547)">ISF  (36,8 → 15,1 pmw)</text>
    </g>
    <g id="line2d_36">
     <path d="M 231.476719 8.828906 
@@ -475,7 +475,7 @@ z
     </g>
    </g>
    <g id="text_17">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="11.278906" transform="rotate(-0 252.476719 11.278906)">IFI  (7,6 → 5,5 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="11.278906" transform="rotate(-0 252.476719 11.278906)">IFI  (10,8 → 6,2 pmw)</text>
    </g>
    <g id="line2d_37">
     <path d="M 231.476719 19.329453 
@@ -522,7 +522,7 @@ z
     </g>
    </g>
    <g id="text_19">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="32.28" transform="rotate(-0 252.476719 32.28)">taxe(s) carbone  (6,9 → 3,1 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="32.28" transform="rotate(-0 252.476719 32.28)">taxe(s) carbone  (8,8 → 3,4 pmw)</text>
    </g>
   </g>
  </g>

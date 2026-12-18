@@ -107,109 +107,110 @@
     "UDI-I": 33
    }
   },
-  "[word=\"CSG\"]": {
-   "total": 2987,
+  "[word=\"CSG\"] | [lemma=\"contribution\"] [lc=\"sociales?\"] [lc=\"généralisées?\"] [word!=\"\\(\"]": {
+   "total": 3185,
    "years": {
-    "2017": 1137,
-    "2018": 1036,
-    "2019": 389,
-    "2020": 327,
-    "2021": 90,
-    "2022": 8
+    "2017": 1181,
+    "2018": 1093,
+    "2019": 423,
+    "2020": 375,
+    "2021": 102,
+    "2022": 11
    },
    "blocs": {
-    "Droite": 1111,
-    "Sans groupe (-)": 549,
-    "Majorité": 554,
-    "Gauche": 677,
-    "LT": 96
+    "Droite": 1190,
+    "Gauche": 725,
+    "Majorité": 586,
+    "Sans groupe (-)": 579,
+    "LT": 105
    },
    "party": {
-    "LR": 909,
-    "-": 549,
-    "LAREM": 454,
-    "GDR": 213,
-    "FI": 182,
-    "NG": 158,
-    "SOC": 120,
-    "LC": 102,
-    "LT": 96,
-    "MODEM": 93,
-    "UDI-AGIR": 73,
-    "UDI_I": 18,
-    "AGIR-E": 7,
+    "LR": 974,
+    "-": 579,
+    "LAREM": 477,
+    "GDR": 230,
+    "FI": 200,
+    "NG": 163,
+    "SOC": 126,
+    "LT": 105,
+    "LC": 104,
+    "MODEM": 101,
+    "UDI-AGIR": 77,
+    "UDI_I": 26,
+    "AGIR-E": 8,
     "UDI-A-I": 7,
-    "EDS": 4,
+    "EDS": 6,
     "UDI-I": 2
    }
   },
-  "[word=\"ISF\"]": {
-   "total": 1851,
+  "[word=\"ISF\"] | [lemma=\"impôt\"] [word=\"de\"] [lemma=\"solidarité\"] [word=\"sur\"] [word=\"la\"] [lemma=\"fortune\"] [word!=\"\\(\"]": {
+   "total": 2209,
    "years": {
-    "2017": 597,
-    "2018": 412,
-    "2019": 468,
-    "2020": 237,
-    "2021": 130,
+    "2017": 672,
+    "2018": 494,
+    "2019": 540,
+    "2020": 323,
+    "2021": 173,
     "2022": 7
    },
    "blocs": {
-    "Gauche": 1012,
-    "Droite": 322,
-    "Sans groupe (-)": 233,
-    "Majorité": 236,
-    "LT": 48
+    "Gauche": 1289,
+    "Droite": 346,
+    "Sans groupe (-)": 261,
+    "Majorité": 260,
+    "LT": 53
    },
    "party": {
-    "FI": 387,
-    "GDR": 313,
-    "LR": 260,
-    "-": 233,
-    "SOC": 231,
-    "LAREM": 166,
-    "NG": 78,
-    "MODEM": 67,
-    "LT": 48,
-    "UDI-AGIR": 34,
+    "FI": 518,
+    "GDR": 410,
+    "LR": 280,
+    "SOC": 266,
+    "-": 261,
+    "LAREM": 178,
+    "NG": 91,
+    "MODEM": 78,
+    "LT": 53,
+    "UDI-AGIR": 36,
     "LC": 26,
-    "EDS": 3,
+    "EDS": 4,
+    "UDI_I": 4,
     "DEM": 2,
-    "UDI_I": 2,
-    "AGIR-E": 1
+    "AGIR-E": 2
    }
   },
-  "[word=\"IFI\"]": {
-   "total": 656,
+  "[word=\"IFI\"] | [lemma=\"impôt\"] [word=\"sur\"] [word=\"la\"] [lemma=\"fortune\"] [lc=\"immobilière\"] [word!=\"\\(\"]": {
+   "total": 882,
    "years": {
-    "2017": 308,
-    "2018": 102,
-    "2019": 110,
-    "2020": 69,
-    "2021": 63,
-    "2022": 4
+    "2017": 398,
+    "2018": 145,
+    "2019": 163,
+    "2020": 100,
+    "2021": 71,
+    "2022": 5
    },
    "blocs": {
-    "Droite": 264,
-    "Majorité": 160,
-    "Sans groupe (-)": 117,
-    "LT": 32,
-    "Gauche": 83
+    "Droite": 337,
+    "Majorité": 222,
+    "Sans groupe (-)": 166,
+    "Gauche": 117,
+    "LT": 40
    },
    "party": {
-    "LR": 236,
-    "LAREM": 121,
-    "-": 117,
-    "LT": 32,
-    "MODEM": 28,
-    "SOC": 26,
-    "NG": 25,
-    "GDR": 19,
-    "UDI-AGIR": 14,
-    "LC": 12,
-    "DEM": 11,
-    "FI": 9,
-    "EDS": 4,
-    "UDI_I": 2
+    "LR": 302,
+    "LAREM": 167,
+    "-": 166,
+    "MODEM": 41,
+    "LT": 40,
+    "SOC": 32,
+    "NG": 32,
+    "GDR": 29,
+    "UDI-AGIR": 19,
+    "FI": 18,
+    "DEM": 13,
+    "LC": 13,
+    "EDS": 6,
+    "UDI_I": 3,
+    "AGIR-E": 1
    }
   },
   "[lemma=\"taxe\"] [word=\"d'\"] [word=\"habitation\"]": {
@@ -248,38 +249,39 @@
     "UDI_I": 2
    }
   },
-  "[lemma=\"taxe\"] [word=\"carbone\"]": {
-   "total": 295,
+  "[lemma=\"taxe\"] [word=\"carbone\"] | [lemma=\"contribution\"] [lc=\"climat-énergie\"] | [lemma=\"contribution\"] [lc=\"climat\"] [lc=\"énergie\"]": {
+   "total": 338,
    "years": {
-    "2017": 32,
-    "2018": 92,
-    "2019": 87,
+    "2017": 43,
+    "2018": 118,
+    "2019": 90,
     "2020": 43,
-    "2021": 36,
+    "2021": 39,
     "2022": 5
    },
    "blocs": {
-    "Sans groupe (-)": 60,
-    "Gauche": 97,
-    "Droite": 76,
-    "Majorité": 44,
-    "LT": 18
+    "Gauche": 107,
+    "Droite": 85,
+    "Majorité": 64,
+    "Sans groupe (-)": 63,
+    "LT": 19
    },
    "party": {
-    "-": 60,
-    "FI": 53,
-    "LR": 52,
-    "LAREM": 28,
-    "SOC": 26,
-    "LT": 18,
-    "GDR": 17,
-    "UDI-AGIR": 11,
-    "MODEM": 11,
+    "-": 63,
+    "LR": 56,
+    "FI": 55,
+    "LAREM": 46,
+    "SOC": 32,
+    "LT": 19,
+    "GDR": 18,
+    "UDI-AGIR": 14,
+    "MODEM": 12,
     "UDI_I": 9,
+    "LC": 6,
     "DEM": 4,
-    "LC": 4,
+    "AGIR-E": 2,
     "EDS": 1,
-    "AGIR-E": 1
+    "NG": 1
    }
   }
  },

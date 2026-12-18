@@ -34,6 +34,13 @@
   .bulle .pastille { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px;
                      margin-right: 0.4rem; vertical-align: -0.05rem; }
   p.requete { margin: 0.3rem 0; }
+  /* termes du glossaire : soulignés en pointillé, définition dans la même bulle que les figures */
+  .terme { text-decoration: underline dotted #8f8f8f; text-decoration-thickness: 1px; text-underline-offset: 0.2em;
+           cursor: help; border-radius: 2px; }
+  .terme:hover, .terme:focus-visible { background: #eef2ff; text-decoration-color: #1d4ed8; outline: none; }
+  dl.glossaire { margin: 0.4rem 0 1.4rem; }
+  dl.glossaire dt { font-weight: bold; margin-top: 0.75rem; }
+  dl.glossaire dd { margin: 0.1rem 0 0; }
   /* page de garde : un bloc par partie ; la partie cliquée s'affiche seule */
   .js .vue, .js #accueil:not(.active) { display: none; }
   .js .vue.active { display: block; }
@@ -74,6 +81,7 @@
   footer svg { width: 1.2em; height: 1.2em; }
   @media print { body { margin: 0; font-size: 11pt; } summary { color: #1a1a1a; }
                  figure.graphique { break-inside: avoid; } .bulle { display: none; }
+                 .terme { text-decoration: none; }
                  #accueil, .vue { display: block !important; } .blocs, .retour, .navparties { display: none; }
                  .vue > h2 { margin-top: 2.8rem; padding-top: 0.8rem; border-top: 1px solid #ddd; }
                  details { border-left: none !important; padding-left: 0 !important; } }
@@ -90,8 +98,9 @@
 <a class="bloc" href="#partie-1"><span class="num">Partie 1</span><span class="question">Comment le vocabulaire fiscal évolue-t-il ?</span><span class="resume">Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA).</span></a>
 <a class="bloc" href="#partie-2"><span class="num">Partie 2</span><span class="question">Quels groupes sociaux sont taxés ?</span><span class="resume">On veut taxer les grandes entreprises, les GAFA et les riches, avec le verbe neutre <em>taxer</em>, surtout à gauche.</span></a>
 <a class="bloc" href="#partie-3"><span class="num">Partie 3</span><span class="question">Quels groupes sociaux sont favorisés ?</span><span class="resume">Les trois quarts des « cadeaux » vont aux riches, aux actionnaires ou aux entreprises.</span></a>
-<a class="bloc" href="#partie-4"><span class="num">Partie 4</span><span class="question">Où se situent les groupes parlementaires dans le débat fiscal ?</span><span class="resume">La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement.</span></a>
+<a class="bloc" href="#partie-4"><span class="num">Partie 4</span><span class="question">Où se situent les groupes parlementaires dans le débat fiscal ?</span><span class="resume">La gauche parle huit fois plus des riches que la majorité et la droite, et est presque la seule à employer des slogans contre le gouvernement.</span></a>
 <a class="bloc" href="#partie-5"><span class="num">Partie 5</span><span class="question">Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?</span><span class="resume">L'évasion fiscale et les paradis fiscaux sont des thèmes de gauche, et les fraudeurs désignés sont les grandes entreprises.</span></a>
+<a class="bloc" href="#glossaire"><span class="num">Annexe</span><span class="question">Glossaire</span><span class="resume">Les termes et sigles techniques du rapport, en quelques mots.</span></a>
 </div>
 
 </div>
@@ -99,8 +108,8 @@
 <p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="corpus-et-methode">Corpus et méthode</h2>
 <h3 id="presentation-du-corpus">Présentation du corpus</h3>
-<p><a target="_blank" rel="noopener" href="https://www.clarin.eu/parlamint"><strong>ParlaMint-FR 5.0</strong></a> (corpus <code>parlamint50_fr</code> sur NoSketchEngine). Il contient les débats de l'Assemblée nationale pendant la XV<sup>e</sup> législature, du 27 juin 2017 au 29 juin 2022.</p>
-<p><strong>Taille du corpus</strong> : 55,5 M tokens. Comme les années et les blocs n'ont pas la même taille, les fréquences sont normalisées en occurrences par million de mots (pmw). Taille par année :</p>
+<p><a target="_blank" rel="noopener" href="https://www.clarin.eu/parlamint"><strong>ParlaMint-FR 5.0</strong></a> (corpus <code>parlamint50_fr</code> sur <span class="terme" tabindex="0" data-info="NoSketchEngine&#10;Version libre du concordancier Sketch Engine ; ici, celle de CLARIN.SI, qui héberge les corpus ParlaMint.">NoSketchEngine</span>). Il contient les débats de l'Assemblée nationale pendant la XV<sup>e</sup> législature, du 27 juin 2017 au 29 juin 2022.</p>
+<p><strong>Taille du corpus</strong> : 55,5 M <span class="terme" tabindex="0" data-info="token&#10;Unité de découpage du texte (un mot, un nombre ou un signe de ponctuation).">tokens</span>. Comme les années et les blocs n'ont pas la même taille, les fréquences sont normalisées en occurrences par million de mots (<span class="terme" tabindex="0" data-info="pmw&#10;Per million words, soit le nombre d’occurrences par million de mots, pour comparer des années ou des blocs de tailles différentes.">pmw</span>). Taille par année :</p>
 <figure class="graphique">
 <svg class="figure" role="img" aria-label="Taille du corpus par année, en camembert : 2017 (juin-déc.) 5,65 M de tokens, 2018 13,42 M, 2019 11,93 M, 2020 10,93 M, 2021 11,43 M, 2022 (janv.-juin) 2,19 M" style="width: 451px" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 294.411869 211.896746" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <defs>
@@ -197,14 +206,14 @@ z
  </g>
 </svg>
 </figure>
-<p>Toutes nos requêtes ont été effectuées en mode CQL sur le corpus « ParlaMint-FR 5.0 (French parliament) » de <a target="_blank" rel="noopener" href="https://www.clarin.si/ske/"><strong>NoSketchEngine de CLARIN.SI</strong></a>.</p>
+<p>Toutes nos requêtes ont été effectuées en mode <span class="terme" tabindex="0" data-info="CQL&#10;Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur forme, leur lemme ou leur catégorie grammaticale.">CQL</span> sur le corpus « <span class="terme" tabindex="0" data-info="ParlaMint&#10;Ensemble de corpus de débats parlementaires européens, transcrits, annotés (lemmes, catégories, syntaxe) et accompagnés d’informations sur les orateur·rices (parti, genre…).">ParlaMint</span>-FR 5.0 (French parliament) » de <a target="_blank" rel="noopener" href="https://www.clarin.si/ske/"><strong>NoSketchEngine de CLARIN.SI</strong></a>.</p>
 <h3 id="definition-des-blocs-politiques">Définition des blocs politiques</h3>
-<p>L'attribut <code>speaker_party</code> permet de filtrer les groupes parlementaires officiels de l'Assemblée, et l'attribut <code>speaker_name</code> les noms des député·es. Ce dernier sert pour l'extrême droite (Rassemblement national et apparentés), dont les député·es n'appartiennent à aucun groupe parlementaire.</p>
+<p>L’attribut <code>speaker_party</code> permet de filtrer les groupes parlementaires officiels de l’Assemblée, et l’attribut <code>speaker_name</code> les noms des député·es. Ce dernier sert pour l’extrême droite (Rassemblement national et apparenté·es), dont les député·es n’appartenaient alors à aucun groupe parlementaire.</p>
 <ul>
 <li>Gauche : <code>within &lt;speech speaker_party="FI|GDR|SOC|NG|EDS"/&gt;</code>  </li>
 <li>Majorité : <code>within &lt;speech speaker_party="LAREM|MODEM|DEM|AGIR-E|RE"/&gt;</code>  </li>
 <li>Droite : <code>within &lt;speech speaker_party="LR|UDI-AGIR|UDI-A-I|UDI-I|UDI_I|LC"/&gt;</code>  </li>
-<li>Extrême droite (sans groupe) : <code>within &lt;speech speaker_name="Le Pen, Marine|Aliot, Louis|Chenu, Sébastien|Bilde, Bruno|Collard, Gilbert|Pajot, Ludovic|Pujol, Catherine|Meizonnet, Nicolas|Ménard, Emmanuelle|Lorho, Marie-France|Evrard, José"/&gt;</code> (Nicolas Dupont-Aignan, de Debout la France, n'est pas compté ; Joachim Son-Forget et Guillaume Peltier non plus, car ils n'ont rejoint Reconquête qu'en janvier 2022.)</li>
+<li>Extrême droite (sans groupe) : <code>within &lt;speech speaker_name="Le Pen, Marine|Aliot, Louis|Chenu, Sébastien|Bilde, Bruno|Collard, Gilbert|Pajot, Ludovic|Pujol, Catherine|Meizonnet, Nicolas|Ménard, Emmanuelle|Lorho, Marie-France|Evrard, José"/&gt;</code> (Nicolas Dupont-Aignan, de Debout la France, n’est pas compté ; Joachim Son-Forget et Guillaume Peltier non plus, car ils n’ont rejoint le parti Reconquête qu’en janvier 2022.)</li>
 </ul>
 <p>Plus d’informations sur les groupes parlementaires sous la XV<sup>e</sup> législature <a target="_blank" rel="noopener" href="https://www2.assemblee-nationale.fr/instances/resume/OMC_PO717460?force">ici</a>.</p>
 <nav class="navparties"><a class="suivante" href="#partie-1">1. Comment le vocabulaire fiscal évolue-t-il ? →</a></nav>
@@ -215,15 +224,16 @@ z
 <h3 id="requetes-cql">Requêtes CQL</h3>
 <p class="requete"><code>[lemma="impôt|taxe|fiscalité|fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22imp%C3%B4t%7Ctaxe%7Cfiscalit%C3%A9%7Cfiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <p class="requete"><code>[lemma="impôt"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22imp%C3%B4t%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
-<p class="requete"><code>[word="CSG"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22CSG%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
-<p class="requete"><code>[word="ISF"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22ISF%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
-<p class="requete"><code>[word="IFI"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22IFI%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p class="requete"><code>[word="CSG"] | [lemma="contribution"] [lc="sociales?"] [lc="généralisées?"] [word!="\("]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22CSG%22%5D%20%7C%20%5Blemma%3D%22contribution%22%5D%20%5Blc%3D%22sociales%3F%22%5D%20%5Blc%3D%22g%C3%A9n%C3%A9ralis%C3%A9es%3F%22%5D%20%5Bword%21%3D%22%5C%28%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p class="requete"><code>[word="ISF"] | [lemma="impôt"] [word="de"] [lemma="solidarité"] [word="sur"] [word="la"] [lemma="fortune"] [word!="\("]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22ISF%22%5D%20%7C%20%5Blemma%3D%22imp%C3%B4t%22%5D%20%5Bword%3D%22de%22%5D%20%5Blemma%3D%22solidarit%C3%A9%22%5D%20%5Bword%3D%22sur%22%5D%20%5Bword%3D%22la%22%5D%20%5Blemma%3D%22fortune%22%5D%20%5Bword%21%3D%22%5C%28%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p class="requete"><code>[word="IFI"] | [lemma="impôt"] [word="sur"] [word="la"] [lemma="fortune"] [lc="immobilière"] [word!="\("]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22IFI%22%5D%20%7C%20%5Blemma%3D%22imp%C3%B4t%22%5D%20%5Bword%3D%22sur%22%5D%20%5Bword%3D%22la%22%5D%20%5Blemma%3D%22fortune%22%5D%20%5Blc%3D%22immobili%C3%A8re%22%5D%20%5Bword%21%3D%22%5C%28%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <p class="requete"><code>[lemma="taxe"] [word="d'"] [word="habitation"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22taxe%22%5D%20%5Bword%3D%22d%27%22%5D%20%5Bword%3D%22habitation%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
-<p class="requete"><code>[lemma="taxe"] [word="carbone"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22taxe%22%5D%20%5Bword%3D%22carbone%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p class="requete"><code>[lemma="taxe"] [word="carbone"] | [lemma="contribution"] [lc="climat-énergie"] | [lemma="contribution"] [lc="climat"] [lc="énergie"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22taxe%22%5D%20%5Bword%3D%22carbone%22%5D%20%7C%20%5Blemma%3D%22contribution%22%5D%20%5Blc%3D%22climat-%C3%A9nergie%22%5D%20%7C%20%5Blemma%3D%22contribution%22%5D%20%5Blc%3D%22climat%22%5D%20%5Blc%3D%22%C3%A9nergie%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
-<p>Un mot dont le lemme est <em>impôt</em>, <em>taxe</em>, <em>fiscalité</em> ou <em>fiscal</em>, sous toutes ses formes : <em>impôt(s)</em>, <em>taxe(s)</em>, <em>fiscalité(s)</em>, <em>fiscal</em>, <em>fiscale(s)</em>, <em>fiscaux</em>.</p>
+<p>Un mot dont le lemme est <em>impôt</em>, <em>taxe</em>, <em>fiscalité</em> ou <em>fiscal</em>, sous toutes ses formes, au singulier ou au pluriel : <em>impôt(s)</em>, <em>taxe(s)</em>, <em>fiscalité(s)</em>, <em>fiscal</em>, <em>fiscale(s)</em>, <em>fiscaux</em>.</p>
 <p>Exemples : « les impôts », « une taxe », « la justice fiscale », « les paradis fiscaux ».</p>
+<p>Pour la CSG, l’ISF, l’IFI et la taxe carbone : le sigle ou la forme développée (« contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière », « contribution climat-énergie »). Pour les trois sigles, une forme développée suivie d’une parenthèse n’est pas comptée : la parenthèse contient le sigle, déjà compté.</p>
 </details>
 <h3 id="resultats">Résultats</h3>
 <figure class="graphique">
@@ -397,23 +407,23 @@ L 426.145625 172.239404
    </g>
    <g id="image1-line2d_27">
     <path d="M 52.345625 113.451429 
-L 176.945625 205.54298 
-L 301.545625 211.117002 
-L 426.145625 256.627255 
+L 176.945625 203.47604 
+L 301.545625 205.744616 
+L 426.145625 255.420815 
 " clip-path="url(#image1-p3d17db830a)" style="fill: none; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="image1-line2d_28">
     <path d="M 52.345625 113.451429 
-L 176.945625 69.169843 
-L 301.545625 160.318078 
-L 426.145625 213.847646 
+L 176.945625 76.846246 
+L 301.545625 144.937173 
+L 426.145625 207.361624 
 " clip-path="url(#image1-p3d17db830a)" style="fill: none; stroke: #00b894; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="image1-line2d_29">
     <path d="M 52.345625 113.451429 
-L 176.945625 79.47996 
-L 301.545625 140.510085 
-L 426.145625 157.32617 
+L 176.945625 71.283193 
+L 301.545625 137.930162 
+L 426.145625 181.271808 
 " clip-path="url(#image1-p3d17db830a)" style="fill: none; stroke: #f2a600; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="image1-line2d_30">
@@ -425,9 +435,9 @@ L 426.145625 207.600077
    </g>
    <g id="image1-line2d_31">
     <path d="M 52.345625 113.451429 
-L 176.945625 103.291862 
-L 301.545625 181.422148 
-L 426.145625 199.671983 
+L 176.945625 136.099386 
+L 301.545625 201.573878 
+L 426.145625 211.04611 
 " clip-path="url(#image1-p3d17db830a)" style="fill: none; stroke: #008a17; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="image1-text_11">
@@ -465,9 +475,9 @@ z
     </defs>
     <g clip-path="url(#image1-p3d17db830a)">
      <use xlink:href="#image1-mb97475b079" x="52.345625" y="113.451429" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#image1-mb97475b079" x="176.945625" y="205.54298" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#image1-mb97475b079" x="301.545625" y="211.117002" style="fill: #f47230; stroke: #ffffff"/>
-     <use xlink:href="#image1-mb97475b079" x="426.145625" y="256.627255" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#image1-mb97475b079" x="176.945625" y="203.47604" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#image1-mb97475b079" x="301.545625" y="205.744616" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#image1-mb97475b079" x="426.145625" y="255.420815" style="fill: #f47230; stroke: #ffffff"/>
     </g>
    </g>
    <g id="image1-PathCollection_4">
@@ -480,9 +490,9 @@ z
     </defs>
     <g clip-path="url(#image1-p3d17db830a)">
      <use xlink:href="#image1-m3d6b27ff7d" x="52.345625" y="113.451429" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#image1-m3d6b27ff7d" x="176.945625" y="69.169843" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#image1-m3d6b27ff7d" x="301.545625" y="160.318078" style="fill: #00b894; stroke: #ffffff"/>
-     <use xlink:href="#image1-m3d6b27ff7d" x="426.145625" y="213.847646" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#image1-m3d6b27ff7d" x="176.945625" y="76.846246" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#image1-m3d6b27ff7d" x="301.545625" y="144.937173" style="fill: #00b894; stroke: #ffffff"/>
+     <use xlink:href="#image1-m3d6b27ff7d" x="426.145625" y="207.361624" style="fill: #00b894; stroke: #ffffff"/>
     </g>
    </g>
    <g id="image1-PathCollection_5">
@@ -496,9 +506,9 @@ z
     </defs>
     <g clip-path="url(#image1-p3d17db830a)">
      <use xlink:href="#image1-m076cd28c95" x="52.345625" y="113.451429" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#image1-m076cd28c95" x="176.945625" y="79.47996" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#image1-m076cd28c95" x="301.545625" y="140.510085" style="fill: #f2a600; stroke: #ffffff"/>
-     <use xlink:href="#image1-m076cd28c95" x="426.145625" y="157.32617" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#image1-m076cd28c95" x="176.945625" y="71.283193" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#image1-m076cd28c95" x="301.545625" y="137.930162" style="fill: #f2a600; stroke: #ffffff"/>
+     <use xlink:href="#image1-m076cd28c95" x="426.145625" y="181.271808" style="fill: #f2a600; stroke: #ffffff"/>
     </g>
    </g>
    <g id="image1-PathCollection_6">
@@ -535,12 +545,12 @@ z
     </defs>
     <g clip-path="url(#image1-p3d17db830a)">
      <use xlink:href="#image1-mf745839659" x="52.345625" y="113.451429" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#image1-mf745839659" x="176.945625" y="103.291862" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#image1-mf745839659" x="301.545625" y="181.422148" style="fill: #008a17; stroke: #ffffff"/>
-     <use xlink:href="#image1-mf745839659" x="426.145625" y="199.671983" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#image1-mf745839659" x="176.945625" y="136.099386" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#image1-mf745839659" x="301.545625" y="201.573878" style="fill: #008a17; stroke: #ffffff"/>
+     <use xlink:href="#image1-mf745839659" x="426.145625" y="211.04611" style="fill: #008a17; stroke: #ffffff"/>
     </g>
    </g>
-   <g id="image1-info-0" class="info zone" data-info="2018 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 100 (1 126,8 pmw)&#10;#257de0|impôt(s) : 100 (315,4 pmw)&#10;#f47230|CSG : 100 (77,2 pmw)&#10;#00b894|ISF : 100 (30,7 pmw)&#10;#f2a600|IFI : 100 (7,6 pmw)&#10;#ee7fac|taxe(s) d’habitation : 100 (38,2 pmw)&#10;#008a17|taxe(s) carbone : 100 (6,9 pmw)">
+   <g id="image1-info-0" class="info zone" data-info="2018 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 100 (1 126,8 pmw)&#10;#257de0|impôt(s) : 100 (315,4 pmw)&#10;#f47230|CSG : 100 (81,5 pmw)&#10;#00b894|ISF : 100 (36,8 pmw)&#10;#f2a600|IFI : 100 (10,8 pmw)&#10;#ee7fac|taxe(s) d’habitation : 100 (38,2 pmw)&#10;#008a17|taxe(s) carbone : 100 (8,8 pmw)">
     <path d="M 21.195625 272.88 
 L 114.645625 272.88 
 L 114.645625 49.68 
@@ -549,7 +559,7 @@ L 21.195625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="image1-info-1" class="info zone" data-info="2019 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 113 (1 272,4 pmw)&#10;#257de0|impôt(s) : 128 (403,1 pmw)&#10;#f47230|CSG : 42 (32,6 pmw)&#10;#00b894|ISF : 128 (39,2 pmw)&#10;#f2a600|IFI : 121 (9,2 pmw)&#10;#ee7fac|taxe(s) d’habitation : 133 (50,8 pmw)&#10;#008a17|taxe(s) carbone : 106 (7,3 pmw)">
+   <g id="image1-info-1" class="info zone" data-info="2019 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 113 (1 272,4 pmw)&#10;#257de0|impôt(s) : 128 (403,1 pmw)&#10;#f47230|CSG : 44 (35,5 pmw)&#10;#00b894|ISF : 123 (45,3 pmw)&#10;#f2a600|IFI : 126 (13,7 pmw)&#10;#ee7fac|taxe(s) d’habitation : 133 (50,8 pmw)&#10;#008a17|taxe(s) carbone : 86 (7,5 pmw)">
     <path d="M 114.645625 272.88 
 L 239.245625 272.88 
 L 239.245625 49.68 
@@ -558,7 +568,7 @@ L 114.645625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="image1-info-2" class="info zone" data-info="2020 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 77 (869,6 pmw)&#10;#257de0|impôt(s) : 113 (355,7 pmw)&#10;#f47230|CSG : 39 (29,9 pmw)&#10;#00b894|ISF : 71 (21,7 pmw)&#10;#f2a600|IFI : 83 (6,3 pmw)&#10;#ee7fac|taxe(s) d’habitation : 43 (16,5 pmw)&#10;#008a17|taxe(s) carbone : 57 (3,9 pmw)">
+   <g id="image1-info-2" class="info zone" data-info="2020 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 77 (869,6 pmw)&#10;#257de0|impôt(s) : 113 (355,7 pmw)&#10;#f47230|CSG : 42 (34,3 pmw)&#10;#00b894|ISF : 80 (29,5 pmw)&#10;#f2a600|IFI : 85 (9,1 pmw)&#10;#ee7fac|taxe(s) d’habitation : 43 (16,5 pmw)&#10;#008a17|taxe(s) carbone : 45 (3,9 pmw)">
     <path d="M 239.245625 272.88 
 L 363.845625 272.88 
 L 363.845625 49.68 
@@ -567,7 +577,7 @@ L 239.245625 272.88
 z
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="image1-info-3" class="info zone" data-info="2021 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 54 (611,8 pmw)&#10;#257de0|impôt(s) : 63 (199,1 pmw)&#10;#f47230|CSG : 10 (7,9 pmw)&#10;#00b894|ISF : 37 (11,4 pmw)&#10;#f2a600|IFI : 72 (5,5 pmw)&#10;#ee7fac|taxe(s) d’habitation : 41 (15,7 pmw)&#10;#008a17|taxe(s) carbone : 46 (3,1 pmw)">
+   <g id="image1-info-3" class="info zone" data-info="2021 : indice (fréquence)&#10;#666666|impôt, taxe, fiscalité, fiscal : 54 (611,8 pmw)&#10;#257de0|impôt(s) : 63 (199,1 pmw)&#10;#f47230|CSG : 11 (8,9 pmw)&#10;#00b894|ISF : 41 (15,1 pmw)&#10;#f2a600|IFI : 57 (6,2 pmw)&#10;#ee7fac|taxe(s) d’habitation : 41 (15,7 pmw)&#10;#008a17|taxe(s) carbone : 39 (3,4 pmw)">
     <path d="M 363.845625 272.88 
 L 469.755625 272.88 
 L 469.755625 49.68 
@@ -649,7 +659,7 @@ z
     </g>
    </g>
    <g id="image1-text_15">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="32.56" transform="rotate(-0 39.955625 32.56)">CSG  (77,2 → 7,9 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="32.56" transform="rotate(-0 39.955625 32.56)">CSG  (81,5 → 8,9 pmw)</text>
    </g>
    <g id="image1-line2d_35">
     <path d="M 18.955625 40.610547 
@@ -668,7 +678,7 @@ z
     </g>
    </g>
    <g id="image1-text_16">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="43.060547" transform="rotate(-0 39.955625 43.060547)">ISF  (30,7 → 11,4 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="39.955625" y="43.060547" transform="rotate(-0 39.955625 43.060547)">ISF  (36,8 → 15,1 pmw)</text>
    </g>
    <g id="image1-line2d_36">
     <path d="M 231.476719 8.828906 
@@ -688,7 +698,7 @@ z
     </g>
    </g>
    <g id="image1-text_17">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="11.278906" transform="rotate(-0 252.476719 11.278906)">IFI  (7,6 → 5,5 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="11.278906" transform="rotate(-0 252.476719 11.278906)">IFI  (10,8 → 6,2 pmw)</text>
    </g>
    <g id="image1-line2d_37">
     <path d="M 231.476719 19.329453 
@@ -735,7 +745,7 @@ z
     </g>
    </g>
    <g id="image1-text_19">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="32.28" transform="rotate(-0 252.476719 32.28)">taxe(s) carbone  (6,9 → 3,1 pmw)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #666666" x="252.476719" y="32.28" transform="rotate(-0 252.476719 32.28)">taxe(s) carbone  (8,8 → 3,4 pmw)</text>
    </g>
   </g>
  </g>
@@ -748,11 +758,11 @@ z
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong>Précision</strong> : très bonne. Ces mots et sigles n'ont pas d'autre sens dans le corpus, et la lemmatisation est fiable.</li>
-<li><strong>Rappel (silences)</strong> : les sigles manquent les formes développées (« impôt de solidarité sur la fortune » : +19 % pour l'ISF ; « impôt sur la fortune immobilière » : +34 % pour l'IFI ; « contribution climat-énergie » : +21 % pour la taxe carbone).</li>
-<li><strong>Biais</strong> : le vocabulaire fiscal se concentre à l'automne (session budgétaire), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.</li>
+<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : très bonne. Ces mots et sigles n'ont pas d'autre sens dans le corpus, et la <span class="terme" tabindex="0" data-info="lemme, lemmatisation&#10;Forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la lemmatisation l’attribue automatiquement à chaque mot du corpus.">lemmatisation</span> est fiable.</li>
+<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : un sigle seul manque sa forme développée. Les requêtes cherchent donc aussi « contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière » et « contribution climat-énergie », ce qui ajoute 7 % d’occurrences à la <span class="terme" tabindex="0" data-info="CSG&#10;Contribution sociale généralisée, prélèvement sur la plupart des revenus, qui finance la Sécurité sociale ; sa hausse de 1,7 point en 2018 a touché les retraité·es.">CSG</span>, 19 % à l’<span class="terme" tabindex="0" data-info="ISF&#10;Impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par l’IFI en 2018.">ISF</span>, 34 % à l’<span class="terme" tabindex="0" data-info="IFI&#10;Impôt sur la fortune immobilière, qui depuis 2018 ne taxe plus que le patrimoine immobilier.">IFI</span> et 15 % à la <span class="terme" tabindex="0" data-info="taxe carbone&#10;Part des taxes sur l’énergie calculée sur les émissions de CO₂ (« contribution climat-énergie ») ; sa hausse prévue pour 2019 a été abandonnée face aux gilets jaunes.">taxe carbone</span>. « L’impôt de solidarité sur la fortune (ISF) » n’est compté qu’une fois : ces doublons, presque tous en 2021-2022, auraient gonflé ces années.</li>
+<li><strong>Biais</strong> : le vocabulaire fiscal se concentre à l'automne (<span class="terme" tabindex="0" data-info="session budgétaire&#10;Période de l’automne où le Parlement examine le projet de loi de finances, c’est-à-dire le budget de l’année suivante.">session budgétaire</span>), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.</li>
 </ul>
-<p><strong>Sur le fond.</strong> Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA). L'ISF, pourtant supprimé, reste plus cité que l'IFI.</p>
+<p><strong>Sur le fond.</strong> Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (<span class="terme" tabindex="0" data-info="gilets jaunes&#10;Mouvement de protestation né en novembre 2018 contre la hausse des taxes sur les carburants.">gilets jaunes</span>, <span class="terme" tabindex="0" data-info="taxe GAFA&#10;Taxe française de 3 % sur le chiffre d’affaires de certains services numériques des très grandes entreprises, votée en 2019.">taxe GAFA</span>). L'ISF, pourtant supprimé, reste plus cité que l'IFI.</p>
 <nav class="navparties"><a href="#corpus">← Corpus et méthode</a><a class="suivante" href="#partie-2">2. Quels groupes sociaux sont taxés ? →</a></nav>
 </section>
 <section class="vue" id="partie-2" data-titre="2. Quels groupes sociaux sont taxés ?">
@@ -763,7 +773,7 @@ z
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <p>un nom, un nom propre ou un adjectif qui est le complément d'objet (« taxer <strong>les riches</strong> ») ou le sujet d'un verbe au passif (« <strong>les retraités</strong> sont ponctionnés ») de <em>taxer</em>, <em>surtaxer</em>, <em>ponctionner</em>, <em>matraquer</em> ou <em>fiscaliser</em>.</p>
-<p>La liste des verbes est fixée à l'avance, mais pas celle des groupes. Grâce à l'analyse syntaxique du corpus (annotation en dépendances universelles), la requête récupère tous les compléments de ces verbes ; c'est le tri de leurs lemmes qui fait apparaître les groupes sociaux. <em>Taxer</em> et <em>fiscaliser</em> sont neutres ; <em>surtaxer</em>, <em>ponctionner</em> et <em>matraquer</em> portent un jugement (en orange sur la figure).</p>
+<p>La liste des verbes est fixée à l’avance (<em>taxer</em>, <em>surtaxer</em>, <em>ponctionner</em>, <em>matraquer</em>, <em>fiscaliser</em>), mais pas celle des groupes. Grâce à l’analyse syntaxique du corpus (annotation en dépendances universelles), la requête récupère tous les compléments de ces verbes ; c’est le tri de leurs lemmes qui fait apparaître les groupes sociaux. Quant aux verbes choisis, <em>taxer</em> et <em>fiscaliser</em> sont neutres, tandis que <em>surtaxer</em>, <em>ponctionner</em> et <em>matraquer</em> portent un jugement (en orange sur la figure).</p>
 </details>
 <h3 id="resultats_1">Résultats</h3>
 <figure class="graphique">
@@ -782,96 +792,96 @@ z
   </g>
   <g id="image3-axes_1">
    <g id="image3-patch_2">
-    <path d="M 132.48 226.9224 
+    <path d="M 154.08 226.9224 
 L 391.68 226.9224 
 L 391.68 40.4424 
-L 132.48 40.4424 
+L 154.08 40.4424 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="image3-matplotlib.axis_1">
     <g id="image3-xtick_1">
      <g id="image3-line2d_1">
-      <path d="M 132.48 226.9224 
-L 132.48 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 154.08 226.9224 
+L 154.08 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_2"/>
      <g id="image3-text_1">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="132.48" y="235.240759" transform="rotate(-0 132.48 235.240759)">0</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="154.08" y="235.240759" transform="rotate(-0 154.08 235.240759)">0</text>
      </g>
     </g>
     <g id="image3-xtick_2">
      <g id="image3-line2d_3">
-      <path d="M 169.508571 226.9224 
-L 169.508571 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 188.022857 226.9224 
+L 188.022857 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_4"/>
      <g id="image3-text_2">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="169.508571" y="235.240759" transform="rotate(-0 169.508571 235.240759)">20</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="188.022857" y="235.240759" transform="rotate(-0 188.022857 235.240759)">20</text>
      </g>
     </g>
     <g id="image3-xtick_3">
      <g id="image3-line2d_5">
-      <path d="M 206.537143 226.9224 
-L 206.537143 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 221.965714 226.9224 
+L 221.965714 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_6"/>
      <g id="image3-text_3">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="206.537143" y="235.240759" transform="rotate(-0 206.537143 235.240759)">40</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="221.965714" y="235.240759" transform="rotate(-0 221.965714 235.240759)">40</text>
      </g>
     </g>
     <g id="image3-xtick_4">
      <g id="image3-line2d_7">
-      <path d="M 243.565714 226.9224 
-L 243.565714 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 255.908571 226.9224 
+L 255.908571 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_8"/>
      <g id="image3-text_4">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="243.565714" y="235.240759" transform="rotate(-0 243.565714 235.240759)">60</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="255.908571" y="235.240759" transform="rotate(-0 255.908571 235.240759)">60</text>
      </g>
     </g>
     <g id="image3-xtick_5">
      <g id="image3-line2d_9">
-      <path d="M 280.594286 226.9224 
-L 280.594286 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 289.851429 226.9224 
+L 289.851429 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_10"/>
      <g id="image3-text_5">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="280.594286" y="235.240759" transform="rotate(-0 280.594286 235.240759)">80</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="289.851429" y="235.240759" transform="rotate(-0 289.851429 235.240759)">80</text>
      </g>
     </g>
     <g id="image3-xtick_6">
      <g id="image3-line2d_11">
-      <path d="M 317.622857 226.9224 
-L 317.622857 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 323.794286 226.9224 
+L 323.794286 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_12"/>
      <g id="image3-text_6">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="317.622857" y="235.240759" transform="rotate(-0 317.622857 235.240759)">100</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="323.794286" y="235.240759" transform="rotate(-0 323.794286 235.240759)">100</text>
      </g>
     </g>
     <g id="image3-xtick_7">
      <g id="image3-line2d_13">
-      <path d="M 354.651429 226.9224 
-L 354.651429 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 357.737143 226.9224 
+L 357.737143 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_14"/>
      <g id="image3-text_7">
-      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="354.651429" y="235.240759" transform="rotate(-0 354.651429 235.240759)">120</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #666666" x="357.737143" y="235.240759" transform="rotate(-0 357.737143 235.240759)">120</text>
      </g>
     </g>
     <g id="image3-xtick_8">
      <g id="image3-line2d_15">
       <path d="M 391.68 226.9224 
 L 391.68 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="image3-line2d_16"/>
      <g id="image3-text_8">
@@ -883,290 +893,290 @@ L 391.68 40.4424
     <g id="image3-ytick_1">
      <g id="image3-line2d_17"/>
      <g id="image3-text_9">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="52.462962" transform="rotate(-0 129.48 52.462962)">Grandes entreprises, GAFA</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="52.462962" transform="rotate(-0 151.08 52.462962)">Grandes entreprises, GAFA</text>
      </g>
     </g>
     <g id="image3-ytick_2">
      <g id="image3-line2d_18"/>
      <g id="image3-text_10">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="67.898208" transform="rotate(-0 129.48 67.898208)">Ménages, Français</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="67.898208" transform="rotate(-0 151.08 67.898208)">Ménages, Français</text>
      </g>
     </g>
     <g id="image3-ytick_3">
      <g id="image3-line2d_19"/>
      <g id="image3-text_11">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="83.033453" transform="rotate(-0 129.48 83.033453)">Riches, hauts revenus</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="83.033453" transform="rotate(-0 151.08 83.033453)">Riches, hauts revenus</text>
      </g>
     </g>
     <g id="image3-ytick_4">
      <g id="image3-line2d_20"/>
      <g id="image3-text_12">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="98.468699" transform="rotate(-0 129.48 98.468699)">Retraités</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="98.468699" transform="rotate(-0 151.08 98.468699)">Retraités</text>
      </g>
     </g>
     <g id="image3-ytick_5">
      <g id="image3-line2d_21"/>
      <g id="image3-text_13">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="113.753945" transform="rotate(-0 129.48 113.753945)">PME, artisans, indépendants</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="113.753945" transform="rotate(-0 151.08 113.753945)">PME, artisans, indépendants</text>
      </g>
     </g>
     <g id="image3-ytick_6">
      <g id="image3-line2d_22"/>
      <g id="image3-text_14">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="128.889191" transform="rotate(-0 129.48 128.889191)">Automobilistes, ruraux</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="128.889191" transform="rotate(-0 151.08 128.889191)">Automobilistes, ruraux</text>
      </g>
     </g>
     <g id="image3-ytick_7">
      <g id="image3-line2d_23"/>
      <g id="image3-text_15">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="144.174437" transform="rotate(-0 129.48 144.174437)">Classes moyennes</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="144.174437" transform="rotate(-0 151.08 144.174437)">Classes moyennes</text>
      </g>
     </g>
     <g id="image3-ytick_8">
      <g id="image3-line2d_24"/>
      <g id="image3-text_16">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="159.609683" transform="rotate(-0 129.48 159.609683)">Salariés</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="159.609683" transform="rotate(-0 151.08 159.609683)">Salariés</text>
      </g>
     </g>
     <g id="image3-ytick_9">
      <g id="image3-line2d_25"/>
      <g id="image3-text_17">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="174.744929" transform="rotate(-0 129.48 174.744929)">Agriculteurs</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="174.744929" transform="rotate(-0 151.08 174.744929)">Agriculteurs</text>
      </g>
     </g>
     <g id="image3-ytick_10">
      <g id="image3-line2d_26"/>
      <g id="image3-text_18">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="190.030175" transform="rotate(-0 129.48 190.030175)">Modestes, classes populaires</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="190.030175" transform="rotate(-0 151.08 190.030175)">Revenus modestes, classes populaires</text>
      </g>
     </g>
     <g id="image3-ytick_11">
      <g id="image3-line2d_27"/>
      <g id="image3-text_19">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="205.465421" transform="rotate(-0 129.48 205.465421)">Familles, jeunes, étudiants</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="205.465421" transform="rotate(-0 151.08 205.465421)">Familles, jeunes, étudiants</text>
      </g>
     </g>
     <g id="image3-ytick_12">
      <g id="image3-line2d_28"/>
      <g id="image3-text_20">
-      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="129.48" y="220.600667" transform="rotate(-0 129.48 220.600667)">Actionnaires, rentiers</text>
+      <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="151.08" y="220.600667" transform="rotate(-0 151.08 220.600667)">Actionnaires, rentiers</text>
      </g>
     </g>
    </g>
    <g id="image3-patch_3">
-    <path d="M 132.48 45.333679 
-L 361.028571 45.333679 
-C 362.619195 45.333679 363.908571 46.623055 363.908571 48.213679 
-L 363.908571 51.013416 
-C 363.908571 52.60404 362.619195 53.893416 361.028571 53.893416 
-L 132.48 53.893416 
+    <path d="M 154.08 45.333679 
+L 363.342857 45.333679 
+C 364.933481 45.333679 366.222857 46.623055 366.222857 48.213679 
+L 366.222857 51.013416 
+C 366.222857 52.60404 364.933481 53.893416 363.342857 53.893416 
+L 154.08 53.893416 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_4">
-    <path d="M 132.48 60.618925 
-L 197.28 60.618925 
-L 197.28 69.178662 
-L 132.48 69.178662 
+    <path d="M 154.08 60.618925 
+L 213.48 60.618925 
+L 213.48 69.178662 
+L 154.08 69.178662 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_5">
-    <path d="M 198.72 60.618925 
-L 235.131429 60.618925 
-C 236.722053 60.618925 238.011429 61.908301 238.011429 63.498925 
-L 238.011429 66.298662 
-C 238.011429 67.889286 236.722053 69.178662 235.131429 69.178662 
-L 198.72 69.178662 
+    <path d="M 214.92 60.618925 
+L 247.937143 60.618925 
+C 249.527767 60.618925 250.817143 61.908301 250.817143 63.498925 
+L 250.817143 66.298662 
+C 250.817143 67.889286 249.527767 69.178662 247.937143 69.178662 
+L 214.92 69.178662 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_6">
-    <path d="M 132.48 75.90417 
-L 180.617143 75.90417 
-L 180.617143 84.463908 
-L 132.48 84.463908 
+    <path d="M 154.08 75.90417 
+L 198.205714 75.90417 
+L 198.205714 84.463908 
+L 154.08 84.463908 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_7">
-    <path d="M 182.057143 75.90417 
-L 182.057143 75.90417 
-C 183.306919 75.90417 184.32 77.193546 184.32 78.78417 
-L 184.32 81.583908 
-C 184.32 83.174532 183.306919 84.463908 182.057143 84.463908 
-L 182.057143 84.463908 
+    <path d="M 199.645714 75.90417 
+L 199.645714 75.90417 
+C 200.725066 75.90417 201.6 77.193546 201.6 78.78417 
+L 201.6 81.583908 
+C 201.6 83.174532 200.725066 84.463908 199.645714 84.463908 
+L 199.645714 84.463908 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_8">
-    <path d="M 132.48 91.189416 
-L 154.697143 91.189416 
-L 154.697143 99.749154 
-L 132.48 99.749154 
+    <path d="M 154.08 91.189416 
+L 174.445714 91.189416 
+L 174.445714 99.749154 
+L 154.08 99.749154 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_9">
-    <path d="M 156.137143 91.189416 
-L 177.737143 91.189416 
-C 179.327767 91.189416 180.617143 92.478792 180.617143 94.069416 
-L 180.617143 96.869154 
-C 180.617143 98.459778 179.327767 99.749154 177.737143 99.749154 
-L 156.137143 99.749154 
+    <path d="M 175.885714 91.189416 
+L 195.325714 91.189416 
+C 196.916338 91.189416 198.205714 92.478792 198.205714 94.069416 
+L 198.205714 96.869154 
+C 198.205714 98.459778 196.916338 99.749154 195.325714 99.749154 
+L 175.885714 99.749154 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_10">
-    <path d="M 132.48 106.474662 
-L 146.262857 106.474662 
-C 147.853481 106.474662 149.142857 107.764038 149.142857 109.354662 
-L 149.142857 112.1544 
-C 149.142857 113.745024 147.853481 115.0344 146.262857 115.0344 
-L 132.48 115.0344 
+    <path d="M 154.08 106.474662 
+L 166.474286 106.474662 
+C 168.06491 106.474662 169.354286 107.764038 169.354286 109.354662 
+L 169.354286 112.1544 
+C 169.354286 113.745024 168.06491 115.0344 166.474286 115.0344 
+L 154.08 115.0344 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_11">
-    <path d="M 132.48 121.759908 
-L 143.588571 121.759908 
-L 143.588571 130.319646 
-L 132.48 130.319646 
+    <path d="M 154.08 121.759908 
+L 164.262857 121.759908 
+L 164.262857 130.319646 
+L 154.08 130.319646 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_12">
-    <path d="M 145.028571 121.759908 
-L 145.028571 121.759908 
-C 145.255803 121.759908 145.44 123.049284 145.44 124.639908 
-L 145.44 127.439646 
-C 145.44 129.03027 145.255803 130.319646 145.028571 130.319646 
-L 145.028571 130.319646 
+    <path d="M 165.702857 121.759908 
+L 165.702857 121.759908 
+C 165.844877 121.759908 165.96 123.049284 165.96 124.639908 
+L 165.96 127.439646 
+C 165.96 129.03027 165.844877 130.319646 165.702857 130.319646 
+L 165.702857 130.319646 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_13">
-    <path d="M 132.48 137.045154 
-L 139.885714 137.045154 
-L 139.885714 145.604892 
-L 132.48 145.604892 
+    <path d="M 154.08 137.045154 
+L 160.868571 137.045154 
+L 160.868571 145.604892 
+L 154.08 145.604892 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_14">
-    <path d="M 141.325714 137.045154 
-L 141.325714 137.045154 
-C 142.57549 137.045154 143.588571 138.33453 143.588571 139.925154 
-L 143.588571 142.724892 
-C 143.588571 144.315516 142.57549 145.604892 141.325714 145.604892 
-L 141.325714 145.604892 
+    <path d="M 162.308571 137.045154 
+L 162.308571 137.045154 
+C 163.387923 137.045154 164.262857 138.33453 164.262857 139.925154 
+L 164.262857 142.724892 
+C 164.262857 144.315516 163.387923 145.604892 162.308571 145.604892 
+L 162.308571 145.604892 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_15">
-    <path d="M 132.48 152.3304 
-L 135.154286 152.3304 
-C 136.74491 152.3304 138.034286 153.619776 138.034286 155.2104 
-L 138.034286 158.010138 
-C 138.034286 159.600762 136.74491 160.890138 135.154286 160.890138 
-L 132.48 160.890138 
+    <path d="M 154.08 152.3304 
+L 156.291429 152.3304 
+C 157.882053 152.3304 159.171429 153.619776 159.171429 155.2104 
+L 159.171429 158.010138 
+C 159.171429 159.600762 157.882053 160.890138 156.291429 160.890138 
+L 154.08 160.890138 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_16">
-    <path d="M 132.48 167.615646 
-L 136.182857 167.615646 
-L 136.182857 176.175384 
-L 132.48 176.175384 
+    <path d="M 154.08 167.615646 
+L 157.474286 167.615646 
+L 157.474286 176.175384 
+L 154.08 176.175384 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_17">
-    <path d="M 137.622857 167.615646 
-L 137.622857 167.615646 
-C 137.850089 167.615646 138.034286 168.905022 138.034286 170.495646 
-L 138.034286 173.295384 
-C 138.034286 174.886008 137.850089 176.175384 137.622857 176.175384 
-L 137.622857 176.175384 
+    <path d="M 158.914286 167.615646 
+L 158.914286 167.615646 
+C 159.056306 167.615646 159.171429 168.905022 159.171429 170.495646 
+L 159.171429 173.295384 
+C 159.171429 174.886008 159.056306 176.175384 158.914286 176.175384 
+L 158.914286 176.175384 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_18">
-    <path d="M 132.48 182.900892 
-L 136.182857 182.900892 
-L 136.182857 191.46063 
-L 132.48 191.46063 
+    <path d="M 154.08 182.900892 
+L 157.474286 182.900892 
+L 157.474286 191.46063 
+L 154.08 191.46063 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_19">
-    <path d="M 137.622857 182.900892 
-L 137.622857 182.900892 
-C 137.850089 182.900892 138.034286 184.190268 138.034286 185.780892 
-L 138.034286 188.58063 
-C 138.034286 190.171254 137.850089 191.46063 137.622857 191.46063 
-L 137.622857 191.46063 
+    <path d="M 158.914286 182.900892 
+L 158.914286 182.900892 
+C 159.056306 182.900892 159.171429 184.190268 159.171429 185.780892 
+L 159.171429 188.58063 
+C 159.171429 190.171254 159.056306 191.46063 158.914286 191.46063 
+L 158.914286 191.46063 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-patch_20">
-    <path d="M 132.48 198.186138 
-L 134.331429 198.186138 
-L 134.331429 206.745875 
-L 132.48 206.745875 
+    <path d="M 154.08 198.186138 
+L 155.777143 198.186138 
+L 155.777143 206.745875 
+L 154.08 206.745875 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #257de0"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #257de0"/>
    </g>
    <g id="image3-patch_21">
-    <path d="M 135.771429 198.186138 
-L 135.771429 198.186138 
-C 135.998661 198.186138 136.182857 199.475514 136.182857 201.066138 
-L 136.182857 203.865875 
-C 136.182857 205.456499 135.998661 206.745875 135.771429 206.745875 
-L 135.771429 206.745875 
+    <path d="M 157.217143 198.186138 
+L 157.217143 198.186138 
+C 157.359163 198.186138 157.474286 199.475514 157.474286 201.066138 
+L 157.474286 203.865875 
+C 157.474286 205.456499 157.359163 206.745875 157.217143 206.745875 
+L 157.217143 206.745875 
 z
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: #f47230"/>
+" clip-path="url(#image3-pa5559c803f)" style="fill: #f47230"/>
    </g>
    <g id="image3-line2d_29">
-    <path d="M 132.48 226.9224 
-L 132.48 40.4424 
-" clip-path="url(#image3-p1bb216d6d4)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 154.08 226.9224 
+L 154.08 40.4424 
+" clip-path="url(#image3-pa5559c803f)" style="fill: none; stroke: #c2c2c2; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="image3-text_21">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="367.908571" y="51.431907" transform="rotate(-0 367.908571 51.431907)">125</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="370.222857" y="51.431907" transform="rotate(-0 370.222857 51.431907)">125</text>
    </g>
    <g id="image3-text_22">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="242.011429" y="66.717153" transform="rotate(-0 242.011429 66.717153)">57</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="254.817143" y="66.717153" transform="rotate(-0 254.817143 66.717153)">57</text>
    </g>
    <g id="image3-text_23">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="188.32" y="82.002399" transform="rotate(-0 188.32 82.002399)">28</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="205.6" y="82.002399" transform="rotate(-0 205.6 82.002399)">28</text>
    </g>
    <g id="image3-text_24">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="184.617143" y="97.287645" transform="rotate(-0 184.617143 97.287645)">26</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="202.205714" y="97.287645" transform="rotate(-0 202.205714 97.287645)">26</text>
    </g>
    <g id="image3-text_25">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="153.142857" y="112.572891" transform="rotate(-0 153.142857 112.572891)">9</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="173.354286" y="112.572891" transform="rotate(-0 173.354286 112.572891)">9</text>
    </g>
    <g id="image3-text_26">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="149.44" y="127.858136" transform="rotate(-0 149.44 127.858136)">7</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="169.96" y="127.858136" transform="rotate(-0 169.96 127.858136)">7</text>
    </g>
    <g id="image3-text_27">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="147.588571" y="143.143382" transform="rotate(-0 147.588571 143.143382)">6</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="168.262857" y="143.143382" transform="rotate(-0 168.262857 143.143382)">6</text>
    </g>
    <g id="image3-text_28">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="158.428628" transform="rotate(-0 142.034286 158.428628)">3</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="163.171429" y="158.428628" transform="rotate(-0 163.171429 158.428628)">3</text>
    </g>
    <g id="image3-text_29">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="173.713874" transform="rotate(-0 142.034286 173.713874)">3</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="163.171429" y="173.713874" transform="rotate(-0 163.171429 173.713874)">3</text>
    </g>
    <g id="image3-text_30">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="142.034286" y="188.99912" transform="rotate(-0 142.034286 188.99912)">3</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="163.171429" y="188.99912" transform="rotate(-0 163.171429 188.99912)">3</text>
    </g>
    <g id="image3-text_31">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="140.182857" y="204.284366" transform="rotate(-0 140.182857 204.284366)">2</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="161.474286" y="204.284366" transform="rotate(-0 161.474286 204.284366)">2</text>
    </g>
    <g id="image3-text_32">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="136.48" y="219.569612" transform="rotate(-0 136.48 219.569612)">0</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: start; fill: #191919" x="158.08" y="219.569612" transform="rotate(-0 158.08 219.569612)">0</text>
    </g>
    <g id="image3-info-0" class="info zone" data-info="Grandes entreprises, GAFA&#10;#257de0|Verbe neutre : 125&#10;#f47230|Verbe polémique : 0&#10;Total : 125 occurrences">
     <path d="M -1 41.970925 
@@ -1231,7 +1241,7 @@ L 391.68 179.538138
 L -1 179.538138 
 " style="fill: none; opacity: 0"/>
    </g>
-   <g id="image3-info-9" class="info zone" data-info="Modestes, classes populaires&#10;#257de0|Verbe neutre : 2&#10;#f47230|Verbe polémique : 1&#10;Total : 3 occurrences">
+   <g id="image3-info-9" class="info zone" data-info="Revenus modestes, classes populaires&#10;#257de0|Verbe neutre : 2&#10;#f47230|Verbe polémique : 1&#10;Total : 3 occurrences">
     <path d="M -1 179.538138 
 L 391.68 179.538138 
 L 391.68 194.823384 
@@ -1280,17 +1290,17 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="image3-p1bb216d6d4">
-   <rect x="132.48" y="40.4424" width="259.2" height="186.48"/>
+  <clipPath id="image3-pa5559c803f">
+   <rect x="154.08" y="40.4424" width="237.6" height="186.48"/>
   </clipPath>
  </defs>
 </svg>
 </figure>
 <p><strong>Évaluation de la requête</strong></p>
 <ul>
-<li><strong>Précision syntaxique</strong> : très bonne. Sur 50 lignes tirées au hasard, le nom est toujours le complément du verbe. L'analyse syntaxique trouve aussi les passifs et les compléments éloignés (123 occurrences de nos principaux groupes, contre 99 en recherche de surface).</li>
-<li><strong>Précision pour notre question</strong> : faible. Un complément sur quatre seulement désigne un groupe social (388 sur 1 468). Le reste désigne ce qui est taxé (capital, carburants), des budgets ou des faux sens (« matraquer les manifestants »), d'où un tri manuel des lemmes.</li>
-<li><strong>Rappel (silences)</strong> : les pronoms (« les taxer » : 314) et les noms d'action (« la taxation des géants du numérique » : 185, surtout pour les GAFA). Huit groupes sur douze ont moins de dix occurrences.</li>
+<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span> syntaxique</strong> : très bonne. Sur 50 lignes tirées au hasard, le nom est toujours le complément du verbe. L'analyse syntaxique trouve aussi les passifs et les compléments éloignés (123 occurrences de nos principaux groupes, contre 99 en <span class="terme" tabindex="0" data-info="recherche de surface&#10;Requête sur la suite des mots telle qu’elle apparaît dans le texte, sans l’annotation syntaxique.">recherche de surface</span>).</li>
+<li><strong>Précision pour notre question</strong> : faible. Un complément sur quatre seulement désigne un groupe social (388 sur 1 468). Le reste désigne ce qui est taxé (capital, carburants), des budgets ou des faux sens (« matraquer les manifestants »), d'où un tri manuel des <span class="terme" tabindex="0" data-info="lemme, lemmatisation&#10;Forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la lemmatisation l’attribue automatiquement à chaque mot du corpus.">lemmes</span>.</li>
+<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : les pronoms (« les taxer » : 314) et les noms d'action (« la taxation des géants du numérique » : 185, surtout pour les <span class="terme" tabindex="0" data-info="GAFA, GAFAM&#10;Les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).">GAFA</span>). Huit groupes sur douze ont moins de dix occurrences.</li>
 </ul>
 <details class="echantillon">
 <summary>Échantillon relu (50 lignes tirées au hasard)</summary>
@@ -1722,7 +1732,7 @@ z
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>cadeau</em> (<em>cadeau</em>, <em>cadeaux</em>),  </li>
+<li>Le nom <em>cadeau</em> au singulier ou au pluriel (<em>cadeau</em>, <em>cadeaux</em>),  </li>
 <li>suivi (éventuellement) de : l'adjectif <em>fiscal</em>,  </li>
 <li>suivi de : <em>aux</em> ou <em>pour</em>,  </li>
 <li>suivi (éventuellement) de : un déterminant (<em>les</em>, <em>nos</em>…),  </li>
@@ -1736,7 +1746,7 @@ z
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>cadeau</em> (<em>cadeau</em>, <em>cadeaux</em>),  </li>
+<li>Le nom <em>cadeau</em> au singulier ou au pluriel (<em>cadeau</em>, <em>cadeaux</em>),  </li>
 <li>suivi de : zéro à cinq mots quelconques,  </li>
 <li>suivi de : <em>aux</em> ou <em>pour</em>,  </li>
 <li>suivi (éventuellement) de : un déterminant (<em>les</em>, <em>nos</em>…),  </li>
@@ -1747,11 +1757,11 @@ z
 <p>Exemples : « les cadeaux qui sont faits aux actionnaires », « de nombreux cadeaux fiscaux aux plus fortunés ».</p>
 </details>
 <h4 id="requetes-sur-les-mesures-fiscales">Requêtes sur les mesures fiscales</h4>
-<p>Suppression de l'ISF : <code>[lemma="suppression|supprimer"] []{0,2} [word="ISF"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22suppression%7Csupprimer%22%5D%20%5B%5D%7B0%2C2%7D%20%5Bword%3D%22ISF%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p>Suppression de l'<span class="terme" tabindex="0" data-info="ISF&#10;Impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par l’IFI en 2018.">ISF</span> : <code>[lemma="suppression|supprimer"] []{0,2} [word="ISF"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22suppression%7Csupprimer%22%5D%20%5B%5D%7B0%2C2%7D%20%5Bword%3D%22ISF%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>suppression</em> ou le verbe <em>supprimer</em> (toutes ses formes),  </li>
+<li>Le nom <em>suppression</em> (au singulier ou au pluriel) ou le verbe <em>supprimer</em> (toutes ses formes),  </li>
 <li>suivi de : zéro à deux mots quelconques,  </li>
 <li>suivi de : le sigle <em>ISF</em>.</li>
 </ol>
@@ -1763,18 +1773,18 @@ z
 <summary>Traduction en langage naturel</summary>
 <p>L'une des trois formes suivantes, au choix :</p>
 <ul>
-<li><em>flat tax</em>,  </li>
+<li><em>flat tax</em> (au singulier ou au pluriel),  </li>
 <li>ou le sigle <em>PFU</em>,  </li>
-<li>ou <em>prélèvement forfaitaire unique</em>.</li>
+<li>ou <em>prélèvement forfaitaire unique</em> (au singulier ou au pluriel).</li>
 </ul>
 </details>
-<p>CICE (crédit d'impôt pour la compétitivité et l'emploi) : <code>[word="CICE"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22CICE%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
+<p><span class="terme" tabindex="0" data-info="CICE&#10;Crédit d’impôt pour la compétitivité et l’emploi, accordé aux entreprises selon leur masse salariale (2013-2018) ; remplacé en 2019 par une baisse durable des cotisations patronales.">CICE</span> (crédit d'impôt pour la compétitivité et l'emploi) : <code>[word="CICE"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Bword%3D%22CICE%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <h4 id="bouclier-fiscal">Bouclier fiscal</h4>
 <p class="requete"><code>[lemma="bouclier"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22bouclier%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>bouclier</em>,  </li>
+<li>Le nom <em>bouclier</em>, au singulier ou au pluriel,  </li>
 <li>suivi de : l'adjectif <em>fiscal</em> (« bouclier fiscal », « boucliers fiscaux »).</li>
 </ol>
 </details>
@@ -2860,8 +2870,8 @@ z
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong>Rappel</strong> : la fenêtre élargie fait passer de 254 à 433 occurrences (+70 %), mais ne couvre qu'un tiers des 1 260 <em>cadeau(x)</em> du corpus : le bénéficiaire est souvent absent ou placé avant.</li>
-<li><strong>Précision</strong> : bonne. Les cadeaux au sens propre existent (« acheter des cadeaux à Noël pour nos enfants »), mais aucun ne figure dans 40 lignes tirées au hasard. En revanche, 5 de ces lignes sont des dénégations (« nous n'offrons aucun cadeau aux plus riches »), que la requête ne distingue pas des accusations.</li>
+<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span></strong> : la <span class="terme" tabindex="0" data-info="fenêtre&#10;Nombre de mots quelconques permis entre deux éléments d’une requête ; []{0,5} accepte de zéro à cinq mots.">fenêtre</span> élargie fait passer de 254 à 433 occurrences (+70 %), mais ne couvre qu'un tiers des 1 260 <em>cadeau(x)</em> du corpus : le bénéficiaire est souvent absent ou placé avant.</li>
+<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : bonne. Les cadeaux au sens propre existent (« acheter des cadeaux à Noël pour nos enfants »), mais aucun ne figure dans 40 lignes tirées au hasard. En revanche, 5 de ces lignes sont des dénégations (« nous n'offrons aucun cadeau aux plus riches »), que la requête ne distingue pas des accusations.</li>
 <li><strong>Mesures</strong> : les sigles manquent les formes longues (« crédit d'impôt pour la compétitivité et l'emploi » : +18 % pour le CICE).</li>
 </ul>
 <details class="echantillon">
@@ -3091,7 +3101,7 @@ z
 <p class="requete"><code>[lemma="ruissellement"] within (&lt;s/&gt; !containing [lemma="eau|pluvial|inondation|érosion|sol|crue|boue|gemapi|GEMAPI|imperméabilisation|torrentiel"])</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22ruissellement%22%5D%20within%20%28%3Cs%2F%3E%20%21containing%20%5Blemma%3D%22eau%7Cpluvial%7Cinondation%7C%C3%A9rosion%7Csol%7Ccrue%7Cboue%7Cgemapi%7CGEMAPI%7Cimperm%C3%A9abilisation%7Ctorrentiel%22%5D%29&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
-<p>Le nom <em>ruissellement</em>,</p>
+<p>Le nom <em>ruissellement</em>, au singulier ou au pluriel,</p>
 <p>dans une phrase qui ne contient aucun de ces mots : <em>eau</em>, <em>pluvial</em>, <em>inondation</em>, <em>érosion</em>, <em>sol</em>, <em>crue</em>, <em>boue</em>, <em>GEMAPI</em> (gestion des milieux aquatiques et prévention des inondations), <em>imperméabilisation</em>, <em>torrentiel</em>. → On écarte le sens hydrologique pour ne garder que le sens économique de la « théorie du ruissellement ».</p>
 <p>Exemples : « la fameuse théorie du ruissellement », « le ruissellement annoncé n'a pas eu lieu ».</p>
 </details>
@@ -3218,7 +3228,7 @@ L 389.16 90.871472
 z
 " clip-path="url(#image11-p59f31e0de4)" style="fill: #b1d2f7"/>
    </g>
-   <g id="image11-info-12" class="info marque" data-info="Modestes, classes populaires · Gauche&#10;15,0 mentions pour 1 000 mots fiscaux du bloc&#10;1,6 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 363 mentions">
+   <g id="image11-info-12" class="info marque" data-info="Revenus modestes, classes populaires · Gauche&#10;15,0 mentions pour 1 000 mots fiscaux du bloc&#10;1,6 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 363 mentions">
     <path d="M 177.48 92.311472 
 L 246.6 92.311472 
 L 246.6 107.805872 
@@ -3226,7 +3236,7 @@ L 177.48 107.805872
 z
 " clip-path="url(#image11-p59f31e0de4)" style="fill: #f5abab"/>
    </g>
-   <g id="image11-info-13" class="info marque" data-info="Modestes, classes populaires · Majorité&#10;6,1 mentions pour 1 000 mots fiscaux du bloc&#10;1,5 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 136 mentions">
+   <g id="image11-info-13" class="info marque" data-info="Revenus modestes, classes populaires · Majorité&#10;6,1 mentions pour 1 000 mots fiscaux du bloc&#10;1,5 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 136 mentions">
     <path d="M 248.04 92.311472 
 L 317.16 92.311472 
 L 317.16 107.805872 
@@ -3234,7 +3244,7 @@ L 248.04 107.805872
 z
 " clip-path="url(#image11-p59f31e0de4)" style="fill: #bdd8f7"/>
    </g>
-   <g id="image11-info-14" class="info marque" data-info="Modestes, classes populaires · Droite&#10;6,7 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 143 mentions">
+   <g id="image11-info-14" class="info marque" data-info="Revenus modestes, classes populaires · Droite&#10;6,7 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 143 mentions">
     <path d="M 318.6 92.311472 
 L 387.72 92.311472 
 L 387.72 107.805872 
@@ -3242,7 +3252,7 @@ L 318.6 107.805872
 z
 " clip-path="url(#image11-p59f31e0de4)" style="fill: #c9def5"/>
    </g>
-   <g id="image11-info-15" class="info marque" data-info="Modestes, classes populaires · Extrême-droite&#10;12,9 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 19 mentions">
+   <g id="image11-info-15" class="info marque" data-info="Revenus modestes, classes populaires · Extrême-droite&#10;12,9 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 19 mentions">
     <path d="M 389.16 92.311472 
 L 458.28 92.311472 
 L 458.28 107.805872 
@@ -3552,7 +3562,7 @@ z
     <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #0b0b0b" x="423.72" y="84.942631" transform="rotate(-0 423.72 84.942631)">2,0</text>
    </g>
    <g id="image11-text_16">
-    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="171.1152" y="102.007207" transform="rotate(-0 171.1152 102.007207)">Modestes, classes populaires</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="171.1152" y="102.007207" transform="rotate(-0 171.1152 102.007207)">Revenus modestes, classes populaires</text>
    </g>
    <g id="image11-text_17">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #0b0b0b" x="212.04" y="101.877031" transform="rotate(-0 212.04 101.877031)">15,0</text>
@@ -5767,8 +5777,8 @@ z
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
 <li><strong>Blocs</strong> : l'extrême droite, sans groupe parlementaire, est repérée par 11 noms de député·es. Ce sous-corpus est petit (1,05 M de mots, dont 63 % pour Emmanuelle Ménard) : ses chiffres sont fragiles.</li>
-<li><strong>Groupes sociaux</strong> : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce bruit n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.</li>
-<li><strong>Marqueurs</strong> : le filtre écarte 55 « ruissellement » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « Premiers de cordée » est sans bruit, mais manque ses variantes (« derniers de cordée »).</li>
+<li><strong>Groupes sociaux</strong> : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce <span class="terme" tabindex="0" data-info="bruit&#10;Résultats trouvés à tort par une requête.">bruit</span> n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.</li>
+<li><strong>Marqueurs</strong> : le filtre écarte 55 « ruissellement » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « <span class="terme" tabindex="0" data-info="premiers de cordée&#10;Image employée par Emmanuel Macron en 2017 pour les personnes qui réussissent et « tirent » les autres ; reprise ironiquement par l’opposition.">Premiers de cordée</span> » est sans bruit, mais manque ses variantes (« derniers de cordée »).</li>
 </ul>
 <details class="echantillon">
 <summary>Échantillon relu (25 lignes tirées au hasard)</summary>
@@ -5910,7 +5920,7 @@ z
 </tbody>
 </table></div>
 </details>
-<p><strong>Sur le fond.</strong> La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.</p>
+<p><strong>Sur le fond.</strong> La gauche parle huit fois plus des riches que la majorité et la droite, et est presque la seule à employer des slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des <span class="terme" tabindex="0" data-info="PME&#10;Petites et moyennes entreprises, de moins de 250 salarié·es.">PME</span>.</p>
 <nav class="navparties"><a href="#partie-3">← 3. Quels groupes sociaux sont favorisés ?</a><a class="suivante" href="#partie-5">5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ? →</a></nav>
 </section>
 <section class="vue" id="partie-5" data-titre="5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?">
@@ -5919,22 +5929,22 @@ z
 <h3 id="requetes-cql_2">Requêtes CQL</h3>
 <h4 id="la-fraude-et-levasion-fiscales">La fraude et l’évasion fiscales</h4>
 <ul>
-<li>niches fiscales : <code>[lemma="niche"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22niche%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>évasion fiscale : <code>[lemma="évasion"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>fraude fiscale : <code>[lemma="fraude"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>optimisation fiscale : <code>[lemma="optimisation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22optimisation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>paradis fiscaux : <code>[lemma="paradis"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22paradis%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>dumping / concurrence fiscale : <code>[lemma="dumping|concurrence"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22dumping%7Cconcurrence%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="niche fiscale&#10;Avantage fiscal (réduction, crédit d’impôt, exonération) qui déroge à la règle commune, pour encourager une activité ou aider un public.">niches fiscales</span> : <code>[lemma="niche"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22niche%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="évasion fiscale&#10;Fait de soustraire des revenus ou des bénéfices à l’impôt d’un pays, en les déplaçant à l’étranger ; recouvre selon les cas la fraude et l’optimisation.">évasion fiscale</span> : <code>[lemma="évasion"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="fraude fiscale&#10;Fait d’enfreindre la loi pour payer moins d’impôts, par exemple en dissimulant des revenus.">fraude fiscale</span> : <code>[lemma="fraude"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="optimisation fiscale&#10;Réduction de l’impôt par des moyens légaux, souvent par des montages entre pays.">optimisation fiscale</span> : <code>[lemma="optimisation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22optimisation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="paradis fiscal&#10;Pays ou territoire à fiscalité très faible et peu transparent, vers lequel on transfère des revenus ou des bénéfices.">paradis fiscaux</span> : <code>[lemma="paradis"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22paradis%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="dumping fiscal, concurrence fiscale&#10;Baisse des impôts par un État pour attirer entreprises et capitaux aux dépens des autres.">dumping</span> / concurrence fiscale : <code>[lemma="dumping|concurrence"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22dumping%7Cconcurrence%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
 <li>exil / exilés fiscaux : <code>[lemma="exil|exilé|expatriation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22exil%7Cexil%C3%A9%7Cexpatriation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>verrou de Bercy : <code>[lemma="verrou"] [word="de"] [word="Bercy"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22verrou%22%5D%20%5Bword%3D%22de%22%5D%20%5Bword%3D%22Bercy%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li>fraude sociale : <code>[lemma="fraude"] [lemma="social"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22social%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></li>
+<li><span class="terme" tabindex="0" data-info="verrou de Bercy&#10;Monopole du ministère de l’Économie et des Finances (« Bercy ») pour décider des poursuites pénales pour fraude fiscale ; assoupli en 2018.">verrou de Bercy</span> : <code>[lemma="verrou"] [word="de"] [word="Bercy"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22verrou%22%5D%20%5Bword%3D%22de%22%5D%20%5Bword%3D%22Bercy%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li><span class="terme" tabindex="0" data-info="fraude sociale&#10;Fraude aux prestations sociales (allocations, aides) ou aux cotisations sociales, notamment par le travail dissimulé.">fraude sociale</span> : <code>[lemma="fraude"] [lemma="social"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22social%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></li>
 </ul>
 <h4 id="les-fraudeurs">Les fraudeurs</h4>
 <p class="requete"><code>[lemma="évasion|fraude|optimisation|évitement"] [lemma="fiscal"] [word="des|du|de|par"] [pos="DET"]? [lemma="plus"]? [pos="NOUN|PROPN|ADJ"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%7Cfraude%7Coptimisation%7C%C3%A9vitement%22%5D%20%5Blemma%3D%22fiscal%22%5D%20%5Bword%3D%22des%7Cdu%7Cde%7Cpar%22%5D%20%5Bpos%3D%22DET%22%5D%3F%20%5Blemma%3D%22plus%22%5D%3F%20%5Bpos%3D%22NOUN%7CPROPN%7CADJ%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>évasion</em>, <em>fraude</em>, <em>optimisation</em> ou <em>évitement</em>,  </li>
+<li>Le nom <em>évasion</em>, <em>fraude</em>, <em>optimisation</em> ou <em>évitement</em>, au singulier ou au pluriel,  </li>
 <li>suivi de : l'adjectif <em>fiscal</em>, puis de <em>des</em>, <em>du</em>, <em>de</em> ou <em>par</em>,  </li>
 <li>suivi (éventuellement) de : un déterminant (<em>les</em>, <em>ces</em>…),  </li>
 <li>suivi (éventuellement) de : le mot <em>plus</em>,  </li>
@@ -5946,14 +5956,14 @@ z
 <p class="requete"><code>([lemma="multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur"] | [lemma="grand|gros"] [lemma="entreprise|groupe|société|compagnie|firme"]) within (&lt;s/&gt; containing ([lemma="évasion|fraude|optimisation|évitement"] [lemma="fiscal"] | [lemma="paradis"] [lemma="fiscal"]))</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%28%5Blemma%3D%22multinationale%7Cgafa%7Cgafam%7CGAFA%7CGAFAM%7Cg%C3%A9ant%7Cbanque%7Cp%C3%A9trolier%7Cprofiteur%22%5D%20%7C%20%5Blemma%3D%22grand%7Cgros%22%5D%20%5Blemma%3D%22entreprise%7Cgroupe%7Csoci%C3%A9t%C3%A9%7Ccompagnie%7Cfirme%22%5D%29%20within%20%28%3Cs%2F%3E%20containing%20%28%5Blemma%3D%22%C3%A9vasion%7Cfraude%7Coptimisation%7C%C3%A9vitement%22%5D%20%5Blemma%3D%22fiscal%22%5D%20%7C%20%5Blemma%3D%22paradis%22%5D%20%5Blemma%3D%22fiscal%22%5D%29%29&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
-<p>Un mot qui désigne les grandes entreprises : <em>multinationale</em>, <em>GAFA(M)</em>, <em>géant</em>, <em>banque</em>, <em>pétrolier</em> ou <em>profiteur</em>, ou bien <em>grand</em> ou <em>gros</em> suivi de <em>entreprise</em>, <em>groupe</em>, <em>société</em>, <em>compagnie</em> ou <em>firme</em>. Ce mot doit se trouver dans une phrase qui contient <em>évasion</em>, <em>fraude</em>, <em>optimisation</em> ou <em>évitement</em> suivi de <em>fiscal</em>, ou bien <em>paradis fiscal</em>.</p>
+<p>Un mot qui désigne les grandes entreprises, au singulier ou au pluriel : <em>multinationale</em>, <em>GAFA(M)</em>, <em>géant</em>, <em>banque</em>, <em>pétrolier</em> ou <em>profiteur</em>, ou bien <em>grand</em> ou <em>gros</em> suivi de <em>entreprise</em>, <em>groupe</em>, <em>société</em>, <em>compagnie</em> ou <em>firme</em>. Ce mot doit se trouver dans une phrase qui contient <em>évasion</em>, <em>fraude</em>, <em>optimisation</em> ou <em>évitement</em> suivi de <em>fiscal</em>, ou bien <em>paradis fiscal</em>.</p>
 </details>
 <h4 id="les-niches-fiscales">Les niches fiscales</h4>
 <p class="requete"><code>[lemma="niche"] [lemma="fiscal"] [word="et"]? [lemma="social"]? [pos="ADJ" &amp; lemma!="fiscal|social"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22niche%22%5D%20%5Blemma%3D%22fiscal%22%5D%20%5Bword%3D%22et%22%5D%3F%20%5Blemma%3D%22social%22%5D%3F%20%5Bpos%3D%22ADJ%22%20%26%20lemma%21%3D%22fiscal%7Csocial%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
 <details class="traduction">
 <summary>Traduction en langage naturel</summary>
 <ol>
-<li>Le nom <em>niche</em>,  </li>
+<li>Le nom <em>niche</em>, au singulier ou au pluriel,  </li>
 <li>suivi de l'adjectif <em>fiscal</em>,  </li>
 <li>suivi (éventuellement) de <em>et social</em> (« niches fiscales et sociales »),  </li>
 <li>suivi d’un adjectif autre que <em>fiscal</em> ou <em>social</em>, venant qualifier ces niches.</li>
@@ -8295,12 +8305,66 @@ L -1 339.108843
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong>Précision</strong> : très bonne pour les expressions figées (« évasion fiscale », « paradis fiscaux », « niches fiscales »).</li>
-<li><strong>Rappel (silences)</strong> : la coordination (« la fraude et l'évasion fiscales ») fait perdre environ 290 occurrences, et la requête sur la fraude sociale (138) oublie « la fraude aux prestations » (103). En ajoutant ces variantes (avec « la fraude à la TVA » côté fiscal), le rapport fraude fiscale / fraude sociale est à peu près divisé par deux, sans changer l'ordre des blocs.</li>
+<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : très bonne pour les expressions figées (« évasion fiscale », « paradis fiscaux », « niches fiscales »).</li>
+<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : la coordination (« la fraude et l'évasion fiscales ») fait perdre environ 290 occurrences, et la requête sur la fraude sociale (138) oublie « la fraude aux prestations » (103). En ajoutant ces variantes (avec « la fraude à la TVA » côté fiscal), le rapport fraude fiscale / fraude sociale est à peu près divisé par deux, sans changer l'ordre des blocs.</li>
 <li><strong>Auteurs et niches</strong> : la requête sur les auteurs a un rappel très faible (75 lignes pour plus de 2 500 mentions), et deux tiers seulement désignent un auteur. Un tiers des adjectifs des niches ne portent pas de jugement (« existantes »).</li>
 </ul>
 <p><strong>Sur le fond.</strong> L'évasion fiscale et les paradis fiscaux sont des thèmes de gauche, et les fraudeurs désignés sont les grandes entreprises. L'extrême droite est le seul bloc à parler davantage de fraude sociale que de fraude fiscale.</p>
-<nav class="navparties"><a href="#partie-4">← 4. Où se situent les groupes parlementaires dans le débat fiscal ?</a></nav>
+<nav class="navparties"><a href="#partie-4">← 4. Où se situent les groupes parlementaires dans le débat fiscal ?</a><a class="suivante" href="#glossaire">Glossaire →</a></nav>
+</section>
+<section class="vue" id="glossaire" data-titre="Glossaire">
+<p class="retour"><a href="#">← Toutes les parties</a></p>
+<h2 id="glossaire-liste">Glossaire</h2>
+<p>Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, ils sont soulignés en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur définition.</p>
+<h3>Corpus et outils</h3>
+<dl class="glossaire">
+<dt>CQL</dt><dd>Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur forme, leur lemme ou leur catégorie grammaticale.</dd>
+<dt>NoSketchEngine</dt><dd>Version libre du concordancier Sketch Engine ; ici, celle de CLARIN.SI, qui héberge les corpus ParlaMint.</dd>
+<dt>CLARIN.SI</dt><dd>Branche slovène de CLARIN, l’infrastructure européenne de ressources et d’outils pour les langues.</dd>
+<dt>ParlaMint</dt><dd>Ensemble de corpus de débats parlementaires européens, transcrits, annotés (lemmes, catégories, syntaxe) et accompagnés d’informations sur les orateur·rices (parti, genre…).</dd>
+<dt>token</dt><dd>Unité de découpage du texte (un mot, un nombre ou un signe de ponctuation).</dd>
+<dt>pmw</dt><dd>Per million words, soit le nombre d’occurrences par million de mots, pour comparer des années ou des blocs de tailles différentes.</dd>
+<dt>lemme, lemmatisation</dt><dd>Forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la lemmatisation l’attribue automatiquement à chaque mot du corpus.</dd>
+<dt>dépendances universelles</dt><dd>En anglais Universal Dependencies, annotation syntaxique qui relie chaque mot à celui dont il dépend, en nommant la relation (objet, sujet passif…).</dd>
+<dt>recherche de surface</dt><dd>Requête sur la suite des mots telle qu’elle apparaît dans le texte, sans l’annotation syntaxique.</dd>
+<dt>fenêtre</dt><dd>Nombre de mots quelconques permis entre deux éléments d’une requête ; []{0,5} accepte de zéro à cinq mots.</dd>
+<dt>précision</dt><dd>Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.</dd>
+<dt>rappel</dt><dd>Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.</dd>
+<dt>bruit</dt><dd>Résultats trouvés à tort par une requête.</dd>
+<dt>silence</dt><dd>Occurrence pertinente que la requête ne trouve pas.</dd>
+<dt>indice (2018 = 100)</dt><dd>Valeur rapportée à celle de 2018, fixée à 100 ; 50 veut dire que la fréquence a été divisée par deux.</dd>
+</dl>
+<h3>Fiscalité</h3>
+<dl class="glossaire">
+<dt>session budgétaire</dt><dd>Période de l’automne où le Parlement examine le projet de loi de finances, c’est-à-dire le budget de l’année suivante.</dd>
+<dt>CSG</dt><dd>Contribution sociale généralisée, prélèvement sur la plupart des revenus, qui finance la Sécurité sociale ; sa hausse de 1,7 point en 2018 a touché les retraité·es.</dd>
+<dt>ISF</dt><dd>Impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par l’IFI en 2018.</dd>
+<dt>IFI</dt><dd>Impôt sur la fortune immobilière, qui depuis 2018 ne taxe plus que le patrimoine immobilier.</dd>
+<dt>taxe d’habitation</dt><dd>Impôt local payé par les occupant·es d’un logement ; supprimé pour les résidences principales, par étapes, de 2018 à 2023.</dd>
+<dt>taxe carbone</dt><dd>Part des taxes sur l’énergie calculée sur les émissions de CO₂ (« contribution climat-énergie ») ; sa hausse prévue pour 2019 a été abandonnée face aux gilets jaunes.</dd>
+<dt>flat tax, PFU</dt><dd>Prélèvement forfaitaire unique, taux unique de 30 % sur les revenus du capital (intérêts, dividendes, plus-values), en place depuis 2018.</dd>
+<dt>CICE</dt><dd>Crédit d’impôt pour la compétitivité et l’emploi, accordé aux entreprises selon leur masse salariale (2013-2018) ; remplacé en 2019 par une baisse durable des cotisations patronales.</dd>
+<dt>bouclier fiscal</dt><dd>Plafonnement des impôts directs d’un ménage à une part de ses revenus (50 % à partir de 2007) ; créé en 2006, supprimé en 2011.</dd>
+<dt>GAFA, GAFAM</dt><dd>Les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).</dd>
+<dt>taxe GAFA</dt><dd>Taxe française de 3 % sur le chiffre d’affaires de certains services numériques des très grandes entreprises, votée en 2019.</dd>
+<dt>PME</dt><dd>Petites et moyennes entreprises, de moins de 250 salarié·es.</dd>
+<dt>niche fiscale</dt><dd>Avantage fiscal (réduction, crédit d’impôt, exonération) qui déroge à la règle commune, pour encourager une activité ou aider un public.</dd>
+<dt>fraude fiscale</dt><dd>Fait d’enfreindre la loi pour payer moins d’impôts, par exemple en dissimulant des revenus.</dd>
+<dt>optimisation fiscale</dt><dd>Réduction de l’impôt par des moyens légaux, souvent par des montages entre pays.</dd>
+<dt>évasion fiscale</dt><dd>Fait de soustraire des revenus ou des bénéfices à l’impôt d’un pays, en les déplaçant à l’étranger ; recouvre selon les cas la fraude et l’optimisation.</dd>
+<dt>paradis fiscal</dt><dd>Pays ou territoire à fiscalité très faible et peu transparent, vers lequel on transfère des revenus ou des bénéfices.</dd>
+<dt>dumping fiscal, concurrence fiscale</dt><dd>Baisse des impôts par un État pour attirer entreprises et capitaux aux dépens des autres.</dd>
+<dt>verrou de Bercy</dt><dd>Monopole du ministère de l’Économie et des Finances (« Bercy ») pour décider des poursuites pénales pour fraude fiscale ; assoupli en 2018.</dd>
+<dt>fraude sociale</dt><dd>Fraude aux prestations sociales (allocations, aides) ou aux cotisations sociales, notamment par le travail dissimulé.</dd>
+</dl>
+<h3>Expressions du débat</h3>
+<dl class="glossaire">
+<dt>gilets jaunes</dt><dd>Mouvement de protestation né en novembre 2018 contre la hausse des taxes sur les carburants.</dd>
+<dt>président des riches</dt><dd>Surnom donné par leurs opposant·es à Nicolas Sarkozy, puis à Emmanuel Macron après la suppression de l’ISF.</dd>
+<dt>premiers de cordée</dt><dd>Image employée par Emmanuel Macron en 2017 pour les personnes qui réussissent et « tirent » les autres ; reprise ironiquement par l’opposition.</dd>
+<dt>théorie du ruissellement</dt><dd>Idée selon laquelle l’enrichissement des plus aisé·es finit par profiter à toute la société ; citée surtout pour la critiquer.</dd>
+</dl>
+<nav class="navparties"><a href="#partie-5">← 5. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?</a></nav>
 </section>
 <footer><a href="https://github.com/crispyfunicular/parlamint-fiscalite"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code source sur GitHub</a></footer>
 <script>
@@ -8357,6 +8421,30 @@ L -1 339.108843
     g.addEventListener('pointermove', place);
     g.addEventListener('pointerleave', () => { bulle.hidden = true; });
   });
+
+  // termes du glossaire : la même bulle, près de la souris au survol ; sous le terme au clavier ou au toucher,
+  // jusqu'à ce que le terme perde le focus (toucher ailleurs, Tab, Échap, défilement)
+  function sousTerme(el) {
+    remplit(el.dataset.info); bulle.hidden = false;
+    const r = el.getBoundingClientRect(), b = bulle.getBoundingClientRect();
+    let x = Math.min(r.left, innerWidth - b.width - 8), y = r.bottom + 6;
+    if (y + b.height > innerHeight - 8) y = r.top - 6 - b.height;
+    bulle.style.left = Math.max(4, x) + 'px'; bulle.style.top = Math.max(4, y) + 'px';
+  }
+  document.querySelectorAll('.terme').forEach(el => {
+    el.addEventListener('pointerenter', e => {
+      if (e.pointerType === 'mouse') { remplit(el.dataset.info); bulle.hidden = false; place(e); }
+    });
+    el.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') place(e); });
+    el.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') bulle.hidden = true; });
+    el.addEventListener('focus', () => { if (el.matches(':focus-visible')) sousTerme(el); });
+    el.addEventListener('click', e => { if (e.pointerType !== 'mouse') sousTerme(el); });
+    el.addEventListener('blur', () => { bulle.hidden = true; });
+    el.addEventListener('keydown', e => { if (e.key === 'Escape') el.blur(); });
+  });
+  addEventListener('scroll', () => {
+    if (document.activeElement && document.activeElement.classList.contains('terme')) document.activeElement.blur();
+  }, { passive: true });
 </script>
 </body>
 </html>

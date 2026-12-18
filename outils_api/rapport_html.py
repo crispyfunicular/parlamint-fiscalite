@@ -10,6 +10,9 @@ Figures : à chaque exécution, les scripts graphe_*.py les régénèrent en SVG
 source, voir style_figures.py), insérées telles quelles dans la page à la place des PNG du .md.
 Au survol, une infobulle donne ce que la figure n'affiche pas (écart exact à l'Assemblée, effectifs, détail
 neutre / polémique, valeurs de l'année).
+Glossaire (GLOSSAIRE) : dans chaque partie, la première occurrence de chaque terme technique est soulignée en
+pointillé ; au survol, au toucher ou au clavier, la même infobulle donne sa définition. Les définitions sont
+aussi réunies dans une vue « Glossaire », utile sur téléphone et à l'impression.
 Le fichier produit est autonome : on peut l'envoyer tel quel.
 
 Usage (depuis outils_api/) : ../venv/bin/python rapport_html.py ../index.html"""
@@ -54,6 +57,127 @@ LOGO_GITHUB = ('<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentC
                '-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 '
                '2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 '
                '8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>')
+
+# Glossaire, par groupe : (terme affiché, motif cherché dans le texte de la page, définition).
+# Motifs : expressions régulières sans groupe capturant ; un terme qui en contient un autre (taxe GAFA, GAFA)
+# l'emporte, car il commence plus tôt dans le texte.
+GLOSSAIRE = [
+    ('Corpus et outils', [
+        ('CQL', r'\bCQL\b',
+         'Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur '
+         'forme, leur lemme ou leur catégorie grammaticale.'),
+        ('NoSketchEngine', r'\bNoSketchEngine\b',
+         'version libre du concordancier Sketch Engine ; ici, celle de CLARIN.SI, qui héberge les corpus ParlaMint.'),
+        ('CLARIN.SI', r'\bCLARIN\.SI\b',
+         'branche slovène de CLARIN, l’infrastructure européenne de ressources et d’outils pour les langues.'),
+        ('ParlaMint', r'\bParlaMint\b',
+         'ensemble de corpus de débats parlementaires européens, transcrits, annotés (lemmes, catégories, syntaxe) et '
+         'accompagnés d’informations sur les orateur·rices (parti, genre…).'),
+        ('token', r'\btokens?\b',
+         'unité de découpage du texte (un mot, un nombre ou un signe de ponctuation).'),
+        ('pmw', r'\bpmw\b',
+         'per million words, soit le nombre d’occurrences par million de mots, pour comparer des années ou des blocs '
+         'de tailles différentes.'),
+        ('lemme, lemmatisation', r'\blemm(?:es?|atisation)\b',
+         'forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la '
+         'lemmatisation l’attribue automatiquement à chaque mot du corpus.'),
+        ('dépendances universelles', r'\bdépendances universelles\b',
+         'en anglais Universal Dependencies, annotation syntaxique qui relie chaque mot à celui dont il dépend, en '
+         'nommant la relation (objet, sujet passif…).'),
+        ('recherche de surface', r'\brecherche de surface\b',
+         'requête sur la suite des mots telle qu’elle apparaît dans le texte, sans l’annotation syntaxique.'),
+        ('fenêtre', r'\b[Ff]enêtre\b',
+         'nombre de mots quelconques permis entre deux éléments d’une requête ; []{0,5} accepte de zéro à cinq mots.'),
+        ('précision', r'\b[Pp]récision\b',
+         'part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins '
+         'il y a de bruit.'),
+        ('rappel', r'\b[Rr]appel\b',
+         'part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de '
+         'silences.'),
+        ('bruit', r'\b[Bb]ruit\b',
+         'résultats trouvés à tort par une requête.'),
+        ('silence', r'\b[Ss]ilences?\b',
+         'occurrence pertinente que la requête ne trouve pas.'),
+        ('indice (2018 = 100)', r'\bindice\b',
+         'valeur rapportée à celle de 2018, fixée à 100 ; 50 veut dire que la fréquence a été divisée par deux.'),
+    ]),
+    ('Fiscalité', [
+        ('session budgétaire', r'\bsession budgétaire\b',
+         'période de l’automne où le Parlement examine le projet de loi de finances, c’est-à-dire le budget de '
+         'l’année suivante.'),
+        ('CSG', r'\bCSG\b',
+         'contribution sociale généralisée, prélèvement sur la plupart des revenus, qui finance la Sécurité sociale ; '
+         'sa hausse de 1,7 point en 2018 a touché les retraité·es.'),
+        ('ISF', r'\bISF\b',
+         'impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par '
+         'l’IFI en 2018.'),
+        ('IFI', r'\bIFI\b',
+         'impôt sur la fortune immobilière, qui depuis 2018 ne taxe plus que le patrimoine immobilier.'),
+        ('taxe d’habitation', r'\b[Tt]axes? d[\'’]habitation\b',
+         'impôt local payé par les occupant·es d’un logement ; supprimé pour les résidences principales, par étapes, '
+         'de 2018 à 2023.'),
+        ('taxe carbone', r'\b[Tt]axes? carbone\b',
+         'part des taxes sur l’énergie calculée sur les émissions de CO₂ (« contribution climat-énergie ») ; sa '
+         'hausse prévue pour 2019 a été abandonnée face aux gilets jaunes.'),
+        ('flat tax, PFU', r'\b(?:[Ff]lat tax|PFU)\b',
+         'prélèvement forfaitaire unique, taux unique de 30 % sur les revenus du capital (intérêts, dividendes, '
+         'plus-values), en place depuis 2018.'),
+        ('CICE', r'\bCICE\b',
+         'crédit d’impôt pour la compétitivité et l’emploi, accordé aux entreprises selon leur masse salariale '
+         '(2013-2018) ; remplacé en 2019 par une baisse durable des cotisations patronales.'),
+        ('bouclier fiscal', r'\b[Bb]ouclier fiscal\b',
+         'plafonnement des impôts directs d’un ménage à une part de ses revenus (50 % à partir de 2007) ; créé en '
+         '2006, supprimé en 2011.'),
+        ('GAFA, GAFAM', r'\bGAFAM?\b',
+         'les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).'),
+        ('taxe GAFA', r'\b[Tt]axe GAFA\b',
+         'taxe française de 3 % sur le chiffre d’affaires de certains services numériques des très grandes '
+         'entreprises, votée en 2019.'),
+        ('PME', r'\bPME\b',
+         'petites et moyennes entreprises, de moins de 250 salarié·es.'),
+        ('niche fiscale', r'\b[Nn]iches? fiscales?\b',
+         'avantage fiscal (réduction, crédit d’impôt, exonération) qui déroge à la règle commune, pour encourager une '
+         'activité ou aider un public.'),
+        ('fraude fiscale', r'\b[Ff]raudes? fiscales?\b',
+         'fait d’enfreindre la loi pour payer moins d’impôts, par exemple en dissimulant des revenus.'),
+        ('optimisation fiscale', r'\b[Oo]ptimisation fiscale\b',
+         'réduction de l’impôt par des moyens légaux, souvent par des montages entre pays.'),
+        ('évasion fiscale', r'\b[ÉéEe]vasion fiscale\b',
+         'fait de soustraire des revenus ou des bénéfices à l’impôt d’un pays, en les déplaçant à l’étranger ; '
+         'recouvre selon les cas la fraude et l’optimisation.'),
+        ('paradis fiscal', r'\b[Pp]aradis fisca(?:l|ux)\b',
+         'pays ou territoire à fiscalité très faible et peu transparent, vers lequel on transfère des revenus ou des '
+         'bénéfices.'),
+        ('dumping fiscal, concurrence fiscale', r'\b[Dd]umping\b|\b[Cc]oncurrence fiscale\b',
+         'baisse des impôts par un État pour attirer entreprises et capitaux aux dépens des autres.'),
+        ('verrou de Bercy', r'\b[Vv]errou de Bercy\b',
+         'monopole du ministère de l’Économie et des Finances (« Bercy ») pour décider des poursuites pénales pour '
+         'fraude fiscale ; assoupli en 2018.'),
+        ('fraude sociale', r'\b[Ff]raudes? sociales?\b',
+         'fraude aux prestations sociales (allocations, aides) ou aux cotisations sociales, notamment par le travail '
+         'dissimulé.'),
+    ]),
+    ('Expressions du débat', [
+        ('gilets jaunes', r'\bgilets jaunes\b',
+         'mouvement de protestation né en novembre 2018 contre la hausse des taxes sur les carburants.'),
+        ('président des riches', r'\bprésident des riches\b',
+         'surnom donné par leurs opposant·es à Nicolas Sarkozy, puis à Emmanuel Macron après la suppression de l’ISF.'),
+        ('premiers de cordée', r'\b[Pp]remiers de cordée\b',
+         'image employée par Emmanuel Macron en 2017 pour les personnes qui réussissent et « tirent » les autres ; '
+         'reprise ironiquement par l’opposition.'),
+        ('théorie du ruissellement', r'\bthéorie du ruissellement\b',
+         'idée selon laquelle l’enrichissement des plus aisé·es finit par profiter à toute la société ; citée surtout '
+         'pour la critiquer.'),
+    ]),
+]
+INTRO_GLOSSAIRE = ('Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, ils sont soulignés '
+                   'en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur définition.')
+RESUME_GLOSSAIRE = 'Les termes et sigles techniques du rapport, en quelques mots.'
+ENTREES = [e for _, groupe in GLOSSAIRE for e in groupe]
+MOTIF_TERMES = re.compile('|'.join(f'(?P<t{i}>{motif})' for i, (_, motif, _) in enumerate(ENTREES)))
+# pas de soulignement dans le code, les liens, les titres, les replis, les figures ni les tableaux
+SANS_TERMES = {'a', 'code', 'pre', 'h1', 'h2', 'h3', 'h4', 'summary', 'details', 'figure', 'svg', 'table',
+               'style', 'script'}
 
 
 def lien_noske(ligne):
@@ -183,6 +307,43 @@ def texte_seul(h):
     return html.unescape(re.sub('<[^>]+>', '', h)).strip()
 
 
+def phrase(d):
+    return d[0].upper() + d[1:]
+
+
+def termes(h):
+    """Souligne, dans le html d'une vue, la première occurrence de chaque terme du glossaire (hors SANS_TERMES).
+    Le terme porte sa définition (data-info, première ligne en titre), que le script de la page affiche."""
+    vus, profondeur, out = set(), 0, []
+
+    def souligne(m):
+        i = int(m.lastgroup[1:])
+        if i in vus:
+            return m.group(0)
+        vus.add(i)
+        t, _, d = ENTREES[i]
+        return (f'<span class="terme" tabindex="0" data-info="{html.escape(t)}&#10;{html.escape(phrase(d))}">'
+                f'{m.group(0)}</span>')
+
+    for morceau in re.split(r'(<[^>]+>)', h):
+        if morceau.startswith('<'):
+            balise = re.match(r'<(/?)([a-zA-Z0-9]+)', morceau)
+            if balise and balise.group(2).lower() in SANS_TERMES and not morceau.endswith('/>'):
+                profondeur += -1 if balise.group(1) else 1
+            out.append(morceau)
+        else:
+            out.append(MOTIF_TERMES.sub(souligne, morceau) if profondeur == 0 else morceau)
+    assert profondeur == 0, profondeur
+    return ''.join(out)
+
+
+def vue_glossaire():
+    groupes = ''.join(f'<h3>{html.escape(g)}</h3>\n<dl class="glossaire">\n'
+                      + ''.join(f'<dt>{html.escape(t)}</dt><dd>{html.escape(phrase(d))}</dd>\n' for t, _, d in entrees)
+                      + '</dl>\n' for g, entrees in GLOSSAIRE)
+    return f'<h2 id="glossaire-liste">Glossaire</h2>\n<p>{INTRO_GLOSSAIRE}</p>\n{groupes}'
+
+
 def pages(contenu):
     """Page de garde (titre, auteurs, problématique, un bloc par partie) et une vue par partie, que le script
     de la page affiche seule quand on clique sur son bloc (adresse …#partie-2). Sans script, et à l'impression,
@@ -204,7 +365,9 @@ def pages(contenu):
                          fond.group(1) if fond else '', s))
         elif texte_seul(corps):             # conclusion, une fois rédigée : sous les blocs
             conclusion += s
-    libelle = lambda v: v[2] if v[0] == 'corpus' else f'{v[1][7:]}. {v[2]}'
+    vues = [v[:4] + (termes(v[4]),) for v in vues]
+    vues.append(('glossaire', 'Annexe', 'Glossaire', RESUME_GLOSSAIRE, vue_glossaire()))
+    libelle = lambda v: f'{v[1][7:]}. {v[2]}' if v[0].startswith('partie') else v[2]
     blocs = ''.join(f'<a class="bloc{" large" if v[0] == "corpus" else ""}" href="#{v[0]}">'
                     f'<span class="num">{v[1]}</span><span class="question">{html.escape(v[2])}</span>'
                     + (f'<span class="resume">{v[3]}</span>' if v[3] else '') + '</a>\n' for v in vues)
@@ -222,7 +385,7 @@ def pages(contenu):
 
 
 contenu = pages(contenu)
-assert contenu.count('class="vue"') == 6, contenu.count('class="vue"')
+assert contenu.count('class="vue"') == 7, contenu.count('class="vue"')
 
 PAGE = """<!DOCTYPE html>
 <html lang="fr">
@@ -260,6 +423,13 @@ PAGE = """<!DOCTYPE html>
   .bulle .pastille {{ display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px;
                      margin-right: 0.4rem; vertical-align: -0.05rem; }}
   p.requete {{ margin: 0.3rem 0; }}
+  /* termes du glossaire : soulignés en pointillé, définition dans la même bulle que les figures */
+  .terme {{ text-decoration: underline dotted #8f8f8f; text-decoration-thickness: 1px; text-underline-offset: 0.2em;
+           cursor: help; border-radius: 2px; }}
+  .terme:hover, .terme:focus-visible {{ background: #eef2ff; text-decoration-color: #1d4ed8; outline: none; }}
+  dl.glossaire {{ margin: 0.4rem 0 1.4rem; }}
+  dl.glossaire dt {{ font-weight: bold; margin-top: 0.75rem; }}
+  dl.glossaire dd {{ margin: 0.1rem 0 0; }}
   /* page de garde : un bloc par partie ; la partie cliquée s'affiche seule */
   .js .vue, .js #accueil:not(.active) {{ display: none; }}
   .js .vue.active {{ display: block; }}
@@ -300,6 +470,7 @@ PAGE = """<!DOCTYPE html>
   footer svg {{ width: 1.2em; height: 1.2em; }}
   @media print {{ body {{ margin: 0; font-size: 11pt; }} summary {{ color: #1a1a1a; }}
                  figure.graphique {{ break-inside: avoid; }} .bulle {{ display: none; }}
+                 .terme {{ text-decoration: none; }}
                  #accueil, .vue {{ display: block !important; }} .blocs, .retour, .navparties {{ display: none; }}
                  .vue > h2 {{ margin-top: 2.8rem; padding-top: 0.8rem; border-top: 1px solid #ddd; }}
                  details {{ border-left: none !important; padding-left: 0 !important; }} }}
@@ -362,6 +533,30 @@ PAGE = """<!DOCTYPE html>
     g.addEventListener('pointermove', place);
     g.addEventListener('pointerleave', () => {{ bulle.hidden = true; }});
   }});
+
+  // termes du glossaire : la même bulle, près de la souris au survol ; sous le terme au clavier ou au toucher,
+  // jusqu'à ce que le terme perde le focus (toucher ailleurs, Tab, Échap, défilement)
+  function sousTerme(el) {{
+    remplit(el.dataset.info); bulle.hidden = false;
+    const r = el.getBoundingClientRect(), b = bulle.getBoundingClientRect();
+    let x = Math.min(r.left, innerWidth - b.width - 8), y = r.bottom + 6;
+    if (y + b.height > innerHeight - 8) y = r.top - 6 - b.height;
+    bulle.style.left = Math.max(4, x) + 'px'; bulle.style.top = Math.max(4, y) + 'px';
+  }}
+  document.querySelectorAll('.terme').forEach(el => {{
+    el.addEventListener('pointerenter', e => {{
+      if (e.pointerType === 'mouse') {{ remplit(el.dataset.info); bulle.hidden = false; place(e); }}
+    }});
+    el.addEventListener('pointermove', e => {{ if (e.pointerType === 'mouse') place(e); }});
+    el.addEventListener('pointerleave', e => {{ if (e.pointerType === 'mouse') bulle.hidden = true; }});
+    el.addEventListener('focus', () => {{ if (el.matches(':focus-visible')) sousTerme(el); }});
+    el.addEventListener('click', e => {{ if (e.pointerType !== 'mouse') sousTerme(el); }});
+    el.addEventListener('blur', () => {{ bulle.hidden = true; }});
+    el.addEventListener('keydown', e => {{ if (e.key === 'Escape') el.blur(); }});
+  }});
+  addEventListener('scroll', () => {{
+    if (document.activeElement && document.activeElement.classList.contains('terme')) document.activeElement.blur();
+  }}, {{ passive: true }});
 </script>
 </body>
 </html>

@@ -18,14 +18,14 @@ LAB = {'Riches / hauts revenus': 'Riches, hauts revenus',
        'Classes moyennes': 'Classes moyennes',
        'Agriculteurs': 'Agriculteurs',
        'Actionnaires / rentiers / héritiers': 'Actionnaires, rentiers',
-       'Modestes / pauvres / classes populaires': 'Modestes, classes populaires',
+       'Modestes / pauvres / classes populaires': 'Revenus modestes, classes populaires',
        'Automobilistes / ruraux': 'Automobilistes, ruraux'}
 
 taxes = {g: (R['q2']['groupes'][g]['total'], R['q2']['groupes'][g]['pejoratif']) for g in LAB}
 ordre = sorted(LAB, key=lambda g: -taxes[g][0])
 
 fig = plt.figure(figsize=(6.0, 3.7), dpi=DPI)
-ax = fig.add_axes([0.33, 0.115, 0.6, 0.7])
+ax = fig.add_axes([0.38, 0.115, 0.55, 0.7])   # marge gauche : « Revenus modestes, classes populaires »
 y = list(range(len(ordre)))
 H = 0.56
 xmax = max(v[0] for v in taxes.values())

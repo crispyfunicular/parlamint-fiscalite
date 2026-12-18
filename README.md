@@ -19,11 +19,11 @@ Morgane Bona-Pellissier, Marianne Chamboux-Leroux et Achille Lacroix (master 2 p
 [lemma="impôt|taxe|fiscalité|fiscal"]
 ```
 
-et une requête par terme suivi : *impôt*, CSG, ISF, IFI, taxe d'habitation, taxe carbone.
+et une requête par terme suivi : *impôt*, CSG, ISF, IFI, taxe d’habitation, taxe carbone, en cherchant aussi les formes développées (« impôt de solidarité sur la fortune », « contribution climat-énergie »…).
 
 ![Évolution du vocabulaire fiscal, 2018-2021, en indice (2018 = 100)](figures/1_vocabulaire_fiscal_indice.svg)
 
-**Évaluation.** Très bonne précision. Le rappel est limité par les sigles, qui manquent les formes développées (+19 % pour l'ISF, +34 % pour l'IFI). Seules les années complètes (2018-2021) sont comparées, le vocabulaire fiscal se concentrant à l'automne, pendant la session budgétaire.
+**Évaluation.** Très bonne précision. Les requêtes cherchent aussi les formes développées des sigles (+19 % d’occurrences pour l’ISF, +34 % pour l’IFI), sans compter deux fois « impôt de solidarité sur la fortune (ISF) ». Seules les années complètes (2018-2021) sont comparées, le vocabulaire fiscal se concentrant à l’automne, pendant la session budgétaire.
 
 **Résultat.** Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA). L'ISF, pourtant supprimé, reste plus cité que l'IFI.
 
@@ -73,7 +73,7 @@ Fréquence, dans chaque bloc, des groupes sociaux et de quelques marqueurs du d�
 
 **Évaluation.** Le sous-corpus d'extrême droite est petit (1,05 M de mots, dont 63 % pour Emmanuelle Ménard) : ses chiffres sont fragiles. Le bruit des groupes sociaux, comptés dès qu'ils apparaissent dans une phrase fiscale, n'est pas mesuré. Le filtre du ruissellement est efficace (20 lignes sur 25 visent la théorie économique).
 
-**Résultat.** La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.
+**Résultat.** La gauche parle huit fois plus des riches que la majorité et la droite, et est presque la seule à employer des slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.
 
 [Détail de la partie 4](https://crispyfunicular.github.io/parlamint-fiscalite/#partie-4)
 

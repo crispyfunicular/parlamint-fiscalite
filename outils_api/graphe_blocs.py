@@ -29,7 +29,7 @@ def blocs(d, ed_n):
 GLAB = {'Riches / hauts revenus': 'Riches, hauts revenus',
         'Grandes entreprises / multinationales / GAFA': 'Grandes entreprises, GAFA',
         'Actionnaires / rentiers / héritiers': 'Actionnaires, rentiers',
-        'Modestes / pauvres / classes populaires': 'Modestes, classes populaires',
+        'Modestes / pauvres / classes populaires': 'Revenus modestes, classes populaires',
         'PME / TPE / artisans / indépendants': 'PME, artisans, indépendants',
         'Salariés / travailleurs': 'Salariés', 'Ménages / contribuables / Français': 'Ménages, Français',
         'Classes moyennes': 'Classes moyennes', 'Familles / jeunes / étudiants': 'Familles, jeunes, étudiants',

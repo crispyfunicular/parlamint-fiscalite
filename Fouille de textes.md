@@ -27,12 +27,12 @@ Toutes nos requêtes ont été effectuées en mode CQL sur le corpus « ParlaMin
 
 ### Définition des blocs politiques
 
-L'attribut `speaker_party` permet de filtrer les groupes parlementaires officiels de l'Assemblée, et l'attribut `speaker_name` les noms des député·es. Ce dernier sert pour l'extrême droite (Rassemblement national et apparentés), dont les député·es n'appartiennent à aucun groupe parlementaire.
+L’attribut `speaker_party` permet de filtrer les groupes parlementaires officiels de l’Assemblée, et l’attribut `speaker_name` les noms des député·es. Ce dernier sert pour l’extrême droite (Rassemblement national et apparenté·es), dont les député·es n’appartenaient alors à aucun groupe parlementaire.
 
 - Gauche : `within <speech speaker_party="FI|GDR|SOC|NG|EDS"/>`  
 - Majorité : `within <speech speaker_party="LAREM|MODEM|DEM|AGIR-E|RE"/>`  
 - Droite : `within <speech speaker_party="LR|UDI-AGIR|UDI-A-I|UDI-I|UDI_I|LC"/>`  
-- Extrême droite (sans groupe) : `within <speech speaker_name="Le Pen, Marine|Aliot, Louis|Chenu, Sébastien|Bilde, Bruno|Collard, Gilbert|Pajot, Ludovic|Pujol, Catherine|Meizonnet, Nicolas|Ménard, Emmanuelle|Lorho, Marie-France|Evrard, José"/>` (Nicolas Dupont-Aignan, de Debout la France, n'est pas compté ; Joachim Son-Forget et Guillaume Peltier non plus, car ils n'ont rejoint Reconquête qu'en janvier 2022.)
+- Extrême droite (sans groupe) : `within <speech speaker_name="Le Pen, Marine|Aliot, Louis|Chenu, Sébastien|Bilde, Bruno|Collard, Gilbert|Pajot, Ludovic|Pujol, Catherine|Meizonnet, Nicolas|Ménard, Emmanuelle|Lorho, Marie-France|Evrard, José"/>` (Nicolas Dupont-Aignan, de Debout la France, n’est pas compté ; Joachim Son-Forget et Guillaume Peltier non plus, car ils n’ont rejoint le parti Reconquête qu’en janvier 2022.)
 
 Plus d’informations sur les groupes parlementaires sous la XVe législature [ici](https://www2.assemblee-nationale.fr/instances/resume/OMC_PO717460?force).
 
@@ -44,19 +44,21 @@ Plus d’informations sur les groupes parlementaires sous la XVe législature [i
 
 `[lemma="impôt"]`
 
-`[word="CSG"]`
+`[word="CSG"] | [lemma="contribution"] [lc="sociales?"] [lc="généralisées?"] [word!="\("]`
 
-`[word="ISF"]`
+`[word="ISF"] | [lemma="impôt"] [word="de"] [lemma="solidarité"] [word="sur"] [word="la"] [lemma="fortune"] [word!="\("]`
 
-`[word="IFI"]`
+`[word="IFI"] | [lemma="impôt"] [word="sur"] [word="la"] [lemma="fortune"] [lc="immobilière"] [word!="\("]`
 
 `[lemma="taxe"] [word="d'"] [word="habitation"]`
 
-`[lemma="taxe"] [word="carbone"]`
+`[lemma="taxe"] [word="carbone"] | [lemma="contribution"] [lc="climat-énergie"] | [lemma="contribution"] [lc="climat"] [lc="énergie"]`
 
-→ Traduction en langage naturel : Un mot dont le lemme est *impôt*, *taxe*, *fiscalité* ou *fiscal*, sous toutes ses formes : *impôt(s)*, *taxe(s)*, *fiscalité(s)*, *fiscal*, *fiscale(s)*, *fiscaux*.
+→ Traduction en langage naturel : Un mot dont le lemme est *impôt*, *taxe*, *fiscalité* ou *fiscal*, sous toutes ses formes, au singulier ou au pluriel : *impôt(s)*, *taxe(s)*, *fiscalité(s)*, *fiscal*, *fiscale(s)*, *fiscaux*.
 
 Exemples : « les impôts », « une taxe », « la justice fiscale », « les paradis fiscaux ».&nbsp;
+
+Pour la CSG, l’ISF, l’IFI et la taxe carbone : le sigle ou la forme développée (« contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière », « contribution climat-énergie »). Pour les trois sigles, une forme développée suivie d’une parenthèse n’est pas comptée : la parenthèse contient le sigle, déjà compté.
 
 ### Résultats
 
@@ -65,7 +67,7 @@ Exemples : « les impôts », « une taxe », « la justice fiscale », « les p
 **Évaluation des requêtes**
 
 - **Précision** : très bonne. Ces mots et sigles n'ont pas d'autre sens dans le corpus, et la lemmatisation est fiable.
-- **Rappel (silences)** : les sigles manquent les formes développées (« impôt de solidarité sur la fortune » : +19 % pour l'ISF ; « impôt sur la fortune immobilière » : +34 % pour l'IFI ; « contribution climat-énergie » : +21 % pour la taxe carbone).
+- **Rappel (silences)** : un sigle seul manque sa forme développée. Les requêtes cherchent donc aussi « contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière » et « contribution climat-énergie », ce qui ajoute 7 % d’occurrences à la CSG, 19 % à l’ISF, 34 % à l’IFI et 15 % à la taxe carbone. « L’impôt de solidarité sur la fortune (ISF) » n’est compté qu’une fois : ces doublons, presque tous en 2021-2022, auraient gonflé ces années.
 - **Biais** : le vocabulaire fiscal se concentre à l'automne (session budgétaire), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.
 
 **Sur le fond.** Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe GAFA). L'ISF, pourtant supprimé, reste plus cité que l'IFI.
@@ -78,7 +80,7 @@ Exemples : « les impôts », « une taxe », « la justice fiscale », « les p
 
 → Traduction en langage naturel : un nom, un nom propre ou un adjectif qui est le complément d'objet (« taxer **les riches** ») ou le sujet d'un verbe au passif (« **les retraités** sont ponctionnés ») de *taxer*, *surtaxer*, *ponctionner*, *matraquer* ou *fiscaliser*.
 
-La liste des verbes est fixée à l'avance, mais pas celle des groupes. Grâce à l'analyse syntaxique du corpus (annotation en dépendances universelles), la requête récupère tous les compléments de ces verbes ; c'est le tri de leurs lemmes qui fait apparaître les groupes sociaux. *Taxer* et *fiscaliser* sont neutres ; *surtaxer*, *ponctionner* et *matraquer* portent un jugement (en orange sur la figure).
+La liste des verbes est fixée à l’avance (*taxer*, *surtaxer*, *ponctionner*, *matraquer*, *fiscaliser*), mais pas celle des groupes. Grâce à l’analyse syntaxique du corpus (annotation en dépendances universelles), la requête récupère tous les compléments de ces verbes ; c’est le tri de leurs lemmes qui fait apparaître les groupes sociaux. Quant aux verbes choisis, *taxer* et *fiscaliser* sont neutres, tandis que *surtaxer*, *ponctionner* et *matraquer* portent un jugement (en orange sur la figure).
 
 ![][image2]
 
@@ -102,7 +104,7 @@ La liste des verbes est fixée à l'avance, mais pas celle des groupes. Grâce �
 
 → Traduction en langage naturel :
 
-1. Le nom *cadeau* (*cadeau*, *cadeaux*),  
+1. Le nom *cadeau* au singulier ou au pluriel (*cadeau*, *cadeaux*),  
 2. suivi (éventuellement) de : l'adjectif *fiscal*,  
 3. suivi de : *aux* ou *pour*,  
 4. suivi (éventuellement) de : un déterminant (*les*, *nos*…),  
@@ -117,7 +119,7 @@ Exemples : « des cadeaux fiscaux aux plus riches », « un cadeau aux entrepris
 
 → Traduction en langage naturel :
 
-1. Le nom *cadeau* (*cadeau*, *cadeaux*),  
+1. Le nom *cadeau* au singulier ou au pluriel (*cadeau*, *cadeaux*),  
 2. suivi de : zéro à cinq mots quelconques,  
 3. suivi de : *aux* ou *pour*,  
 4. suivi (éventuellement) de : un déterminant (*les*, *nos*…),  
@@ -135,7 +137,7 @@ Suppression de l'ISF : `[lemma="suppression|supprimer"] []{0,2} [word="ISF"]`
 
 → Traduction en langage naturel :
 
-1. Le nom *suppression* ou le verbe *supprimer* (toutes ses formes),  
+1. Le nom *suppression* (au singulier ou au pluriel) ou le verbe *supprimer* (toutes ses formes),  
 2. suivi de : zéro à deux mots quelconques,  
 3. suivi de : le sigle *ISF*.
 
@@ -151,9 +153,9 @@ Exemples : « la suppression de l'ISF », « vous avez supprimé l'ISF ».
 
 L'une des trois formes suivantes, au choix :
 
-- *flat tax*,  
+- *flat tax* (au singulier ou au pluriel),  
 - ou le sigle *PFU*,  
-- ou *prélèvement forfaitaire unique*.
+- ou *prélèvement forfaitaire unique* (au singulier ou au pluriel).
 
 CICE (crédit d'impôt pour la compétitivité et l'emploi) : `[word="CICE"]`
 
@@ -165,7 +167,7 @@ CICE (crédit d'impôt pour la compétitivité et l'emploi) : `[word="CICE"]`
 
 → Traduction en langage naturel :
 
-1. Le nom *bouclier*,  
+1. Le nom *bouclier*, au singulier ou au pluriel,  
 2. suivi de : l'adjectif *fiscal* (« bouclier fiscal », « boucliers fiscaux »).
 
 ![][image7]
@@ -192,7 +194,7 @@ CICE (crédit d'impôt pour la compétitivité et l'emploi) : `[word="CICE"]`
 
 → Traduction en langage naturel :
 
-Le nom *ruissellement*,
+Le nom *ruissellement*, au singulier ou au pluriel,
 
 dans une phrase qui ne contient aucun de ces mots : *eau*, *pluvial*, *inondation*, *érosion*, *sol*, *crue*, *boue*, *GEMAPI* (gestion des milieux aquatiques et prévention des inondations), *imperméabilisation*, *torrentiel*. → On écarte le sens hydrologique pour ne garder que le sens économique de la « théorie du ruissellement ».
 
@@ -224,7 +226,7 @@ Exemple : « les cadeaux aux premiers de cordée ».
 - **Groupes sociaux** : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce bruit n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.
 - **Marqueurs** : le filtre écarte 55 « ruissellement » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « Premiers de cordée » est sans bruit, mais manque ses variantes (« derniers de cordée »).
 
-**Sur le fond.** La gauche parle huit fois plus des riches que la majorité et la droite, et emploie presque seule les slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.
+**Sur le fond.** La gauche parle huit fois plus des riches que la majorité et la droite, et est presque la seule à employer des slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.
 
 ## 5\. Évasion fiscale : qui est désigné comme fraudeur et comment sont qualifiées les niches fiscales ?
 
@@ -248,7 +250,7 @@ Exemple : « les cadeaux aux premiers de cordée ».
 
 → Traduction en langage naturel :
 
-1. Le nom *évasion*, *fraude*, *optimisation* ou *évitement*,  
+1. Le nom *évasion*, *fraude*, *optimisation* ou *évitement*, au singulier ou au pluriel,  
 2. suivi de : l'adjectif *fiscal*, puis de *des*, *du*, *de* ou *par*,  
 3. suivi (éventuellement) de : un déterminant (*les*, *ces*…),  
 4. suivi (éventuellement) de : le mot *plus*,  
@@ -262,7 +264,7 @@ Exemples : « l'évasion fiscale des multinationales », « l'optimisation fisca
 
 `([lemma="multinationale|gafa|gafam|GAFA|GAFAM|géant|banque|pétrolier|profiteur"] | [lemma="grand|gros"] [lemma="entreprise|groupe|société|compagnie|firme"]) within (<s/> containing ([lemma="évasion|fraude|optimisation|évitement"] [lemma="fiscal"] | [lemma="paradis"] [lemma="fiscal"]))`
 
-→ Traduction en langage naturel : Un mot qui désigne les grandes entreprises : *multinationale*, *GAFA(M)*, *géant*, *banque*, *pétrolier* ou *profiteur*, ou bien *grand* ou *gros* suivi de *entreprise*, *groupe*, *société*, *compagnie* ou *firme*. Ce mot doit se trouver dans une phrase qui contient *évasion*, *fraude*, *optimisation* ou *évitement* suivi de *fiscal*, ou bien *paradis fiscal*.
+→ Traduction en langage naturel : Un mot qui désigne les grandes entreprises, au singulier ou au pluriel : *multinationale*, *GAFA(M)*, *géant*, *banque*, *pétrolier* ou *profiteur*, ou bien *grand* ou *gros* suivi de *entreprise*, *groupe*, *société*, *compagnie* ou *firme*. Ce mot doit se trouver dans une phrase qui contient *évasion*, *fraude*, *optimisation* ou *évitement* suivi de *fiscal*, ou bien *paradis fiscal*.
 
 ![][image13]
 
@@ -272,7 +274,7 @@ Exemples : « l'évasion fiscale des multinationales », « l'optimisation fisca
 
 → Traduction en langage naturel :
 
-1. Le nom *niche*,  
+1. Le nom *niche*, au singulier ou au pluriel,  
 2. suivi de l'adjectif *fiscal*,  
 3. suivi (éventuellement) de *et social* (« niches fiscales et sociales »),  
 4. suivi d’un adjectif autre que *fiscal* ou *social*, venant qualifier ces niches.

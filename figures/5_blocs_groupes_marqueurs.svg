@@ -124,7 +124,7 @@ L 389.16 90.871472
 z
 " clip-path="url(#p59f31e0de4)" style="fill: #b1d2f7"/>
    </g>
-   <g id="info-12" class="info marque" data-info="Modestes, classes populaires · Gauche&#10;15,0 mentions pour 1 000 mots fiscaux du bloc&#10;1,6 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 363 mentions">
+   <g id="info-12" class="info marque" data-info="Revenus modestes, classes populaires · Gauche&#10;15,0 mentions pour 1 000 mots fiscaux du bloc&#10;1,6 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 363 mentions">
     <path d="M 177.48 92.311472 
 L 246.6 92.311472 
 L 246.6 107.805872 
@@ -132,7 +132,7 @@ L 177.48 107.805872
 z
 " clip-path="url(#p59f31e0de4)" style="fill: #f5abab"/>
    </g>
-   <g id="info-13" class="info marque" data-info="Modestes, classes populaires · Majorité&#10;6,1 mentions pour 1 000 mots fiscaux du bloc&#10;1,5 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 136 mentions">
+   <g id="info-13" class="info marque" data-info="Revenus modestes, classes populaires · Majorité&#10;6,1 mentions pour 1 000 mots fiscaux du bloc&#10;1,5 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 136 mentions">
     <path d="M 248.04 92.311472 
 L 317.16 92.311472 
 L 317.16 107.805872 
@@ -140,7 +140,7 @@ L 248.04 107.805872
 z
 " clip-path="url(#p59f31e0de4)" style="fill: #bdd8f7"/>
    </g>
-   <g id="info-14" class="info marque" data-info="Modestes, classes populaires · Droite&#10;6,7 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 143 mentions">
+   <g id="info-14" class="info marque" data-info="Revenus modestes, classes populaires · Droite&#10;6,7 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois moins que toute l’Assemblée (9,1)&#10;Effectif : 143 mentions">
     <path d="M 318.6 92.311472 
 L 387.72 92.311472 
 L 387.72 107.805872 
@@ -148,7 +148,7 @@ L 318.6 107.805872
 z
 " clip-path="url(#p59f31e0de4)" style="fill: #c9def5"/>
    </g>
-   <g id="info-15" class="info marque" data-info="Modestes, classes populaires · Extrême-droite&#10;12,9 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 19 mentions">
+   <g id="info-15" class="info marque" data-info="Revenus modestes, classes populaires · Extrême-droite&#10;12,9 mentions pour 1 000 mots fiscaux du bloc&#10;1,4 fois plus que toute l’Assemblée (9,1)&#10;Effectif : 19 mentions">
     <path d="M 389.16 92.311472 
 L 458.28 92.311472 
 L 458.28 107.805872 
@@ -458,7 +458,7 @@ z
     <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #0b0b0b" x="423.72" y="84.942631" transform="rotate(-0 423.72 84.942631)">2,0</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="171.1152" y="102.007207" transform="rotate(-0 171.1152 102.007207)">Modestes, classes populaires</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: end; fill: #191919" x="171.1152" y="102.007207" transform="rotate(-0 171.1152 102.007207)">Revenus modestes, classes populaires</text>
    </g>
    <g id="text_17">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', Verdana, sans-serif; text-anchor: middle; fill: #0b0b0b" x="212.04" y="101.877031" transform="rotate(-0 212.04 101.877031)">15,0</text>
