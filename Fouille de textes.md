@@ -224,7 +224,7 @@ Exemple : « les cadeaux aux premiers de cordée ».
 
 - **Blocs** : l'extrême droite, sans groupe parlementaire, est repérée par 11 noms de député·es. Ce sous-corpus est petit (1,05 M de mots, dont 63 % pour Emmanuelle Ménard) : ses chiffres sont fragiles.
 - **Groupes sociaux** : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce bruit n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.
-- **Marqueurs** : le filtre écarte 55 « ruissellement » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « Premiers de cordée » est sans bruit, mais manque ses variantes (« derniers de cordée »).
+- **Marqueurs** : le filtre écarte 55 « ruissellement(s) » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « Premiers de cordée » est sans bruit, mais manque ses variantes (« derniers de cordée »).
 
 **Sur le fond.** La gauche parle huit fois plus des riches que la majorité et la droite, et est presque la seule à employer des slogans contre le gouvernement. La droite et l'extrême droite parlent davantage des retraités et de « matraquage fiscal » ; la majorité, des PME.
 

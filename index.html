@@ -108,8 +108,8 @@
 <p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="corpus-et-methode">Corpus et méthode</h2>
 <h3 id="presentation-du-corpus">Présentation du corpus</h3>
-<p><a target="_blank" rel="noopener" href="https://www.clarin.eu/parlamint"><strong>ParlaMint-FR 5.0</strong></a> (corpus <code>parlamint50_fr</code> sur <span class="terme" tabindex="0" data-info="NoSketchEngine&#10;Version libre du concordancier Sketch Engine ; ici, celle de CLARIN.SI, qui héberge les corpus ParlaMint.">NoSketchEngine</span>). Il contient les débats de l'Assemblée nationale pendant la XV<sup>e</sup> législature, du 27 juin 2017 au 29 juin 2022.</p>
-<p><strong>Taille du corpus</strong> : 55,5 M <span class="terme" tabindex="0" data-info="token&#10;Unité de découpage du texte (un mot, un nombre ou un signe de ponctuation).">tokens</span>. Comme les années et les blocs n'ont pas la même taille, les fréquences sont normalisées en occurrences par million de mots (<span class="terme" tabindex="0" data-info="pmw&#10;Per million words, soit le nombre d’occurrences par million de mots, pour comparer des années ou des blocs de tailles différentes.">pmw</span>). Taille par année :</p>
+<p><a target="_blank" rel="noopener" href="https://www.clarin.eu/parlamint"><strong>ParlaMint-FR 5.0</strong></a> (corpus <code>parlamint50_fr</code> sur NoSketchEngine). Il contient les débats de l'Assemblée nationale pendant la XV<sup>e</sup> législature, du 27 juin 2017 au 29 juin 2022.</p>
+<p><strong>Taille du corpus</strong> : 55,5 M tokens. Comme les années et les blocs n'ont pas la même taille, les fréquences sont normalisées en occurrences par million de mots (<span class="terme" tabindex="0" data-info="pmw&#10;Per million words, soit le nombre d’occurrences par million de mots, pour comparer des années ou des blocs de tailles différentes.">pmw</span>). Taille par année :</p>
 <figure class="graphique">
 <svg class="figure" role="img" aria-label="Taille du corpus par année, en camembert : 2017 (juin-déc.) 5,65 M de tokens, 2018 13,42 M, 2019 11,93 M, 2020 10,93 M, 2021 11,43 M, 2022 (janv.-juin) 2,19 M" style="width: 451px" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 294.411869 211.896746" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <defs>
@@ -206,7 +206,7 @@ z
  </g>
 </svg>
 </figure>
-<p>Toutes nos requêtes ont été effectuées en mode <span class="terme" tabindex="0" data-info="CQL&#10;Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur forme, leur lemme ou leur catégorie grammaticale.">CQL</span> sur le corpus « <span class="terme" tabindex="0" data-info="ParlaMint&#10;Ensemble de corpus de débats parlementaires européens, transcrits, annotés (lemmes, catégories, syntaxe) et accompagnés d’informations sur les orateur·rices (parti, genre…).">ParlaMint</span>-FR 5.0 (French parliament) » de <a target="_blank" rel="noopener" href="https://www.clarin.si/ske/"><strong>NoSketchEngine de CLARIN.SI</strong></a>.</p>
+<p>Toutes nos requêtes ont été effectuées en mode <span class="terme" tabindex="0" data-info="CQL&#10;Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur forme, leur lemme ou leur catégorie grammaticale.">CQL</span> sur le corpus « ParlaMint-FR 5.0 (French parliament) » de <a target="_blank" rel="noopener" href="https://www.clarin.si/ske/"><strong>NoSketchEngine de CLARIN.SI</strong></a>.</p>
 <h3 id="definition-des-blocs-politiques">Définition des blocs politiques</h3>
 <p>L’attribut <code>speaker_party</code> permet de filtrer les groupes parlementaires officiels de l’Assemblée, et l’attribut <code>speaker_name</code> les noms des député·es. Ce dernier sert pour l’extrême droite (Rassemblement national et apparenté·es), dont les député·es n’appartenaient alors à aucun groupe parlementaire.</p>
 <ul>
@@ -758,11 +758,11 @@ z
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : très bonne. Ces mots et sigles n'ont pas d'autre sens dans le corpus, et la <span class="terme" tabindex="0" data-info="lemme, lemmatisation&#10;Forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la lemmatisation l’attribue automatiquement à chaque mot du corpus.">lemmatisation</span> est fiable.</li>
-<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : un sigle seul manque sa forme développée. Les requêtes cherchent donc aussi « contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière » et « contribution climat-énergie », ce qui ajoute 7 % d’occurrences à la <span class="terme" tabindex="0" data-info="CSG&#10;Contribution sociale généralisée, prélèvement sur la plupart des revenus, qui finance la Sécurité sociale ; sa hausse de 1,7 point en 2018 a touché les retraité·es.">CSG</span>, 19 % à l’<span class="terme" tabindex="0" data-info="ISF&#10;Impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par l’IFI en 2018.">ISF</span>, 34 % à l’<span class="terme" tabindex="0" data-info="IFI&#10;Impôt sur la fortune immobilière, qui depuis 2018 ne taxe plus que le patrimoine immobilier.">IFI</span> et 15 % à la <span class="terme" tabindex="0" data-info="taxe carbone&#10;Part des taxes sur l’énergie calculée sur les émissions de CO₂ (« contribution climat-énergie ») ; sa hausse prévue pour 2019 a été abandonnée face aux gilets jaunes.">taxe carbone</span>. « L’impôt de solidarité sur la fortune (ISF) » n’est compté qu’une fois : ces doublons, presque tous en 2021-2022, auraient gonflé ces années.</li>
-<li><strong>Biais</strong> : le vocabulaire fiscal se concentre à l'automne (<span class="terme" tabindex="0" data-info="session budgétaire&#10;Période de l’automne où le Parlement examine le projet de loi de finances, c’est-à-dire le budget de l’année suivante.">session budgétaire</span>), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.</li>
+<li><strong>Précision</strong> : très bonne. Ces mots et sigles n'ont pas d'autre sens dans le corpus, et la lemmatisation est fiable.</li>
+<li><strong>Rappel (silences)</strong> : un sigle seul manque sa forme développée. Les requêtes cherchent donc aussi « contribution sociale généralisée », « impôt de solidarité sur la fortune », « impôt sur la fortune immobilière » et « contribution climat-énergie », ce qui ajoute 7 % d’occurrences à la <span class="terme" tabindex="0" data-info="CSG&#10;Contribution sociale généralisée, prélèvement sur la plupart des revenus, qui finance la Sécurité sociale ; sa hausse de 1,7 point en 2018 a touché les retraité·es.">CSG</span>, 19 % à l’<span class="terme" tabindex="0" data-info="ISF&#10;Impôt de solidarité sur la fortune, sur l’ensemble du patrimoine des ménages les plus aisés ; remplacé par l’IFI en 2018.">ISF</span>, 34 % à l’<span class="terme" tabindex="0" data-info="IFI&#10;Impôt sur la fortune immobilière, qui depuis 2018 ne taxe plus que le patrimoine immobilier.">IFI</span> et 15 % à la taxe carbone. « L’impôt de solidarité sur la fortune (ISF) » n’est compté qu’une fois : ces doublons, presque tous en 2021-2022, auraient gonflé ces années.</li>
+<li><strong>Biais</strong> : le vocabulaire fiscal se concentre à l'automne (session budgétaire), que 2017 couvre presque seule et 2022 pas du tout. La figure ne garde donc que 2018-2021.</li>
 </ul>
-<p><strong>Sur le fond.</strong> Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (<span class="terme" tabindex="0" data-info="gilets jaunes&#10;Mouvement de protestation né en novembre 2018 contre la hausse des taxes sur les carburants.">gilets jaunes</span>, <span class="terme" tabindex="0" data-info="taxe GAFA&#10;Taxe française de 3 % sur le chiffre d’affaires de certains services numériques des très grandes entreprises, votée en 2019.">taxe GAFA</span>). L'ISF, pourtant supprimé, reste plus cité que l'IFI.</p>
+<p><strong>Sur le fond.</strong> Le vocabulaire fiscal baisse de près de moitié entre 2018 et 2021, avec un rebond en 2019 (gilets jaunes, taxe <span class="terme" tabindex="0" data-info="GAFA, GAFAM&#10;Les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).">GAFA</span>). L'ISF, pourtant supprimé, reste plus cité que l'IFI.</p>
 <nav class="navparties"><a href="#corpus">← Corpus et méthode</a><a class="suivante" href="#partie-2">2. Quels groupes sociaux sont taxés ? →</a></nav>
 </section>
 <section class="vue" id="partie-2" data-titre="2. Quels groupes sociaux sont taxés ?">
@@ -1298,9 +1298,9 @@ z
 </figure>
 <p><strong>Évaluation de la requête</strong></p>
 <ul>
-<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span> syntaxique</strong> : très bonne. Sur 50 lignes tirées au hasard, le nom est toujours le complément du verbe. L'analyse syntaxique trouve aussi les passifs et les compléments éloignés (123 occurrences de nos principaux groupes, contre 99 en <span class="terme" tabindex="0" data-info="recherche de surface&#10;Requête sur la suite des mots telle qu’elle apparaît dans le texte, sans l’annotation syntaxique.">recherche de surface</span>).</li>
-<li><strong>Précision pour notre question</strong> : faible. Un complément sur quatre seulement désigne un groupe social (388 sur 1 468). Le reste désigne ce qui est taxé (capital, carburants), des budgets ou des faux sens (« matraquer les manifestants »), d'où un tri manuel des <span class="terme" tabindex="0" data-info="lemme, lemmatisation&#10;Forme de base d’un mot, qui regroupe toutes ses formes (« impôts » → impôt, « taxées » → taxer) ; la lemmatisation l’attribue automatiquement à chaque mot du corpus.">lemmes</span>.</li>
-<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : les pronoms (« les taxer » : 314) et les noms d'action (« la taxation des géants du numérique » : 185, surtout pour les <span class="terme" tabindex="0" data-info="GAFA, GAFAM&#10;Les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).">GAFA</span>). Huit groupes sur douze ont moins de dix occurrences.</li>
+<li><strong>Précision syntaxique</strong> : très bonne. Sur 50 lignes tirées au hasard, le nom est toujours le complément du verbe. L'analyse syntaxique trouve aussi les passifs et les compléments éloignés (123 occurrences de nos principaux groupes, contre 99 en recherche de surface).</li>
+<li><strong>Précision pour notre question</strong> : faible. Un complément sur quatre seulement désigne un groupe social (388 sur 1 468). Le reste désigne ce qui est taxé (capital, carburants), des budgets ou des faux sens (« matraquer les manifestants »), d'où un tri manuel des lemmes.</li>
+<li><strong>Rappel (silences)</strong> : les pronoms (« les taxer » : 314) et les noms d'action (« la taxation des géants du numérique » : 185, surtout pour les <span class="terme" tabindex="0" data-info="GAFA, GAFAM&#10;Les géants du numérique, Google, Apple, Facebook, Amazon (et Microsoft).">GAFA</span>). Huit groupes sur douze ont moins de dix occurrences.</li>
 </ul>
 <details class="echantillon">
 <summary>Échantillon relu (50 lignes tirées au hasard)</summary>
@@ -2870,8 +2870,8 @@ z
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span></strong> : la <span class="terme" tabindex="0" data-info="fenêtre&#10;Nombre de mots quelconques permis entre deux éléments d’une requête ; []{0,5} accepte de zéro à cinq mots.">fenêtre</span> élargie fait passer de 254 à 433 occurrences (+70 %), mais ne couvre qu'un tiers des 1 260 <em>cadeau(x)</em> du corpus : le bénéficiaire est souvent absent ou placé avant.</li>
-<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : bonne. Les cadeaux au sens propre existent (« acheter des cadeaux à Noël pour nos enfants »), mais aucun ne figure dans 40 lignes tirées au hasard. En revanche, 5 de ces lignes sont des dénégations (« nous n'offrons aucun cadeau aux plus riches »), que la requête ne distingue pas des accusations.</li>
+<li><strong>Rappel</strong> : la fenêtre élargie fait passer de 254 à 433 occurrences (+70 %), mais ne couvre qu'un tiers des 1 260 <em>cadeau(x)</em> du corpus : le bénéficiaire est souvent absent ou placé avant.</li>
+<li><strong>Précision</strong> : bonne. Les cadeaux au sens propre existent (« acheter des cadeaux à Noël pour nos enfants »), mais aucun ne figure dans 40 lignes tirées au hasard. En revanche, 5 de ces lignes sont des dénégations (« nous n'offrons aucun cadeau aux plus riches »), que la requête ne distingue pas des accusations.</li>
 <li><strong>Mesures</strong> : les sigles manquent les formes longues (« crédit d'impôt pour la compétitivité et l'emploi » : +18 % pour le CICE).</li>
 </ul>
 <details class="echantillon">
@@ -2883,209 +2883,291 @@ z
 <tr>
 <th>n°</th>
 <th>contexte</th>
-<th>jugement</th>
+<th style="text-align: center;">cadeau fiscal</th>
+<th style="text-align: center;">bénéficiaire identifié</th>
+<th style="text-align: center;">dénégation</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>…ationalisation, telle que vous la proposez, constituerait un <strong>cadeau fait aux actionnaires</strong> de ces sociétés, … ¶ Oui, il fallait…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>2</td>
 <td>…pour notre pays ; vous aurez continué à faire des <strong>cadeaux pérennes aux plus riches</strong> en baissant les impôts, tout en destina…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>3</td>
 <td>…autre chose : nous proposerons d'en finir avec ces <strong>cadeaux mirifiques que vous avez faits aux plus riches</strong> – un des collègues de la majorité disai…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>4</td>
 <td>…l'on retrouve dans ce PLFR. À l'inverse des <strong>cadeaux qu'il a faits aux riches</strong> , ces mesures sont ponctuelles – surtout…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>5</td>
 <td>…au capital et aux entreprises et le fait que les <strong>cadeaux aux plus riches</strong> sont pérennes tandis que les miettes au…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>6</td>
 <td>…5 milliards d'euros chaque année. ¶ C'est un <strong>cadeau fait aux riches</strong> ! ¶ Pouvez-vous seulement imaginer ce…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>7</td>
 <td>…30000 emplois. Ensuite, 10 milliards d'un nouveau <strong>cadeau fiscal aux grosses</strong> entreprises pollueuses, pour un effet m…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>8</td>
 <td>…cadeau. Or ce dont nous parlons était un beau <strong>cadeau pour les collectivités</strong> ; c'était une facilité que, en dehors d…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>9</td>
 <td>…à Paris, il est insupportable de faire toujours des <strong>cadeaux aux mêmes</strong> . Je soutiens donc ces amendements, pour…</td>
-<td>bénéficiaire vague</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>10</td>
 <td>…, les recettes de l'État étant grevées par les <strong>cadeaux que vous faites aux plus riches</strong> , tout cela au nom d'un ruissellement, q…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>11</td>
 <td>…avez également soutenu que vous n'aviez pas fait de <strong>cadeaux aux plus riches</strong> . La suppression de l'ISF fait gagner au…</td>
-<td>dénégation</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
 </tr>
 <tr>
 <td>12</td>
 <td>…crise ? Quand on offre 197 milliards d'euros de <strong>cadeaux fiscaux aux grands groupes et aux grosses</strong> fortunes, cela laisse forcément quelque…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>13</td>
 <td>…millions de personnes sans emploi, que 10 milliards de <strong>cadeaux fiscaux ont été offerts aux plus riches</strong> , que vous avez détruit le code du trava…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>14</td>
 <td>…L'exonération prévue à l'article 7 représente surtout un <strong>cadeau empoisonné pour tout</strong> le monde puisqu' elle équivaut à des re…</td>
-<td>bénéficiaire vague</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>15</td>
 <td>…19 ? ¶ Elle a raison ! ¶ Comment comprendre vos nouveaux <strong>cadeaux aux entreprises</strong> sous la forme d'une baisse du taux de l…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>16</td>
 <td>…ici à 2021, soit très exactement le montant des <strong>cadeaux fiscaux annuels accordés aux plus riches</strong> grâce à la suppression de l'ISF. Cette…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>17</td>
 <td>…et votre gouaille, mais les expressions comme « les <strong>cadeaux aux entreprises</strong> » ont conduit la France à foncer dans l…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>18</td>
 <td>…fait trois minutes d'explications de vote ! ¶ Voilà les <strong>cadeaux que vous faites aux plus grosses</strong> entreprises de ce pays ! Il ne s'agit p…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>19</td>
 <td>…il y a bien une majorité qui … ¶ Fait des <strong>cadeaux aux entreprises</strong> ! ¶ … est en soutien des entrepreneur…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>20</td>
 <td>…aux besoins de tous. Ils ne supportent plus les <strong>cadeaux faits aux plus riches</strong> et cette fiscalité « paillasson » sur l…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>21</td>
 <td>…, sous couvert de simplification, fut en fait un <strong>cadeau fiscal fait aux titulaires</strong> de revenus du capital, très souvent des…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>22</td>
 <td>…la fin de 2017. Loin de « faire un <strong>cadeau aux riches</strong> » – une formule qui claque et qui peut…</td>
-<td>dénégation</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
 </tr>
 <tr>
 <td>23</td>
 <td>…générale est-elle de faire 22 milliards d'euros de <strong>cadeaux supplémentaires aux entreprises</strong> , financés par des sacrifices populaires…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>24</td>
 <td>…ailleurs tenté, vendredi soir, de faire un nouveau <strong>cadeau fiscal aux traders</strong> étrangers qui gagnent un million d'euro…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>25</td>
 <td>…là où il est et d'arrêter de faire des <strong>cadeaux fiscaux aux plus riches</strong> . ¶ Ce sont les raisons pour lesquelle…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>26</td>
 <td>…de CSG sur les pensions, vous ayez fait un <strong>cadeau aux retraités</strong> . Mais ce n'en est pas un non plus…</td>
-<td>dénégation</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
 </tr>
 <tr>
 <td>27</td>
 <td>…une « mission flash » ? On voit bien le <strong>cadeau fait aux entreprises</strong> grâce à une exonération, mais on ne cal…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>28</td>
 <td>…. Mais justement, comme vous poursuivez la politique de <strong>cadeaux aux gros</strong> patrons, vous réduisez les recettes de…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>29</td>
 <td>…regarder les choses globalement et vérifier, quand de tels <strong>cadeaux étaient faits aux actionnaires</strong> , ce qui pouvait se passer dans les fili…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>30</td>
 <td>…comprends pas pourquoi vous refusez de mettre fin à ce <strong>cadeau anormal fait aux spéculateurs</strong> et d'adopter une mesure vertueuse et lu…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>31</td>
 <td>…mais il n'en est rien ! Vous offrez des <strong>cadeaux aux holdings</strong> qui vendent leurs filiales tous les deu…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>32</td>
 <td>…les dépenses publiques baissent, on fait toujours plus de <strong>cadeaux aux grosses</strong> entreprises – 23,5 milliards d'euros de…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>33</td>
 <td>…les citoyennes et de tous les citoyens. ¶ Et les <strong>cadeaux aux plus riches</strong> ! ¶ La parole est à M. le ministre.…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>34</td>
 <td>…de crédits. ¶ Ces dernières n'ont pas amputé les <strong>cadeaux fiscaux aux entreprises</strong> : elles ont limité les possibilités de…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>35</td>
 <td>…'environnement en améliorant leur logement, et aucunement un <strong>cadeau fait aux entreprises</strong> . ¶ En avril dernier, dans son plan de…</td>
-<td>dénégation</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
 </tr>
 <tr>
 <td>36</td>
 <td>…la fiscalité des personnes physiques, le coût annoncé des <strong>cadeaux aux riches</strong> , 4,7 milliards d'euros, semble nettemen…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>37</td>
 <td>…supprimez. ¶ Tout cela s'ajoute au CICE, ce <strong>cadeau mirifique aux entreprises</strong> qui n'est assorti d'aucune contrainte e…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>38</td>
 <td>…rejetés. ¶ Vous avez attribué 9 milliards d'euros de <strong>cadeaux aux plus grandes</strong> fortunes du pays. Comme cela a déjà été…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>39</td>
 <td>…. Ce n'est ni une mesure compensatrice ni un <strong>cadeau fiscal fait aux grandes</strong> entreprises, mais une mesure de simplif…</td>
-<td>dénégation</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
 </tr>
 <tr>
 <td>40</td>
 <td>…un cadeau pour les riches ; … ¶ C'est un <strong>cadeau pour les pauvres</strong> , on le sait bien ! ¶ … c'est bel…</td>
-<td>cadeau fiscal, bénéficiaire identifié</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: center;"></td>
 </tr>
 </tbody>
 </table></div>
@@ -5777,8 +5859,8 @@ z
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
 <li><strong>Blocs</strong> : l'extrême droite, sans groupe parlementaire, est repérée par 11 noms de député·es. Ce sous-corpus est petit (1,05 M de mots, dont 63 % pour Emmanuelle Ménard) : ses chiffres sont fragiles.</li>
-<li><strong>Groupes sociaux</strong> : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce <span class="terme" tabindex="0" data-info="bruit&#10;Résultats trouvés à tort par une requête.">bruit</span> n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.</li>
-<li><strong>Marqueurs</strong> : le filtre écarte 55 « ruissellement » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « <span class="terme" tabindex="0" data-info="premiers de cordée&#10;Image employée par Emmanuel Macron en 2017 pour les personnes qui réussissent et « tirent » les autres ; reprise ironiquement par l’opposition.">Premiers de cordée</span> » est sans bruit, mais manque ses variantes (« derniers de cordée »).</li>
+<li><strong>Groupes sociaux</strong> : un groupe est compté dès qu'il apparaît dans une phrase fiscale, sans garantie que la phrase parle de son imposition. Ce bruit n'est pas mesuré ; on compare donc les blocs entre eux plutôt que les valeurs.</li>
+<li><strong>Marqueurs</strong> : le filtre écarte 55 « ruissellement(s) » hydrologiques sur 264, et 20 des 25 lignes restantes tirées au hasard visent bien la théorie économique. « Premiers de cordée » est sans bruit, mais manque ses variantes (« derniers de cordée »).</li>
 </ul>
 <details class="echantillon">
 <summary>Échantillon relu (25 lignes tirées au hasard)</summary>
@@ -5929,15 +6011,15 @@ z
 <h3 id="requetes-cql_2">Requêtes CQL</h3>
 <h4 id="la-fraude-et-levasion-fiscales">La fraude et l’évasion fiscales</h4>
 <ul>
-<li><span class="terme" tabindex="0" data-info="niche fiscale&#10;Avantage fiscal (réduction, crédit d’impôt, exonération) qui déroge à la règle commune, pour encourager une activité ou aider un public.">niches fiscales</span> : <code>[lemma="niche"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22niche%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="évasion fiscale&#10;Fait de soustraire des revenus ou des bénéfices à l’impôt d’un pays, en les déplaçant à l’étranger ; recouvre selon les cas la fraude et l’optimisation.">évasion fiscale</span> : <code>[lemma="évasion"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="fraude fiscale&#10;Fait d’enfreindre la loi pour payer moins d’impôts, par exemple en dissimulant des revenus.">fraude fiscale</span> : <code>[lemma="fraude"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="optimisation fiscale&#10;Réduction de l’impôt par des moyens légaux, souvent par des montages entre pays.">optimisation fiscale</span> : <code>[lemma="optimisation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22optimisation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="paradis fiscal&#10;Pays ou territoire à fiscalité très faible et peu transparent, vers lequel on transfère des revenus ou des bénéfices.">paradis fiscaux</span> : <code>[lemma="paradis"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22paradis%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="dumping fiscal, concurrence fiscale&#10;Baisse des impôts par un État pour attirer entreprises et capitaux aux dépens des autres.">dumping</span> / concurrence fiscale : <code>[lemma="dumping|concurrence"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22dumping%7Cconcurrence%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>niches fiscales : <code>[lemma="niche"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22niche%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>évasion fiscale : <code>[lemma="évasion"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>fraude fiscale : <code>[lemma="fraude"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>optimisation fiscale : <code>[lemma="optimisation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22optimisation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>paradis fiscaux : <code>[lemma="paradis"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22paradis%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>dumping / concurrence fiscale : <code>[lemma="dumping|concurrence"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22dumping%7Cconcurrence%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
 <li>exil / exilés fiscaux : <code>[lemma="exil|exilé|expatriation"] [lemma="fiscal"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22exil%7Cexil%C3%A9%7Cexpatriation%22%5D%20%5Blemma%3D%22fiscal%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="verrou de Bercy&#10;Monopole du ministère de l’Économie et des Finances (« Bercy ») pour décider des poursuites pénales pour fraude fiscale ; assoupli en 2018.">verrou de Bercy</span> : <code>[lemma="verrou"] [word="de"] [word="Bercy"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22verrou%22%5D%20%5Bword%3D%22de%22%5D%20%5Bword%3D%22Bercy%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
-<li><span class="terme" tabindex="0" data-info="fraude sociale&#10;Fraude aux prestations sociales (allocations, aides) ou aux cotisations sociales, notamment par le travail dissimulé.">fraude sociale</span> : <code>[lemma="fraude"] [lemma="social"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22social%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></li>
+<li>verrou de Bercy : <code>[lemma="verrou"] [word="de"] [word="Bercy"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22verrou%22%5D%20%5Bword%3D%22de%22%5D%20%5Bword%3D%22Bercy%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a>  </li>
+<li>fraude sociale : <code>[lemma="fraude"] [lemma="social"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22fraude%22%5D%20%5Blemma%3D%22social%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></li>
 </ul>
 <h4 id="les-fraudeurs">Les fraudeurs</h4>
 <p class="requete"><code>[lemma="évasion|fraude|optimisation|évitement"] [lemma="fiscal"] [word="des|du|de|par"] [pos="DET"]? [lemma="plus"]? [pos="NOUN|PROPN|ADJ"]</code> <a target="_blank" rel="noopener" class="noske" href="https://www.clarin.si/ske/#concordance?corpname=parlamint50_fr&amp;tab=advanced&amp;queryselector=cql&amp;cql=%5Blemma%3D%22%C3%A9vasion%7Cfraude%7Coptimisation%7C%C3%A9vitement%22%5D%20%5Blemma%3D%22fiscal%22%5D%20%5Bword%3D%22des%7Cdu%7Cde%7Cpar%22%5D%20%5Bpos%3D%22DET%22%5D%3F%20%5Blemma%3D%22plus%22%5D%3F%20%5Bpos%3D%22NOUN%7CPROPN%7CADJ%22%5D&amp;showresults=1">Voir dans NoSketchEngine</a></p>
@@ -8305,8 +8387,8 @@ L -1 339.108843
 </figure>
 <p><strong>Évaluation des requêtes</strong></p>
 <ul>
-<li><strong><span class="terme" tabindex="0" data-info="précision&#10;Part des résultats d’une requête qui correspondent bien à ce que l’on cherche ; plus elle est haute, moins il y a de bruit.">Précision</span></strong> : très bonne pour les expressions figées (« évasion fiscale », « paradis fiscaux », « niches fiscales »).</li>
-<li><strong><span class="terme" tabindex="0" data-info="rappel&#10;Part de ce que l’on cherche dans le corpus que la requête retrouve ; plus il est haut, moins il y a de silences.">Rappel</span> (<span class="terme" tabindex="0" data-info="silence&#10;Occurrence pertinente que la requête ne trouve pas.">silences</span>)</strong> : la coordination (« la fraude et l'évasion fiscales ») fait perdre environ 290 occurrences, et la requête sur la fraude sociale (138) oublie « la fraude aux prestations » (103). En ajoutant ces variantes (avec « la fraude à la TVA » côté fiscal), le rapport fraude fiscale / fraude sociale est à peu près divisé par deux, sans changer l'ordre des blocs.</li>
+<li><strong>Précision</strong> : très bonne pour les expressions figées (« évasion fiscale », « paradis fiscaux », « niches fiscales »).</li>
+<li><strong>Rappel (silences)</strong> : la coordination (« la fraude et l'évasion fiscales ») fait perdre environ 290 occurrences, et la requête sur la fraude sociale (138) oublie « la fraude aux prestations » (103). En ajoutant ces variantes (avec « la fraude à la TVA » côté fiscal), le rapport fraude fiscale / fraude sociale est à peu près divisé par deux, sans changer l'ordre des blocs.</li>
 <li><strong>Auteurs et niches</strong> : la requête sur les auteurs a un rappel très faible (75 lignes pour plus de 2 500 mentions), et deux tiers seulement désignent un auteur. Un tiers des adjectifs des niches ne portent pas de jugement (« existantes »).</li>
 </ul>
 <p><strong>Sur le fond.</strong> L'évasion fiscale et les paradis fiscaux sont des thèmes de gauche, et les fraudeurs désignés sont les grandes entreprises. L'extrême droite est le seul bloc à parler davantage de fraude sociale que de fraude fiscale.</p>
@@ -8315,7 +8397,7 @@ L -1 339.108843
 <section class="vue" id="glossaire" data-titre="Glossaire">
 <p class="retour"><a href="#">← Toutes les parties</a></p>
 <h2 id="glossaire-liste">Glossaire</h2>
-<p>Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, ils sont soulignés en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur définition.</p>
+<p>Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, les sigles sont soulignés en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur définition.</p>
 <h3>Corpus et outils</h3>
 <dl class="glossaire">
 <dt>CQL</dt><dd>Corpus Query Language, langage de requêtes qui cherche des suites de mots dans un corpus annoté, selon leur forme, leur lemme ou leur catégorie grammaticale.</dd>

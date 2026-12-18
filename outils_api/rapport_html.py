@@ -10,9 +10,9 @@ Figures : à chaque exécution, les scripts graphe_*.py les régénèrent en SVG
 source, voir style_figures.py), insérées telles quelles dans la page à la place des PNG du .md.
 Au survol, une infobulle donne ce que la figure n'affiche pas (écart exact à l'Assemblée, effectifs, détail
 neutre / polémique, valeurs de l'année).
-Glossaire (GLOSSAIRE) : dans chaque partie, la première occurrence de chaque terme technique est soulignée en
-pointillé ; au survol, au toucher ou au clavier, la même infobulle donne sa définition. Les définitions sont
-aussi réunies dans une vue « Glossaire », utile sur téléphone et à l'impression.
+Glossaire (GLOSSAIRE) : dans chaque partie, la première occurrence de chaque sigle (INFOBULLES) est soulignée en
+pointillé ; au survol, au toucher ou au clavier, la même infobulle donne sa définition. Toutes les définitions,
+sigles et autres termes, sont réunies dans une vue « Glossaire », utile sur téléphone et à l'impression.
 Le fichier produit est autonome : on peut l'envoyer tel quel.
 
 Usage (depuis outils_api/) : ../venv/bin/python rapport_html.py ../index.html"""
@@ -59,8 +59,8 @@ LOGO_GITHUB = ('<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentC
                '8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>')
 
 # Glossaire, par groupe : (terme affiché, motif cherché dans le texte de la page, définition).
-# Motifs : expressions régulières sans groupe capturant ; un terme qui en contient un autre (taxe GAFA, GAFA)
-# l'emporte, car il commence plus tôt dans le texte.
+# Motifs : expressions régulières sans groupe capturant ; seuls servent ceux des sigles (INFOBULLES).
+# Un terme qui en contient un autre l'emporte, car il commence plus tôt dans le texte.
 GLOSSAIRE = [
     ('Corpus et outils', [
         ('CQL', r'\bCQL\b',
@@ -119,7 +119,7 @@ GLOSSAIRE = [
         ('taxe carbone', r'\b[Tt]axes? carbone\b',
          'part des taxes sur l’énergie calculée sur les émissions de CO₂ (« contribution climat-énergie ») ; sa '
          'hausse prévue pour 2019 a été abandonnée face aux gilets jaunes.'),
-        ('flat tax, PFU', r'\b(?:[Ff]lat tax|PFU)\b',
+        ('flat tax, PFU', r'\bPFU\b',
          'prélèvement forfaitaire unique, taux unique de 30 % sur les revenus du capital (intérêts, dividendes, '
          'plus-values), en place depuis 2018.'),
         ('CICE', r'\bCICE\b',
@@ -170,11 +170,16 @@ GLOSSAIRE = [
          'pour la critiquer.'),
     ]),
 ]
-INTRO_GLOSSAIRE = ('Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, ils sont soulignés '
-                   'en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur définition.')
+INTRO_GLOSSAIRE = ('Les termes et sigles techniques du rapport, en quelques mots. Dans les parties, les sigles sont '
+                   'soulignés en pointillé à leur première apparition : survolez-les ou touchez-les pour afficher leur '
+                   'définition.')
 RESUME_GLOSSAIRE = 'Les termes et sigles techniques du rapport, en quelques mots.'
 ENTREES = [e for _, groupe in GLOSSAIRE for e in groupe]
-MOTIF_TERMES = re.compile('|'.join(f'(?P<t{i}>{motif})' for i, (_, motif, _) in enumerate(ENTREES)))
+# soulignés dans les parties, avec infobulle : les sigles seulement ; les autres termes sont dans la vue Glossaire
+INFOBULLES = {'CQL', 'pmw', 'CSG', 'ISF', 'IFI', 'flat tax, PFU', 'CICE', 'GAFA, GAFAM', 'PME'}
+assert INFOBULLES <= {t for t, _, _ in ENTREES}, INFOBULLES - {t for t, _, _ in ENTREES}
+MOTIF_TERMES = re.compile('|'.join(f'(?P<t{i}>{motif})' for i, (t, motif, _) in enumerate(ENTREES)
+                                   if t in INFOBULLES))
 # pas de soulignement dans le code, les liens, les titres, les replis, les figures ni les tableaux
 SANS_TERMES = {'a', 'code', 'pre', 'h1', 'h2', 'h3', 'h4', 'summary', 'details', 'figure', 'svg', 'table',
                'style', 'script'}
@@ -312,7 +317,7 @@ def phrase(d):
 
 
 def termes(h):
-    """Souligne, dans le html d'une vue, la première occurrence de chaque terme du glossaire (hors SANS_TERMES).
+    """Souligne, dans le html d'une vue, la première occurrence de chaque sigle du glossaire (hors SANS_TERMES).
     Le terme porte sa définition (data-info, première ligne en titre), que le script de la page affiche."""
     vus, profondeur, out = set(), 0, []
 

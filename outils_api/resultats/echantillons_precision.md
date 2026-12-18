@@ -67,48 +67,48 @@ Tirage aléatoire de l'API (opération `r40`).
 
 Résultat : aucun cadeau au sens propre ; 5 dénégations (11, 22, 26, 35, 39) ; 2 bénéficiaires vagues (9, 14).
 
-| n° | contexte | jugement |
-|---|---|---|
-| 1 | …ationalisation, telle que vous la proposez, constituerait un **cadeau fait aux actionnaires** de ces sociétés, … ¶ Oui, il fallait… | cadeau fiscal, bénéficiaire identifié |
-| 2 | …pour notre pays ; vous aurez continué à faire des **cadeaux pérennes aux plus riches** en baissant les impôts, tout en destina… | cadeau fiscal, bénéficiaire identifié |
-| 3 | …autre chose : nous proposerons d'en finir avec ces **cadeaux mirifiques que vous avez faits aux plus riches** – un des collègues de la majorité disai… | cadeau fiscal, bénéficiaire identifié |
-| 4 | …l'on retrouve dans ce PLFR. À l'inverse des **cadeaux qu'il a faits aux riches** , ces mesures sont ponctuelles – surtout… | cadeau fiscal, bénéficiaire identifié |
-| 5 | …au capital et aux entreprises et le fait que les **cadeaux aux plus riches** sont pérennes tandis que les miettes au… | cadeau fiscal, bénéficiaire identifié |
-| 6 | …5 milliards d'euros chaque année. ¶ C'est un **cadeau fait aux riches** ! ¶ Pouvez-vous seulement imaginer ce… | cadeau fiscal, bénéficiaire identifié |
-| 7 | …30000 emplois. Ensuite, 10 milliards d'un nouveau **cadeau fiscal aux grosses** entreprises pollueuses, pour un effet m… | cadeau fiscal, bénéficiaire identifié |
-| 8 | …cadeau. Or ce dont nous parlons était un beau **cadeau pour les collectivités** ; c'était une facilité que, en dehors d… | cadeau fiscal, bénéficiaire identifié |
-| 9 | …à Paris, il est insupportable de faire toujours des **cadeaux aux mêmes** . Je soutiens donc ces amendements, pour… | bénéficiaire vague |
-| 10 | …, les recettes de l'État étant grevées par les **cadeaux que vous faites aux plus riches** , tout cela au nom d'un ruissellement, q… | cadeau fiscal, bénéficiaire identifié |
-| 11 | …avez également soutenu que vous n'aviez pas fait de **cadeaux aux plus riches** . La suppression de l'ISF fait gagner au… | dénégation |
-| 12 | …crise ? Quand on offre 197 milliards d'euros de **cadeaux fiscaux aux grands groupes et aux grosses** fortunes, cela laisse forcément quelque… | cadeau fiscal, bénéficiaire identifié |
-| 13 | …millions de personnes sans emploi, que 10 milliards de **cadeaux fiscaux ont été offerts aux plus riches** , que vous avez détruit le code du trava… | cadeau fiscal, bénéficiaire identifié |
-| 14 | …L'exonération prévue à l'article 7 représente surtout un **cadeau empoisonné pour tout** le monde puisqu' elle équivaut à des re… | bénéficiaire vague |
-| 15 | …19 ? ¶ Elle a raison ! ¶ Comment comprendre vos nouveaux **cadeaux aux entreprises** sous la forme d'une baisse du taux de l… | cadeau fiscal, bénéficiaire identifié |
-| 16 | …ici à 2021, soit très exactement le montant des **cadeaux fiscaux annuels accordés aux plus riches** grâce à la suppression de l'ISF. Cette… | cadeau fiscal, bénéficiaire identifié |
-| 17 | …et votre gouaille, mais les expressions comme « les **cadeaux aux entreprises** » ont conduit la France à foncer dans l… | cadeau fiscal, bénéficiaire identifié |
-| 18 | …fait trois minutes d'explications de vote ! ¶ Voilà les **cadeaux que vous faites aux plus grosses** entreprises de ce pays ! Il ne s'agit p… | cadeau fiscal, bénéficiaire identifié |
-| 19 | …il y a bien une majorité qui … ¶ Fait des **cadeaux aux entreprises** ! ¶ … est en soutien des entrepreneur… | cadeau fiscal, bénéficiaire identifié |
-| 20 | …aux besoins de tous. Ils ne supportent plus les **cadeaux faits aux plus riches** et cette fiscalité « paillasson » sur l… | cadeau fiscal, bénéficiaire identifié |
-| 21 | …, sous couvert de simplification, fut en fait un **cadeau fiscal fait aux titulaires** de revenus du capital, très souvent des… | cadeau fiscal, bénéficiaire identifié |
-| 22 | …la fin de 2017. Loin de « faire un **cadeau aux riches** » – une formule qui claque et qui peut… | dénégation |
-| 23 | …générale est-elle de faire 22 milliards d'euros de **cadeaux supplémentaires aux entreprises** , financés par des sacrifices populaires… | cadeau fiscal, bénéficiaire identifié |
-| 24 | …ailleurs tenté, vendredi soir, de faire un nouveau **cadeau fiscal aux traders** étrangers qui gagnent un million d'euro… | cadeau fiscal, bénéficiaire identifié |
-| 25 | …là où il est et d'arrêter de faire des **cadeaux fiscaux aux plus riches** . ¶ Ce sont les raisons pour lesquelle… | cadeau fiscal, bénéficiaire identifié |
-| 26 | …de CSG sur les pensions, vous ayez fait un **cadeau aux retraités** . Mais ce n'en est pas un non plus… | dénégation |
-| 27 | …une « mission flash » ? On voit bien le **cadeau fait aux entreprises** grâce à une exonération, mais on ne cal… | cadeau fiscal, bénéficiaire identifié |
-| 28 | …. Mais justement, comme vous poursuivez la politique de **cadeaux aux gros** patrons, vous réduisez les recettes de… | cadeau fiscal, bénéficiaire identifié |
-| 29 | …regarder les choses globalement et vérifier, quand de tels **cadeaux étaient faits aux actionnaires** , ce qui pouvait se passer dans les fili… | cadeau fiscal, bénéficiaire identifié |
-| 30 | …comprends pas pourquoi vous refusez de mettre fin à ce **cadeau anormal fait aux spéculateurs** et d'adopter une mesure vertueuse et lu… | cadeau fiscal, bénéficiaire identifié |
-| 31 | …mais il n'en est rien ! Vous offrez des **cadeaux aux holdings** qui vendent leurs filiales tous les deu… | cadeau fiscal, bénéficiaire identifié |
-| 32 | …les dépenses publiques baissent, on fait toujours plus de **cadeaux aux grosses** entreprises – 23,5 milliards d'euros de… | cadeau fiscal, bénéficiaire identifié |
-| 33 | …les citoyennes et de tous les citoyens. ¶ Et les **cadeaux aux plus riches** ! ¶ La parole est à M. le ministre.… | cadeau fiscal, bénéficiaire identifié |
-| 34 | …de crédits. ¶ Ces dernières n'ont pas amputé les **cadeaux fiscaux aux entreprises** : elles ont limité les possibilités de… | cadeau fiscal, bénéficiaire identifié |
-| 35 | …'environnement en améliorant leur logement, et aucunement un **cadeau fait aux entreprises** . ¶ En avril dernier, dans son plan de… | dénégation |
-| 36 | …la fiscalité des personnes physiques, le coût annoncé des **cadeaux aux riches** , 4,7 milliards d'euros, semble nettemen… | cadeau fiscal, bénéficiaire identifié |
-| 37 | …supprimez. ¶ Tout cela s'ajoute au CICE, ce **cadeau mirifique aux entreprises** qui n'est assorti d'aucune contrainte e… | cadeau fiscal, bénéficiaire identifié |
-| 38 | …rejetés. ¶ Vous avez attribué 9 milliards d'euros de **cadeaux aux plus grandes** fortunes du pays. Comme cela a déjà été… | cadeau fiscal, bénéficiaire identifié |
-| 39 | …. Ce n'est ni une mesure compensatrice ni un **cadeau fiscal fait aux grandes** entreprises, mais une mesure de simplif… | dénégation |
-| 40 | …un cadeau pour les riches ; … ¶ C'est un **cadeau pour les pauvres** , on le sait bien ! ¶ … c'est bel… | cadeau fiscal, bénéficiaire identifié |
+| n° | contexte | cadeau fiscal | bénéficiaire identifié | dénégation |
+|---|---|:---:|:---:|:---:|
+| 1 | …ationalisation, telle que vous la proposez, constituerait un **cadeau fait aux actionnaires** de ces sociétés, … ¶ Oui, il fallait… | ✓ | ✓ | |
+| 2 | …pour notre pays ; vous aurez continué à faire des **cadeaux pérennes aux plus riches** en baissant les impôts, tout en destina… | ✓ | ✓ | |
+| 3 | …autre chose : nous proposerons d'en finir avec ces **cadeaux mirifiques que vous avez faits aux plus riches** – un des collègues de la majorité disai… | ✓ | ✓ | |
+| 4 | …l'on retrouve dans ce PLFR. À l'inverse des **cadeaux qu'il a faits aux riches** , ces mesures sont ponctuelles – surtout… | ✓ | ✓ | |
+| 5 | …au capital et aux entreprises et le fait que les **cadeaux aux plus riches** sont pérennes tandis que les miettes au… | ✓ | ✓ | |
+| 6 | …5 milliards d'euros chaque année. ¶ C'est un **cadeau fait aux riches** ! ¶ Pouvez-vous seulement imaginer ce… | ✓ | ✓ | |
+| 7 | …30000 emplois. Ensuite, 10 milliards d'un nouveau **cadeau fiscal aux grosses** entreprises pollueuses, pour un effet m… | ✓ | ✓ | |
+| 8 | …cadeau. Or ce dont nous parlons était un beau **cadeau pour les collectivités** ; c'était une facilité que, en dehors d… | ✓ | ✓ | |
+| 9 | …à Paris, il est insupportable de faire toujours des **cadeaux aux mêmes** . Je soutiens donc ces amendements, pour… | ✓ | | |
+| 10 | …, les recettes de l'État étant grevées par les **cadeaux que vous faites aux plus riches** , tout cela au nom d'un ruissellement, q… | ✓ | ✓ | |
+| 11 | …avez également soutenu que vous n'aviez pas fait de **cadeaux aux plus riches** . La suppression de l'ISF fait gagner au… | ✓ | ✓ | ✓ |
+| 12 | …crise ? Quand on offre 197 milliards d'euros de **cadeaux fiscaux aux grands groupes et aux grosses** fortunes, cela laisse forcément quelque… | ✓ | ✓ | |
+| 13 | …millions de personnes sans emploi, que 10 milliards de **cadeaux fiscaux ont été offerts aux plus riches** , que vous avez détruit le code du trava… | ✓ | ✓ | |
+| 14 | …L'exonération prévue à l'article 7 représente surtout un **cadeau empoisonné pour tout** le monde puisqu' elle équivaut à des re… | ✓ | | |
+| 15 | …19 ? ¶ Elle a raison ! ¶ Comment comprendre vos nouveaux **cadeaux aux entreprises** sous la forme d'une baisse du taux de l… | ✓ | ✓ | |
+| 16 | …ici à 2021, soit très exactement le montant des **cadeaux fiscaux annuels accordés aux plus riches** grâce à la suppression de l'ISF. Cette… | ✓ | ✓ | |
+| 17 | …et votre gouaille, mais les expressions comme « les **cadeaux aux entreprises** » ont conduit la France à foncer dans l… | ✓ | ✓ | |
+| 18 | …fait trois minutes d'explications de vote ! ¶ Voilà les **cadeaux que vous faites aux plus grosses** entreprises de ce pays ! Il ne s'agit p… | ✓ | ✓ | |
+| 19 | …il y a bien une majorité qui … ¶ Fait des **cadeaux aux entreprises** ! ¶ … est en soutien des entrepreneur… | ✓ | ✓ | |
+| 20 | …aux besoins de tous. Ils ne supportent plus les **cadeaux faits aux plus riches** et cette fiscalité « paillasson » sur l… | ✓ | ✓ | |
+| 21 | …, sous couvert de simplification, fut en fait un **cadeau fiscal fait aux titulaires** de revenus du capital, très souvent des… | ✓ | ✓ | |
+| 22 | …la fin de 2017. Loin de « faire un **cadeau aux riches** » – une formule qui claque et qui peut… | ✓ | ✓ | ✓ |
+| 23 | …générale est-elle de faire 22 milliards d'euros de **cadeaux supplémentaires aux entreprises** , financés par des sacrifices populaires… | ✓ | ✓ | |
+| 24 | …ailleurs tenté, vendredi soir, de faire un nouveau **cadeau fiscal aux traders** étrangers qui gagnent un million d'euro… | ✓ | ✓ | |
+| 25 | …là où il est et d'arrêter de faire des **cadeaux fiscaux aux plus riches** . ¶ Ce sont les raisons pour lesquelle… | ✓ | ✓ | |
+| 26 | …de CSG sur les pensions, vous ayez fait un **cadeau aux retraités** . Mais ce n'en est pas un non plus… | ✓ | ✓ | ✓ |
+| 27 | …une « mission flash » ? On voit bien le **cadeau fait aux entreprises** grâce à une exonération, mais on ne cal… | ✓ | ✓ | |
+| 28 | …. Mais justement, comme vous poursuivez la politique de **cadeaux aux gros** patrons, vous réduisez les recettes de… | ✓ | ✓ | |
+| 29 | …regarder les choses globalement et vérifier, quand de tels **cadeaux étaient faits aux actionnaires** , ce qui pouvait se passer dans les fili… | ✓ | ✓ | |
+| 30 | …comprends pas pourquoi vous refusez de mettre fin à ce **cadeau anormal fait aux spéculateurs** et d'adopter une mesure vertueuse et lu… | ✓ | ✓ | |
+| 31 | …mais il n'en est rien ! Vous offrez des **cadeaux aux holdings** qui vendent leurs filiales tous les deu… | ✓ | ✓ | |
+| 32 | …les dépenses publiques baissent, on fait toujours plus de **cadeaux aux grosses** entreprises – 23,5 milliards d'euros de… | ✓ | ✓ | |
+| 33 | …les citoyennes et de tous les citoyens. ¶ Et les **cadeaux aux plus riches** ! ¶ La parole est à M. le ministre.… | ✓ | ✓ | |
+| 34 | …de crédits. ¶ Ces dernières n'ont pas amputé les **cadeaux fiscaux aux entreprises** : elles ont limité les possibilités de… | ✓ | ✓ | |
+| 35 | …'environnement en améliorant leur logement, et aucunement un **cadeau fait aux entreprises** . ¶ En avril dernier, dans son plan de… | ✓ | ✓ | ✓ |
+| 36 | …la fiscalité des personnes physiques, le coût annoncé des **cadeaux aux riches** , 4,7 milliards d'euros, semble nettemen… | ✓ | ✓ | |
+| 37 | …supprimez. ¶ Tout cela s'ajoute au CICE, ce **cadeau mirifique aux entreprises** qui n'est assorti d'aucune contrainte e… | ✓ | ✓ | |
+| 38 | …rejetés. ¶ Vous avez attribué 9 milliards d'euros de **cadeaux aux plus grandes** fortunes du pays. Comme cela a déjà été… | ✓ | ✓ | |
+| 39 | …. Ce n'est ni une mesure compensatrice ni un **cadeau fiscal fait aux grandes** entreprises, mais une mesure de simplif… | ✓ | ✓ | ✓ |
+| 40 | …un cadeau pour les riches ; … ¶ C'est un **cadeau pour les pauvres** , on le sait bien ! ¶ … c'est bel… | ✓ | ✓ | |
 
 ## Requête 4 : « ruissellement » filtré (25 lignes sur 209)
 
