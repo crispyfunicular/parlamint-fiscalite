@@ -9,57 +9,57 @@ Tirage : `random.seed(7)` puis `random.sample(…, 50)` sur `resultats/r2_classe
 Résultat : le nom est le complément du verbe dans 50 lignes sur 50 ; 4 lignes ne sont pas fiscales (ponction d'un budget : 19, 43, 48, 50) ; 14 lignes désignent une personne ou un groupe.
 
 | n° | verbe | contexte | complément correct | fiscal | catégorie |
-|---|---|---|---|---|---|
-| 1 | taxer | …pour ces avions-là, on taxe le **kérosène** . ¶ Ces avions ne font pas le plein… | oui | oui | Consommation, énergie, pollution |
-| 2 | taxer | …réduit de 5,5 %. Pire : un **œuf** de Pâques est taxé à 20,6 %,… | oui | oui | Consommation, énergie, pollution |
-| 3 | taxer | …autres pays avaient déjà décidé de taxer les **bénéfices** , mais ils ont préféré abandonner face a… | oui | oui | Capital et profits |
-| 4 | taxer | …vous vous donniez deux ans pour taxer les **GAFA** – Google, Apple, Facebook et Amazon… | oui | oui | Groupe social |
-| 5 | taxer | …impôt sur le revenu, en taxant les **profiteurs** de crise. ¶ Il faudrait adopter une a… | oui | oui | Groupe social |
-| 6 | taxer | …? ¶ Si nous nous contentons de taxer le **transport** routier, la clientèle se tournera vers… | oui | oui | Consommation, énergie, pollution |
-| 7 | taxer | …est un revenu et on taxe tous les **revenus** ; mais certains revenus représentent la… | oui | oui | Revenus, travail, logement des ménages |
-| 8 | taxer | …est le premier pays à avoir taxé les **plateformes** numériques ? C'est la France, au… | oui | oui | Groupe social |
-| 9 | taxer | …l'Union européenne pour taxer plus justement les **bénéfices** des multinationales. C'est évidemment l… | oui | oui | Capital et profits |
-| 10 | taxer | …agit de taxer à 30 % tous les **revenus** de l'épargne, du capital et les… | oui | oui | Revenus, travail, logement des ménages |
-| 11 | taxer | …: on ne taxe pas deux fois un **produit** , encore moins lorsqu'on essaie de promo… | oui | oui | Consommation, énergie, pollution |
-| 12 | taxer | …par kilomètre. On peut comprendre que les **véhicules** plus polluants soient taxés par un malu… | oui | oui | Consommation, énergie, pollution |
-| 13 | taxer | …consiste à taxer de moins en moins le **capital** , les bases mobiles parce qu'on a… | oui | oui | Capital et profits |
-| 14 | taxer | …les effets d'une volonté de taxer certains **produits** polluants. Avis défavorable. ¶ Quel e… | oui | oui | Consommation, énergie, pollution |
-| 15 | taxer | …tout. Est-il question de taxer le **dumping** social et environnemental aux frontière… | oui | oui | Capital et profits |
-| 16 | taxer | …du 1ᵉʳ janvier 2019 pour que tout le **chiffre** d'affaires de 2019 soit taxé. ¶ Quant… | oui | oui | Capital et profits |
-| 17 | taxer | …nombreux bancs dans le but de taxer les **énergies** renouvelables de façon homogène. C'est… | oui | oui | Consommation, énergie, pollution |
-| 18 | taxer | …Il faut partager les richesses, taxer les **profiteurs** de crise, rétablir l'ISF – impôt… | oui | oui | Groupe social |
-| 19 | ponctionner | …, les communes vont devoir ponctionner leurs faibles **budgets** pour recruter des contractuels. En outr… | oui | non | Budgets et collectivités publiques |
-| 20 | fiscaliser | …en matière de fiscalisation. En fiscalisant les **aides** sectorielles, on ne crée aucune spécifi… | oui | oui | Revenus, travail, logement des ménages |
-| 21 | taxer | …a pas lieu de taxer aussi fortement des **CDI** qui contribuent positivement à l'assura… | oui | oui | Divers |
-| 22 | taxer | …-vous avec moi pour que nous taxions les **géants** du numérique et les données qui ne le… | oui | oui | Groupe social |
-| 23 | surtaxer | …ne relance pas l'économie en surtaxant les **entreprises** qui parviennent, en pleine crise économ… | oui | oui | Groupe social |
-| 24 | ponctionner | …la loi de finances, a ponctionné les **bailleurs** sociaux – je ne relancerai pas le débat… | oui | oui | Groupe social |
-| 25 | taxer | …votre suggestion car, si on taxe le **commerce** par correspondance, cela ne concernera… | oui | oui | Consommation, énergie, pollution |
-| 26 | taxer | …cette proposition pour taxer au niveau international les **géants** du numérique ? ¶ La parole est à M.… | oui | oui | Groupe social |
-| 27 | taxer | …intention. Si vous aviez voulu taxer le **capital** , je crois que vous seriez favorables au… | oui | oui | Capital et profits |
-| 28 | taxer | …et que la fiscalité doit davantage taxer l' **économie** financière. Louise Michel avait raison… | oui | oui | Divers |
-| 29 | taxer | …réfléchir. Si le président Biden taxe les **entreprises** , c'est parce qu'il a compris… | oui | oui | Groupe social |
-| 30 | ponctionner | …. Elle ne vise pas à ponctionner les **bailleurs** sociaux, ni à supprimer les APL aux… | oui | oui | Groupe social |
-| 31 | taxer | …sur la fortune est qu'il taxe le **capital** alors que l'on ne dispose pas forcément… | oui | oui | Capital et profits |
-| 32 | taxer | …exemple qu'un État taxe à nouveau un **revenu** transfrontalier quand il ne l'a pas été… | oui | oui | Revenus, travail, logement des ménages |
-| 33 | taxer | …ait pas été l'occasion de taxer les **profits** exceptionnels d'Amazon pendant la crise… | oui | oui | Capital et profits |
-| 34 | taxer | …l'avez rappelé – ne taxent pas les **plus-values** résultant de ces cessions. Dans ces con… | oui | oui | Capital et profits |
-| 35 | fiscaliser | …mmuniste et le Rassemblement national veulent fiscaliser les **pourboires** ! ¶ Excellent ! ¶ C'est une drôle d… | oui | oui | Revenus, travail, logement des ménages |
-| 36 | matraquer | …enfants d'Anne Hidalgo ! ¶ Vous matraquez les **territoires** ! ¶ Tout à fait ! ¶ La proposition… | oui | douteux | Divers |
-| 37 | taxer | …GAFA : on ne taxe pas alors les **bidons** de pesticides mais le chiffre d'affaire… | oui | oui | Consommation, énergie, pollution |
-| 38 | taxer | …que pour la vignette. Autrefois, l' **électricité** était taxée afin de financer les énergi… | oui | oui | Consommation, énergie, pollution |
-| 39 | taxer | …adoption de nos amendements visant à taxer les **GAFAM** , qu'il allait continuer à favoriser l'… | oui | oui | Groupe social |
-| 40 | taxer | …parlé d'une taxe carbone pour taxer les **importations** aux frontières de l'Union européenne, t… | oui | oui | Consommation, énergie, pollution |
-| 41 | fiscaliser | …: un prochain gouvernement pourrait souhaiter fiscaliser les **revenus** des ventes de biens d'occasion ou l'… | oui | oui | Revenus, travail, logement des ménages |
-| 42 | taxer | …et républicaine, qui vise à taxer les **géants** du e-commerce. J'avais bien entendu le… | oui | oui | Groupe social |
-| 43 | ponctionner | …avant tout communicationnelles. Pire encore, les **politiques** de développement sont ponctionnées pour… | oui | non | Divers |
-| 44 | ponctionner | …de 2000 euros par mois. ¶ Ponctionner les **retraités** , c'est s'attaquer à des citoyens… | oui | oui | Groupe social |
-| 45 | ponctionner | …Français sont repus et qui ponctionnent lourdement leurs **revenus** jusqu'à en étrangler leur pouvoir d'ach… | oui | oui | Revenus, travail, logement des ménages |
-| 46 | fiscaliser | …641. ¶ Par votre décision de fiscaliser les **contrats** d'assurance vie, vous allez décourager… | oui | oui | Divers |
-| 47 | taxer | …. Peut-être que le moment de taxer ces **groupes** est enfin arrivé ! ¶ Quel est l'avis… | oui | oui | Groupe social |
-| 48 | ponctionner | …» du programme 113, en ponctionnant cette **somme** sur l'action 15 du programme 345.… | oui | non | Budgets et collectivités publiques |
-| 49 | taxer | …très simple, qui consistait à taxer les **immeubles** qui sont fermés au public et à exonérer… | oui | oui | Revenus, travail, logement des ménages |
-| 50 | ponctionner | …des actionnaires viennent ponctionner sur ce budget une **part** de leurs dividendes. ¶ Ce projet de l… | oui | non | Budgets et collectivités publiques |
+|---|---|---|:---:|:---:|---|
+| 1 | taxer | …pour ces avions-là, on taxe le **kérosène** . ¶ Ces avions ne font pas le plein… | ✓ | ✓ | Consommation, énergie, pollution |
+| 2 | taxer | …réduit de 5,5 %. Pire : un **œuf** de Pâques est taxé à 20,6 %,… | ✓ | ✓ | Consommation, énergie, pollution |
+| 3 | taxer | …autres pays avaient déjà décidé de taxer les **bénéfices** , mais ils ont préféré abandonner face a… | ✓ | ✓ | Capital et profits |
+| 4 | taxer | …vous vous donniez deux ans pour taxer les **GAFA** – Google, Apple, Facebook et Amazon… | ✓ | ✓ | Groupe social |
+| 5 | taxer | …impôt sur le revenu, en taxant les **profiteurs** de crise. ¶ Il faudrait adopter une a… | ✓ | ✓ | Groupe social |
+| 6 | taxer | …? ¶ Si nous nous contentons de taxer le **transport** routier, la clientèle se tournera vers… | ✓ | ✓ | Consommation, énergie, pollution |
+| 7 | taxer | …est un revenu et on taxe tous les **revenus** ; mais certains revenus représentent la… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 8 | taxer | …est le premier pays à avoir taxé les **plateformes** numériques ? C'est la France, au… | ✓ | ✓ | Groupe social |
+| 9 | taxer | …l'Union européenne pour taxer plus justement les **bénéfices** des multinationales. C'est évidemment l… | ✓ | ✓ | Capital et profits |
+| 10 | taxer | …agit de taxer à 30 % tous les **revenus** de l'épargne, du capital et les… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 11 | taxer | …: on ne taxe pas deux fois un **produit** , encore moins lorsqu'on essaie de promo… | ✓ | ✓ | Consommation, énergie, pollution |
+| 12 | taxer | …par kilomètre. On peut comprendre que les **véhicules** plus polluants soient taxés par un malu… | ✓ | ✓ | Consommation, énergie, pollution |
+| 13 | taxer | …consiste à taxer de moins en moins le **capital** , les bases mobiles parce qu'on a… | ✓ | ✓ | Capital et profits |
+| 14 | taxer | …les effets d'une volonté de taxer certains **produits** polluants. Avis défavorable. ¶ Quel e… | ✓ | ✓ | Consommation, énergie, pollution |
+| 15 | taxer | …tout. Est-il question de taxer le **dumping** social et environnemental aux frontière… | ✓ | ✓ | Capital et profits |
+| 16 | taxer | …du 1ᵉʳ janvier 2019 pour que tout le **chiffre** d'affaires de 2019 soit taxé. ¶ Quant… | ✓ | ✓ | Capital et profits |
+| 17 | taxer | …nombreux bancs dans le but de taxer les **énergies** renouvelables de façon homogène. C'est… | ✓ | ✓ | Consommation, énergie, pollution |
+| 18 | taxer | …Il faut partager les richesses, taxer les **profiteurs** de crise, rétablir l'ISF – impôt… | ✓ | ✓ | Groupe social |
+| 19 | ponctionner | …, les communes vont devoir ponctionner leurs faibles **budgets** pour recruter des contractuels. En outr… | ✓ | | Budgets et collectivités publiques |
+| 20 | fiscaliser | …en matière de fiscalisation. En fiscalisant les **aides** sectorielles, on ne crée aucune spécifi… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 21 | taxer | …a pas lieu de taxer aussi fortement des **CDI** qui contribuent positivement à l'assura… | ✓ | ✓ | Divers |
+| 22 | taxer | …-vous avec moi pour que nous taxions les **géants** du numérique et les données qui ne le… | ✓ | ✓ | Groupe social |
+| 23 | surtaxer | …ne relance pas l'économie en surtaxant les **entreprises** qui parviennent, en pleine crise économ… | ✓ | ✓ | Groupe social |
+| 24 | ponctionner | …la loi de finances, a ponctionné les **bailleurs** sociaux – je ne relancerai pas le débat… | ✓ | ✓ | Groupe social |
+| 25 | taxer | …votre suggestion car, si on taxe le **commerce** par correspondance, cela ne concernera… | ✓ | ✓ | Consommation, énergie, pollution |
+| 26 | taxer | …cette proposition pour taxer au niveau international les **géants** du numérique ? ¶ La parole est à M.… | ✓ | ✓ | Groupe social |
+| 27 | taxer | …intention. Si vous aviez voulu taxer le **capital** , je crois que vous seriez favorables au… | ✓ | ✓ | Capital et profits |
+| 28 | taxer | …et que la fiscalité doit davantage taxer l' **économie** financière. Louise Michel avait raison… | ✓ | ✓ | Divers |
+| 29 | taxer | …réfléchir. Si le président Biden taxe les **entreprises** , c'est parce qu'il a compris… | ✓ | ✓ | Groupe social |
+| 30 | ponctionner | …. Elle ne vise pas à ponctionner les **bailleurs** sociaux, ni à supprimer les APL aux… | ✓ | ✓ | Groupe social |
+| 31 | taxer | …sur la fortune est qu'il taxe le **capital** alors que l'on ne dispose pas forcément… | ✓ | ✓ | Capital et profits |
+| 32 | taxer | …exemple qu'un État taxe à nouveau un **revenu** transfrontalier quand il ne l'a pas été… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 33 | taxer | …ait pas été l'occasion de taxer les **profits** exceptionnels d'Amazon pendant la crise… | ✓ | ✓ | Capital et profits |
+| 34 | taxer | …l'avez rappelé – ne taxent pas les **plus-values** résultant de ces cessions. Dans ces con… | ✓ | ✓ | Capital et profits |
+| 35 | fiscaliser | …mmuniste et le Rassemblement national veulent fiscaliser les **pourboires** ! ¶ Excellent ! ¶ C'est une drôle d… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 36 | matraquer | …enfants d'Anne Hidalgo ! ¶ Vous matraquez les **territoires** ! ¶ Tout à fait ! ¶ La proposition… | ✓ | douteux | Divers |
+| 37 | taxer | …GAFA : on ne taxe pas alors les **bidons** de pesticides mais le chiffre d'affaire… | ✓ | ✓ | Consommation, énergie, pollution |
+| 38 | taxer | …que pour la vignette. Autrefois, l' **électricité** était taxée afin de financer les énergi… | ✓ | ✓ | Consommation, énergie, pollution |
+| 39 | taxer | …adoption de nos amendements visant à taxer les **GAFAM** , qu'il allait continuer à favoriser l'… | ✓ | ✓ | Groupe social |
+| 40 | taxer | …parlé d'une taxe carbone pour taxer les **importations** aux frontières de l'Union européenne, t… | ✓ | ✓ | Consommation, énergie, pollution |
+| 41 | fiscaliser | …: un prochain gouvernement pourrait souhaiter fiscaliser les **revenus** des ventes de biens d'occasion ou l'… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 42 | taxer | …et républicaine, qui vise à taxer les **géants** du e-commerce. J'avais bien entendu le… | ✓ | ✓ | Groupe social |
+| 43 | ponctionner | …avant tout communicationnelles. Pire encore, les **politiques** de développement sont ponctionnées pour… | ✓ | | Divers |
+| 44 | ponctionner | …de 2000 euros par mois. ¶ Ponctionner les **retraités** , c'est s'attaquer à des citoyens… | ✓ | ✓ | Groupe social |
+| 45 | ponctionner | …Français sont repus et qui ponctionnent lourdement leurs **revenus** jusqu'à en étrangler leur pouvoir d'ach… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 46 | fiscaliser | …641. ¶ Par votre décision de fiscaliser les **contrats** d'assurance vie, vous allez décourager… | ✓ | ✓ | Divers |
+| 47 | taxer | …. Peut-être que le moment de taxer ces **groupes** est enfin arrivé ! ¶ Quel est l'avis… | ✓ | ✓ | Groupe social |
+| 48 | ponctionner | …» du programme 113, en ponctionnant cette **somme** sur l'action 15 du programme 345.… | ✓ | | Budgets et collectivités publiques |
+| 49 | taxer | …très simple, qui consistait à taxer les **immeubles** qui sont fermés au public et à exonérer… | ✓ | ✓ | Revenus, travail, logement des ménages |
+| 50 | ponctionner | …des actionnaires viennent ponctionner sur ce budget une **part** de leurs dividendes. ¶ Ce projet de l… | ✓ | | Budgets et collectivités publiques |
 
 ## Requête 3 : cadeaux, fenêtre élargie (40 lignes sur 433)
 

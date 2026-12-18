@@ -96,17 +96,9 @@ Fréquence, dans chaque bloc, d'expressions comme « évasion fiscale », « par
 ## Contenu du dépôt
 
 - `index.html` : la page publiée, en un seul fichier (figures comprises).
-- `Fouille de textes.md` : le rapport source, dont la page est tirée.
-- `outils_api/rapport_html.py` : génère `index.html` à partir du rapport source.
+- `outils_api/rapport_html.py` : génère `index.html`, figures et échantillons relus compris.
 - `outils_api/graphe_*.py` et `style_figures.py` : les figures, en SVG.
 - `outils_api/resultats/` : les résultats des requêtes (JSON) et les échantillons relus.
-
-Pour régénérer la page :
-
-```
-python3 -m venv venv && venv/bin/pip install -r requirements.txt
-cd outils_api && ../venv/bin/python rapport_html.py ../index.html
-```
 
 ## Licence
 
